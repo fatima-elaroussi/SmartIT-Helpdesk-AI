@@ -1,0 +1,61 @@
+texte,categorie,priorite
+Mon PC s'est éteint brusquement et refuse de redémarrer.,Matériel,Haute
+"Batterie HS, mon ordinateur s'éteint dès que je débranche le câble.",Matériel,Moyenne
+Microsoft Teams reste bloqué sur l'écran de chargement bleu.,Logiciels et applications,Moyenne
+Je souhaite ajouter une boîte mail partagée de service dans mon Outlook.,Messagerie,Basse
+Le signal Wi-Fi est très faible dans la salle de réunion numéro 3.,Réseau et VPN,Basse
+Le spouleur d'impression plante dès que je lance un document PDF.,Impression,Moyenne
+PowerPoint se ferme tout seul dès que j'insère une image.,Logiciels et applications,Moyenne
+Plus d'accès à la messagerie professionnelle pour tout notre service.,Messagerie,Haute
+Impossible d'ouvrir les lecteurs réseau Z: et Y: ce matin.,Réseau et VPN,Haute
+La fonction numérisation vers dossier réseau est en erreur sur le copieur.,Impression,Basse
+Tous mes e-mails envoyés partent directement dans les courriers indésirables.,Messagerie,Moyenne
+Bourrage papier bloqué à l'intérieur du bac 2 de l'imprimante.,Impression,Moyenne
+Le logiciel de facturation est planté pour tous les agents du guichet.,Logiciels et applications,Haute
+Mon deuxième écran n'est plus reconnu par la station d'accueil.,Matériel,Moyenne
+L'imprimante du secrétariat affiche 'Erreur système' et bippe.,Impression,Haute
+Je n'arrive pas à me connecter au réseau sans fil sécurisé de l'étage.,Réseau et VPN,Moyenne
+Mon poste de travail émet des bips au démarrage et n'affiche rien.,Matériel,Haute
+La touche Entrée de mon clavier reste enfoncée en permanence.,Matériel,Moyenne
+Impossible d'envoyer ou de recevoir des e-mails sur Outlook.,Messagerie,Haute
+Le micro intégré de mon portable ne capte plus ma voix en visioconférence.,Matériel,Moyenne
+Ma boîte de réception ne se synchronise plus sur mon ordinateur.,Messagerie,Moyenne
+Demande d'ouverture de port réseau pour tester une application.,Réseau et VPN,Basse
+L'ERP interne affiche une erreur 500 quand je valide une commande.,Logiciels et applications,Haute
+"Impossible d'imprimer les bordereaux urgents ce matin, machine hors ligne.",Impression,Haute
+Accès refusé sur le portail RH alors que j'y avais accès hier.,Accès et mots de passe,Moyenne
+Toner noir épuisé sur l'imprimante principale du rez-de-chaussée.,Impression,Haute
+Ma prise murale RJ45 ne donne aucun accès au réseau interne.,Réseau et VPN,Moyenne
+Mon identifiant est inconnu sur le portail interne de l'administration.,Accès et mots de passe,Moyenne
+Le pavé tactile (touchpad) de mon laptop est figé.,Matériel,Basse
+Excel affiche une erreur de mémoire insuffisante à l'ouverture d'un classeur.,Logiciels et applications,Moyenne
+Création d'un compte utilisateur pour un nouvel employé arrivant lundi.,Accès et mots de passe,Basse
+Navigation web très lente sur tous les sites professionnels.,Réseau et VPN,Moyenne
+J'ai perdu mon mot de passe de session suite au changement obligatoire.,Accès et mots de passe,Haute
+Imprimante introuvable sur le réseau depuis mon poste.,Impression,Basse
+Aucune connexion internet sur l'ensemble des postes de l'accueil.,Réseau et VPN,Haute
+Pouvez-vous m'installer Adobe Acrobat Pro sur mon ordinateur ?,Logiciels et applications,Basse
+"Qualité d'impression illisible, texte flou et traînées grises.",Impression,Basse
+Mes messages restent bloqués dans la boîte d'envoi depuis hier soir.,Messagerie,Moyenne
+Mon antivirus signale une erreur de mise à jour des définitions.,Logiciels et applications,Basse
+Je n'ai pas l'autorisation d'accéder à la base documentaire sécurisée.,Accès et mots de passe,Moyenne
+Fenêtre de mot de passe Outlook qui réapparaît sans arrêt.,Messagerie,Moyenne
+L'écran de mon ordinateur portable est fissuré suite à un choc.,Matériel,Haute
+Je ne peux plus me connecter à ma session Windows ce matin.,Accès et mots de passe,Haute
+"La molette de ma souris est cassée, merci de la remplacer.",Matériel,Basse
+Erreur d'envoi : taille maximale du message dépassée dans Outlook.,Messagerie,Basse
+Besoin d'installer un navigateur alternatif pour tester un formulaire web.,Logiciels et applications,Basse
+Mise à jour de Java bloquée par manque de droits administrateur.,Logiciels et applications,Basse
+Mon application Authenticator ne génère plus de code valide.,Accès et mots de passe,Haute
+Problème d'affichage des accents dans mes courriels sortants.,Messagerie,Basse
+Le VPN coupe toutes les deux minutes quand je travaille en télétravail.,Réseau et VPN,Haute
+Merci de me donner les droits d'écriture sur le dossier partagé Marketing.,Accès et mots de passe,Basse
+Perte de connexion au serveur central pour tout le département.,Réseau et VPN,Haute
+Les feuilles sortent froissées de l'imprimante laser.,Impression,Basse
+Compte verrouillé suite à plusieurs tentatives de connexion erronées.,Accès et mots de passe,Haute
+Besoin d'un câble d'alimentation neuf pour mon écran de bureau.,Matériel,Basse
+Outlook affiche 'Tentative de connexion au serveur Exchange' sans aboutir.,Messagerie,Haute
+Erreur d'authentification sur le tunnel VPN FortiClient.,Réseau et VPN,Haute
+Réinitialisation urgente de mon mot de passe de session principale.,Accès et mots de passe,Haute
+Mes fichiers envoyés à l'imprimante ne sortent jamais.,Impression,Moyenne
+L'outil de gestion des stocks ne répond plus depuis ce matin.,Logiciels et applications,Haute

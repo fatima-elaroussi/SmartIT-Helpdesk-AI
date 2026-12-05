@@ -1,0 +1,241 @@
+texte,categorie,priorite
+"Aide svp, ma souris sans fil ne répond plus malgré un changement de piles. Je suis complètement bloqué dans mon travail.",Matériel,Basse
+Mon casque audio grésille fortement pendant les réunions Teams.,Matériel,Basse
+"Bonjour, je ne reçois pas le code MFA sur mon téléphone pour valider ma connexion. Cordialement.",Accès et mots de passe,Haute
+Erreur 'Votre compte a été désactivé' au démarrage de ma session. Merci d'avance pour votre aide.,Accès et mots de passe,Haute
+"Bonjour, mon mot de passe a expiré ce matin et je n'arrive pas à le modifier. Merci.",Accès et mots de passe,Haute
+"Aide svp, outlook me redemande mon mot de passe toutes les deux minutes en boucle. Je suis complètement bloqué dans mon travail.",Messagerie,Moyenne
+Urgent svp : les pages sortent complètement blanches alors que le toner a été changé. Merci d'avance pour votre aide.,Impression,Moyenne
+Urgent svp : je n'ai pas les droits suffisants pour accéder à l'espace SharePoint du projet. Merci d'avance pour votre aide.,Accès et mots de passe,Moyenne
+"Aide svp, le chargeur de mon laptop a un faux contact au niveau de la prise.",Matériel,Moyenne
+Word affiche 'Ce produit n'est pas activé' et bloque la modification de mes fichiers.,Logiciels et applications,Moyenne
+"Depuis ce matin, le câble Ethernet de mon bureau semble endommagé, aucun voyant ne s'allume. Je suis complètement bloqué dans mon travail.",Réseau et VPN,Moyenne
+"Bonjour, le scanner de l'imprimante multifonction n'envoie plus les fichiers vers mon mail. Merci.",Impression,Basse
+"Bonjour, mon mot de passe a expiré ce matin et je n'arrive pas à le modifier.",Accès et mots de passe,Haute
+"Bonjour, la recherche dans mes anciens e-mails Outlook ne renvoie aucun résultat. Cordialement.",Messagerie,Basse
+"Bonjour, je ne reçois pas le code MFA sur mon téléphone pour valider ma connexion. Cordialement.",Accès et mots de passe,Haute
+"Bonjour l'équipe IT, l'imprimante principale du couloir affiche un bourrage papier mais il n'y a aucune feuille.",Impression,Moyenne
+Urgent svp : mes signatures automatiques ont disparu dans Outlook après la mise à jour.,Messagerie,Basse
+"Bonjour, le port HDMI de mon ordinateur ne détecte plus le vidéoprojecteur de la salle B. Merci.",Matériel,Moyenne
+"Aide svp, impossible d'installer la mise à jour de sécurité, droits administrateur demandés. Merci.",Logiciels et applications,Basse
+"Bonjour l'équipe IT, le logiciel de comptabilité est bloker pour tout le service depuis 9h. Pouvez-vous intervenir rapidement ?",Logiciels et applications,Haute
+"Bonjour l'équipe IT, erreur de certificat invalide sur l'application interne de gestion des congés. Je suis complètement bloqué dans mon travail.",Logiciels et applications,Moyenne
+"Bonjour l'équipe IT, le chargeur de mon laptop a un faux contact au niveau de la prise.",Matériel,Moyenne
+"Depuis ce matin, je ne vois plus l'imprimante réseau dans la liste sur mon ordinatteur. Merci d'avance pour votre aide.",Impression,Basse
+"Urgent svp : mon ordinateur portable ne s'allume plus du tout ce matin, même branché sur secteur.",Matériel,Haute
+Urgent svp : impossible de partager mon calendrier Outlook avec mes collègues. Pouvez-vous intervenir rapidement ?,Messagerie,Basse
+Urgent svp : microsoft Excel plante et se ferme tout seul dès que j'ouvre un tableau. Pouvez-vous intervenir rapidement ?,Logiciels et applications,Moyenne
+"Aide svp, mon ordinateur portable ne s'allume plus du tout ce matin, même branché sur secteur. Merci d'avance pour votre aide.",Matériel,Haute
+Urgent svp : tous mes documents restent bloqués en 'Impression en cours' dans la file d'attente. Cordialement.,Impression,Moyenne
+"Urgent svp : voyant rouge allumé sur l'imprimante laser du 2e étage, impossible d'imprimer les contrats. Merci.",Impression,Haute
+"Depuis ce matin, word affiche 'Ce produit n'est pas activé' et bloque la modification de mes fichiers. Pouvez-vous intervenir rapidement ?",Logiciels et applications,Moyenne
+Je n'ai pas les droits suffisants pour accéder à l'espace SharePoint du projet. Cordialement.,Accès et mots de passe,Moyenne
+"Urgent svp : impression extrêmement lente, il faut 5 minutes pour sortir une seule page PDF. Merci d'avance pour votre aide.",Impression,Basse
+"Depuis ce matin, le port HDMI de mon ordinateur ne détecte plus le vidéoprojecteur de la salle B. Cordialement.",Matériel,Moyenne
+Outlook me redemande mon mot de passe toutes les deux minutes en boucle. Cordialement.,Messagerie,Moyenne
+Mon écran secondaire clignote toutes les dix secondes depuis hier.,Matériel,Moyenne
+"Bonjour l'équipe IT, le débit VPN est trop faible pour ouvrir mes fichiers sur le réseau. Cordialement.",Réseau et VPN,Basse
+Urgent svp : outlook me redemande mon mot de passe toutes les deux minutes en boucle. Merci.,Messagerie,Moyenne
+"Urgent svp : le câble Ethernet de mon bureau semble endommagé, aucun voyant ne s'allume. Merci d'avance pour votre aide.",Réseau et VPN,Moyenne
+Le débit VPN est trop faible pour ouvrir mes fichiers sur le réseau. Merci.,Réseau et VPN,Basse
+Urgent svp : mes signatures automatiques ont disparu dans Outlook après la mise à jour. Merci d'avance pour votre aide.,Messagerie,Basse
+"Depuis ce matin, voyant rouge allumé sur l'imprimante laser du 2e étage, impossible d'imprimer les contrats. Merci d'avance pour votre aide.",Impression,Haute
+"Aide svp, accès refusé quand j'essaie d'ouvrir le dossier partagé des ressources humaines. Cordialement.",Accès et mots de passe,Moyenne
+"Bonjour l'équipe IT, tous mes documents restent bloqués en 'Impression en cours' dans la file d'attente. Cordialement.",Impression,Moyenne
+Urgent svp : mon casque audio grésille fortement pendant les réunions Teams. Merci d'avance pour votre aide.,Matériel,Basse
+"Aide svp, j'ai besoin d'installer Python et VS Code sur mon poste de travail. Merci.",Logiciels et applications,Basse
+"Bonjour, mon client VPN reste bloqué sur 'Connexion en cours' indéfiniment. Merci.",Réseau et VPN,Haute
+Mes signatures automatiques ont disparu dans Outlook après la mise à jour. Merci.,Messagerie,Basse
+"Aide svp, mon écran secondaire clignote toutes les dix secondes depuis hier. Merci.",Matériel,Moyenne
+"Bonjour, mon lecteur PDF refuse d'ouvrir les documents signés électroniquement.",Logiciels et applications,Basse
+"Aide svp, impossible de me connecter au VPN depuis chez moi, erreur 809 affichée. Pouvez-vous intervenir rapidement ?",Réseau et VPN,Haute
+"Depuis ce matin, de grosses traces noires apparaissent sur chaque page imprimée. Pouvez-vous intervenir rapidement ?",Impression,Basse
+"Bonjour, impossible de partager mon calendrier Outlook avec mes collègues. Je suis complètement bloqué dans mon travail.",Messagerie,Basse
+"Urgent svp : voyant rouge allumé sur l'imprimante laser du 2e étage, impossible d'imprimer les contrats. Merci d'avance pour votre aide.",Impression,Haute
+Je n'arrive pas à accéder à ma boîte mail professionnelle via le webmail. Merci d'avance pour votre aide.,Messagerie,Haute
+"Bonjour, de grosses traces noires apparaissent sur chaque page imprimée. Pouvez-vous intervenir rapidement ?",Impression,Basse
+"Aide svp, message 'Cartouche toner vide' bloquant l'impression urgente des factures. Merci.",Impression,Haute
+Pouvez-vous créer un accès au logiciel de paie pour la nouvelle stagiaire ? Merci.,Accès et mots de passe,Basse
+"Bonjour, message 'Cartouche toner vide' bloquant l'impression urgente des factures. Merci.",Impression,Haute
+"Depuis ce matin, je n'arrive pas à accéder au serveur partagé de l'entreprise à distance.",Réseau et VPN,Haute
+"Bonjour l'équipe IT, j'ai besoin d'installer Python et VS Code sur mon poste de travail. Merci d'avance pour votre aide.",Logiciels et applications,Basse
+"Depuis ce matin, pouvez-vous créer un accès au logiciel de paie pour la nouvelle stagiaire ? Pouvez-vous intervenir rapidement ?",Accès et mots de passe,Basse
+J'ai besoin d'installer Python et VS Code sur mon poste de travail. Merci.,Logiciels et applications,Basse
+"Bonjour, microsoft Excel plante et se ferme tout seul dès que j'ouvre un tableau. Je suis complètement bloqué dans mon travail.",Logiciels et applications,Moyenne
+"Bonjour l'équipe IT, impossible de joindre l'intranet de l'administration depuis le Wi-Fi visiteurs. Cordialement.",Réseau et VPN,Basse
+"Aide svp, mon compte Active Directory est bloqué après trois erreurs de saisie. Pouvez-vous intervenir rapidement ?",Accès et mots de passe,Haute
+Perte totale de réseau sur mon poste fixe après une microcoupure électrique. Pouvez-vous intervenir rapidement ?,Réseau et VPN,Haute
+"Aide svp, demande de réinitialisation de mon code PIN Windows Hello. Pouvez-vous intervenir rapidement ?",Accès et mots de passe,Basse
+"Aide svp, mon mot de passe a expiré ce matin et je n'arrive pas à le modifier. Cordialement.",Accès et mots de passe,Haute
+"Bonjour, mon badge d'accès et mon identifiant de session ne fonctionnent plus depuis mon retour de congé.",Accès et mots de passe,Haute
+Urgent svp : la boîte mail générique contact@entreprise.ma ne synchronise plus les messages.,Messagerie,Haute
+"Bonjour, les mails envoyés vers l'extérieur me reviennent en erreur 'Undeliverable'. Merci.",Messagerie,Haute
+Urgent svp : mon compte Active Directory est bloqué après trois erreurs de saisie.,Accès et mots de passe,Haute
+"Depuis ce matin, le chargeur de mon laptop a un faux contact au niveau de la prise. Merci d'avance pour votre aide.",Matériel,Moyenne
+"Bonjour l'équipe IT, mon navigateur Chrome se fige et consomme toute la mémoire du PC. Merci d'avance pour votre aide.",Logiciels et applications,Basse
+"Urgent svp : le câble Ethernet de mon bureau semble endommagé, aucun voyant ne s'allume. Merci.",Réseau et VPN,Moyenne
+Accès refusé quand j'essaie d'ouvrir le dossier partagé des ressources humaines. Merci.,Accès et mots de passe,Moyenne
+"Aide svp, le port HDMI de mon ordinateur ne détecte plus le vidéoprojecteur de la salle B.",Matériel,Moyenne
+"Bonjour, mon client VPN reste bloqué sur 'Connexion en cours' indéfiniment. Merci.",Réseau et VPN,Haute
+La boîte mail générique contact@entreprise.ma ne synchronise plus les messages. Cordialement.,Messagerie,Haute
+Mon lecteur PDF refuse d'ouvrir les documents signés électroniquement.,Logiciels et applications,Basse
+"Bonjour, mon badge d'accès et mon identifiant de session ne fonctionnent plus depuis mon retour de congé. Merci d'avance pour votre aide.",Accès et mots de passe,Haute
+"Bonjour, le câble Ethernet de mon bureau semble endommagé, aucun voyant ne s'allume. Merci.",Réseau et VPN,Moyenne
+"Bonjour, l'imprimante du service comptabilité est hors ligne pour tout le monde. Cordialement.",Impression,Haute
+"Depuis ce matin, impression extrêmement lente, il faut 5 minutes pour sortir une seule page PDF. Pouvez-vous intervenir rapidement ?",Impression,Basse
+"Depuis ce matin, impossible d'installer la mise à jour de sécurité, droits administrateur demandés. Cordialement.",Logiciels et applications,Basse
+L'écran de mon poste fixe reste noir alors que la tour tourne. Pouvez-vous intervenir rapidement ?,Matériel,Haute
+"Bonjour l'équipe IT, la batterie de mon PC portable se vide en 20 minutes, elle semble gonflée. Merci d'avance pour votre aide.",Matériel,Haute
+Urgent svp : le port HDMI de mon ordinateur ne détecte plus le vidéoprojecteur de la salle B. Merci d'avance pour votre aide.,Matériel,Moyenne
+Mon écran secondaire clignote toutes les dix secondes depuis hier.,Matériel,Moyenne
+"Bonjour l'équipe IT, le Wi-Fi se déconnecte toutes les 5 minutes sur mon ordinateur. Je suis complètement bloqué dans mon travail.",Réseau et VPN,Moyenne
+"Bonjour, les pages sortent complètement blanches alors que le toner a été changé. Merci d'avance pour votre aide.",Impression,Moyenne
+Teams ne lance plus les appels vidéo et affiche un écran blanc. Pouvez-vous intervenir rapidement ?,Logiciels et applications,Moyenne
+"Aide svp, mes e-mails restent coincés dans la boîte d'envoi avec une pièce jointe de 15 Mo. Merci d'avance pour votre aide.",Messagerie,Moyenne
+Urgent svp : plus aucun accès Internet dans tout l'open space du 3e étage. Merci d'avance pour votre aide.,Réseau et VPN,Haute
+"Bonjour l'équipe IT, erreur de certificat invalide sur l'application interne de gestion des congés. Merci d'avance pour votre aide.",Logiciels et applications,Moyenne
+"Aide svp, outlook ne reçoit plus aucun mail depuis ce matin, il reste bloqué sur 'Déconnecté'. Merci.",Messagerie,Haute
+Urgent svp : mon client VPN reste bloqué sur 'Connexion en cours' indéfiniment.,Réseau et VPN,Haute
+"Bonjour, plus aucun accès Internet dans tout l'open space du 3e étage. Pouvez-vous intervenir rapidement ?",Réseau et VPN,Haute
+Outlook me redemande mon mot de passe toutes les deux minutes en boucle. Cordialement.,Messagerie,Moyenne
+"Bonjour l'équipe IT, j'ai besoin d'installer Python et VS Code sur mon poste de travail.",Logiciels et applications,Basse
+"Bonjour, perte totale de réseau sur mon poste fixe après une microcoupure électrique. Pouvez-vous intervenir rapidement ?",Réseau et VPN,Haute
+L'application métier de gestion affiche une erreur critique au démarrage.,Logiciels et applications,Haute
+Urgent svp : mon casque audio grésille fortement pendant les réunions Teams. Cordialement.,Matériel,Basse
+"Bonjour, tous mes documents restent bloqués en 'Impression en cours' dans la file d'attente. Merci d'avance pour votre aide.",Impression,Moyenne
+"Bonjour, je ne vois plus l'imprimente réseau dans la liste sur mon ordinateur. Pouvez-vous intervenir rapidement ?",Impression,Basse
+"Aide svp, impression extrêmement lente, il faut 5 minutes pour sortir une seule page PDF. Pouvez-vous intervenir rapidement ?",Impression,Basse
+"Impossible d'installer la mise à jour de sécurité, droits administrateur demandés.",Logiciels et applications,Basse
+"Depuis ce matin, mon ordinatteur portable ne s'allume plus du tout ce matin, même branché sur secteur.",Matériel,Haute
+"Bonjour, la batterie de mon PC portable se vide en 20 minutes, elle semble gonflée. Merci d'avance pour votre aide.",Matériel,Haute
+Urgent svp : impossible de joindre l'intranet de l'administration depuis le Wi-Fi visiteurs. Pouvez-vous intervenir rapidement ?,Réseau et VPN,Basse
+Mon client VPN reste bloqué sur 'Connexion en cours' indéfiniment. Merci d'avance pour votre aide.,Réseau et VPN,Haute
+Urgent svp : j'ai oublié mon mot de passe Windows et ma session est verrouillée. Cordialement.,Accès et mots de passe,Haute
+Erreur 'Votre compte a été désactivé' au démarrage de ma session. Cordialement.,Accès et mots de passe,Haute
+"Bonjour, mon navigateur Chrome se fige et consomme toute la mémoire du PC. Merci d'avance pour votre aide.",Logiciels et applications,Basse
+Urgent svp : je n'arrive pas à accéder à ma boîte mail professionnelle via le webmail. Merci d'avance pour votre aide.,Messagerie,Haute
+J'ai oublié mon mot de passe Windows et ma session est verrouillée.,Accès et mots de passe,Haute
+"Bonjour, pouvez-vous créer un accès au logiciel de paie pour la nouvelle stagiaire ? Merci d'avance pour votre aide.",Accès et mots de passe,Basse
+Les mails envoyés vers l'extérieur me reviennent en erreur 'Undeliverable'. Cordialement.,Messagerie,Haute
+"Depuis ce matin, teams ne lance plus les appels vidéo et affiche un écran blanc. Je suis complètement bloqué dans mon travail.",Logiciels et applications,Moyenne
+"Depuis ce matin, demande de réinitialisation de mon code PIN Windows Hello. Pouvez-vous intervenir rapidement ?",Accès et mots de passe,Basse
+"Depuis ce matin, mon casque audio grésille fortement pendant les réunions Teams. Merci.",Matériel,Basse
+"Bonjour l'équipe IT, microsoft Excel plante et se ferme tout seul dès que j'ouvre un tableau. Cordialement.",Logiciels et applications,Moyenne
+Urgent svp : plus aucun accès Internet dans tout l'open space du 3e étage. Merci d'avance pour votre aide.,Réseau et VPN,Haute
+"Aide svp, la batterie de mon PC portable se vide en 20 minutes, elle semble gonflée.",Matériel,Haute
+Demande de réinitialisation de mon code PIN Windows Hello. Je suis complètement bloqué dans mon travail.,Accès et mots de passe,Basse
+Urgent svp : le logiciel de comptabilité est bloqué pour tout le service depuis 9h. Merci d'avance pour votre aide.,Logiciels et applications,Haute
+"Aide svp, impossible de partager mon calendrier Outlook avec mes collègues. Merci d'avance pour votre aide.",Messagerie,Basse
+"Depuis ce matin, mon clavier a plusieurs touches bloquées, impossible de taper mon mot de passe. Je suis complètement bloqué dans mon travail.",Matériel,Haute
+"Depuis ce matin, l'écran de mon poste fixe reste noir alors que la tour tourne. Cordialement.",Matériel,Haute
+"Bonjour, de grosses traces noires apparaissent sur chaque page imprimée.",Impression,Basse
+"Bonjour, l'ordinateur fait un bruit de ventilateur très fort et chauffe anormalement. Merci.",Matériel,Moyenne
+"Bonjour, erreur de certificat invalide sur l'application interne de gestion des congés. Pouvez-vous intervenir rapidement ?",Logiciels et applications,Moyenne
+"Depuis ce matin, ma souris sans fil ne répond plus malgré un changement de piles. Merci.",Matériel,Basse
+"Bonjour, impossible d'installer la mise à jour de sécurité, droits administrateur demandés. Merci.",Logiciels et applications,Basse
+"Urgent svp : la batterie de mon PC portable se vide en 20 minutes, elle semble gonflée. Pouvez-vous intervenir rapidement ?",Matériel,Haute
+Urgent svp : teams ne lance plus les appels vidéo et affiche un écran blanc. Pouvez-vous intervenir rapidement ?,Logiciels et applications,Moyenne
+"Aide svp, outlook ne reçoit plus aucun mail depuis ce matin, il reste bloqué sur 'Déconnecté'.",Messagerie,Haute
+"Bonjour, le Wi-Fi se déconnecte toutes les 5 minutes sur mon ordinateur. Cordialement.",Réseau et VPN,Moyenne
+"Bonjour, le logiciel de comptabilité est bloker pour tout le service depuis 9h. Merci d'avance pour votre aide.",Logiciels et applications,Haute
+"Bonjour l'équipe IT, teams ne lance plus les appels vidéo et affiche un écran blanc. Pouvez-vous intervenir rapidement ?",Logiciels et applications,Moyenne
+Urgent svp : le scanner de l'imprimante multifonction n'envoie plus les fichiers vers mon mail. Je suis complètement bloqué dans mon travail.,Impression,Basse
+"Outlook ne reçoit plus aucun mail depuis ce matin, il reste bloqué sur 'Déconnecté'.",Messagerie,Haute
+"Bonjour l'équipe IT, impossible de me connecter au VPN depuis chez moi, erreur 809 affichée. Cordialement.",Réseau et VPN,Haute
+"Bonjour, je n'arrive pas à accéder à ma boîte mail professionnelle via le webmail. Cordialement.",Messagerie,Haute
+"La connexion réseau est extrêmement lente aujourd'hui, les pages ne chargent pas.",Réseau et VPN,Moyenne
+"Aide svp, la connexion réseau est extrêmement lente aujourd'hui, les pages ne chargent pas. Merci d'avance pour votre aide.",Réseau et VPN,Moyenne
+"Bonjour, mon navigateur Chrome se fige et consomme toute la mémoire du PC. Merci d'avance pour votre aide.",Logiciels et applications,Basse
+"Depuis ce matin, impossible de me connecter au VPN depuis chez moi, erreur 809 affichée. Merci d'avance pour votre aide.",Réseau et VPN,Haute
+"Aide svp, word affiche 'Ce produit n'est pas activé' et bloque la modification de mes fichiers. Cordialement.",Logiciels et applications,Moyenne
+"Bonjour l'équipe IT, mon clavier a plusieurs touches bloquées, impossible de taper mon mot de passe.",Matériel,Haute
+"Depuis ce matin, la recherche dans mes anciens e-mails Outlook ne renvoie aucun résultat. Je suis complètement bloqué dans mon travail.",Messagerie,Basse
+Urgent svp : les mails envoyés vers l'extérieur me reviennent en erreur 'Undeliverable'. Je suis complètement bloqué dans mon travail.,Messagerie,Haute
+"Bonjour, mon compte Active Directory est bloqué après trois erreurs de saisie. Cordialement.",Accès et mots de passe,Haute
+"Bonjour, le chargeur de mon laptop a un faux contact au niveau de la prise. Cordialement.",Matériel,Moyenne
+"Bonjour, l'imprimante principale du couloir affiche un bourrage papier mais il n'y a aucune feuille. Merci.",Impression,Moyenne
+Impossible de joindre l'intranet de l'administration depuis le Wi-Fi visiteurs. Je suis complètement bloqué dans mon travail.,Réseau et VPN,Basse
+Mon mot de passe a expiré ce matin et je n'arrive pas à le modifier.,Accès et mots de passe,Haute
+"Aide svp, mes e-mails restent coincés dans la boîte d'envoi avec une pièce jointe de 15 Mo.",Messagerie,Moyenne
+"Depuis ce matin, je n'arrive pas à accéder au serveur partagé de l'entreprise à distance. Merci.",Réseau et VPN,Haute
+"Bonjour l'équipe IT, le logiciel de comptabilité est bloqué pour tout le service depuis 9h. Pouvez-vous intervenir rapidement ?",Logiciels et applications,Haute
+"Bonjour l'équipe IT, le scanner de l'imprimante multifonction n'envoie plus les fichiers vers mon mail. Merci.",Impression,Basse
+"Depuis ce matin, mon clavier a plusieurs touches bloquées, impossible de taper mon mot de passe.",Matériel,Haute
+Urgent svp : pouvez-vous créer un accès au logiciel de paie pour la nouvelle stagiaire ? Pouvez-vous intervenir rapidement ?,Accès et mots de passe,Basse
+"Bonjour l'équipe IT, je n'arrive pas à accéder au serveur partagé de l'entreprise à distance. Merci.",Réseau et VPN,Haute
+"Bonjour l'équipe IT, word affiche 'Ce produit n'est pas activé' et bloque la modification de mes fichiers. Merci.",Logiciels et applications,Moyenne
+"Voyant rouge allumé sur l'imprimante laser du 2e étage, impossible d'imprimer les contrats. Je suis complètement bloqué dans mon travail.",Impression,Haute
+Urgent svp : la boîte mail générique contact@entreprise.ma ne synchronise plus les messages. Merci d'avance pour votre aide.,Messagerie,Haute
+"Depuis ce matin, l'imprimante du service comptabilité est hors ligne pour tout le monde. Merci d'avance pour votre aide.",Impression,Haute
+Le débit VPN est trop faible pour ouvrir mes fichiers sur le réseau. Merci d'avance pour votre aide.,Réseau et VPN,Basse
+Je n'arrive pas à accéder à ma boîte mail professionnelle via le webmail. Merci d'avance pour votre aide.,Messagerie,Haute
+"Depuis ce matin, j'ai oublié mon mot de passe Windows et ma session est verrouillée. Je suis complètement bloqué dans mon travail.",Accès et mots de passe,Haute
+"Bonjour, ma souris sans fil ne répond plus malgré un changement de piles. Je suis complètement bloqué dans mon travail.",Matériel,Basse
+L'ordinateur fait un bruit de ventilateur très fort et chauffe anormalement. Merci d'avance pour votre aide.,Matériel,Moyenne
+"Aide svp, mes e-mails restent coincés dans la boîte d'envoi avec une pièce jointe de 15 Mo. Cordialement.",Messagerie,Moyenne
+"Bonjour, j'ai oublié mon mot de passe Windows et ma session est verrouillée.",Accès et mots de passe,Haute
+Urgent svp : mon compte Active Directory est bloqué après trois erreurs de saisie. Je suis complètement bloqué dans mon travail.,Accès et mots de passe,Haute
+Urgent svp : je ne reçois pas le code MFA sur mon téléphone pour valider ma connexion. Merci.,Accès et mots de passe,Haute
+Les pages sortent complètement blanches alors que le toner a été changé. Je suis complètement bloqué dans mon travail.,Impression,Moyenne
+"Bonjour, impression extrêmement lente, il faut 5 minutes pour sortir une seule page PDF. Merci.",Impression,Basse
+Urgent svp : erreur 'Votre compte a été désactivé' au démarrage de ma session. Pouvez-vous intervenir rapidement ?,Accès et mots de passe,Haute
+"Bonjour, mon écran secondaire clignote toutes les dix secondes depuis hier. Cordialement.",Matériel,Moyenne
+"Bonjour l'équipe IT, mon clavier a plusieurs touches bloquées, impossible de taper mon mot de passe. Cordialement.",Matériel,Haute
+"Aide svp, le débit VPN est trop faible pour ouvrir mes fichiers sur le réseau. Pouvez-vous intervenir rapidement ?",Réseau et VPN,Basse
+Urgent svp : je ne vois plus l'imprimente réseau dans la liste sur mon ordinateur.,Impression,Basse
+"Depuis ce matin, l'application métier de gestion affiche une erreur critique au démarrage. Merci.",Logiciels et applications,Haute
+"Bonjour, l'ordinateur fait un bruit de ventilateur très fort et chauffe anormalement. Je suis complètement bloqué dans mon travail.",Matériel,Moyenne
+"Bonjour, impossible de partager mon calendrier Outlook avec mes collègues. Pouvez-vous intervenir rapidement ?",Messagerie,Basse
+Le Wi-Fi se déconnecte toutes les 5 minutes sur mon ordinateur. Merci.,Réseau et VPN,Moyenne
+"Depuis ce matin, message 'Cartouche toner vide' bloquant l'impression urgente des factures.",Impression,Haute
+Urgent svp : mon navigateur Chrome se fige et consomme toute la mémoire du PC.,Logiciels et applications,Basse
+Mes signatures automatiques ont disparu dans Outlook après la mise à jour. Merci.,Messagerie,Basse
+L'imprimante principale du couloir affiche un bourrage papier mais il n'y a aucune feuille. Je suis complètement bloqué dans mon travail.,Impression,Moyenne
+"Bonjour l'équipe IT, je n'arrive pas à accéder au serveur partagé de l'entreprise à distance.",Réseau et VPN,Haute
+"Bonjour l'équipe IT, la connexion réseau est extrêmement lente aujourd'hui, les pages ne chargent pas. Merci d'avance pour votre aide.",Réseau et VPN,Moyenne
+Urgent svp : mon badge d'accès et mon identifiant de session ne fonctionnent plus depuis mon retour de congé. Pouvez-vous intervenir rapidement ?,Accès et mots de passe,Haute
+"Aide svp, impossible de me connecter au VPN depuis chez moi, erreur 809 affichée. Merci.",Réseau et VPN,Haute
+"Aide svp, la recherche dans mes anciens e-mails Outlook ne renvoie aucun résultat. Merci d'avance pour votre aide.",Messagerie,Basse
+"Depuis ce matin, la boîte mail générique contact@entreprise.ma ne synchronise plus les messages. Merci.",Messagerie,Haute
+"Depuis ce matin, mon archive de messagerie est pleine et je ne peux plus envoyer de courriels. Je suis complètement bloqué dans mon travail.",Messagerie,Moyenne
+"Depuis ce matin, mon archive de messagerie est pleine et je ne peux plus envoyer de courriels. Je suis complètement bloqué dans mon travail.",Messagerie,Moyenne
+Le scanner de l'imprimante multifonction n'envoie plus les fichiers vers mon mail. Je suis complètement bloqué dans mon travail.,Impression,Basse
+Tous mes documents restent bloqués en 'Impression en cours' dans la file d'attente. Merci.,Impression,Moyenne
+"Aide svp, mon archive de messagerie est pleine et je ne peux plus envoyer de courriels.",Messagerie,Moyenne
+Urgent svp : perte totale de réseau sur mon poste fixe après une microcoupure électrique. Merci.,Réseau et VPN,Haute
+"Bonjour l'équipe IT, perte totale de réseau sur mon poste fixe après une microcoupure électrique. Je suis complètement bloqué dans mon travail.",Réseau et VPN,Haute
+Demande de réinitialisation de mon code PIN Windows Hello. Cordialement.,Accès et mots de passe,Basse
+"Depuis ce matin, l'écran de mon poste fixe reste noir alors que la tour tourne. Pouvez-vous intervenir rapidement ?",Matériel,Haute
+"Aide svp, impossible de joindre l'intranet de l'administration depuis le Wi-Fi visiteurs. Cordialement.",Réseau et VPN,Basse
+Les pages sortent complètement blanches alors que le toner a été changé.,Impression,Moyenne
+"Aide svp, outlook ne reçoit plus aucun mail depuis ce matin, il reste bloqué sur 'Déconnecté'. Pouvez-vous intervenir rapidement ?",Messagerie,Haute
+"Bonjour l'équipe IT, l'imprimante du service comptabilité est hors ligne pour tout le monde. Je suis complètement bloqué dans mon travail.",Impression,Haute
+Urgent svp : les mails envoyés vers l'extérieur me reviennent en erreur 'Undeliverable'. Merci d'avance pour votre aide.,Messagerie,Haute
+"Depuis ce matin, mes e-mails restent coincés dans la boîte d'envoi avec une pièce jointe de 15 Mo. Cordialement.",Messagerie,Moyenne
+"Bonjour l'équipe IT, mon lecteur PDF refuse d'ouvrir les documents signés électroniquement. Merci.",Logiciels et applications,Basse
+"Depuis ce matin, l'ordinateur fait un bruit de ventilateur très fort et chauffe anormalement.",Matériel,Moyenne
+"Aide svp, erreur de certificat invalide sur l'application interne de gestion des congés.",Logiciels et applications,Moyenne
+Je ne vois plus l'imprimante réseau dans la liste sur mon ordinatteur. Merci d'avance pour votre aide.,Impression,Basse
+Urgent svp : l'écran de mon poste fixe reste noir alors que la tour tourne. Merci d'avance pour votre aide.,Matériel,Haute
+"Depuis ce matin, le Wi-Fi se déconnecte toutes les 5 minutes sur mon ordinateur. Pouvez-vous intervenir rapidement ?",Réseau et VPN,Moyenne
+Urgent svp : mon lecteur PDF refuse d'ouvrir les documents signés électroniquement. Pouvez-vous intervenir rapidement ?,Logiciels et applications,Basse
+Microsoft Excel plante et se ferme tout seul dès que j'ouvre un tableau. Merci.,Logiciels et applications,Moyenne
+"Depuis ce matin, l'application métier de gestion affiche une erreur critique au démarrage. Merci.",Logiciels et applications,Haute
+"Depuis ce matin, je ne reçois pas le code MFA sur mon téléphone pour valider ma connexion. Merci.",Accès et mots de passe,Haute
+"Aide svp, erreur 'Votre compte a été désactivé' au démarrage de ma session. Merci d'avance pour votre aide.",Accès et mots de passe,Haute
+"Depuis ce matin, je n'ai pas les droits suffisants pour accéder à l'espace SharePoint du projet.",Accès et mots de passe,Moyenne
+"Aide svp, mon badge d'accès et mon identifiant de session ne fonctionnent plus depuis mon retour de congé. Cordialement.",Accès et mots de passe,Haute
+"Bonjour l'équipe IT, l'imprimante du service comptabilité est hors ligne pour tout le monde. Je suis complètement bloqué dans mon travail.",Impression,Haute
+"Depuis ce matin, la connexion réseau est extrêmement lente aujourd'hui, les pages ne chargent pas. Cordialement.",Réseau et VPN,Moyenne
+"Aide svp, de grosses traces noires apparaissent sur chaque page imprimée. Cordialement.",Impression,Basse
+"Bonjour l'équipe IT, l'imprimente principale du couloir affiche un bourrage papier mais il n'y a aucune feuille. Cordialement.",Impression,Moyenne
+"Bonjour, l'application métier de gestion affiche une erreur critique au démarrage. Cordialement.",Logiciels et applications,Haute
+"Depuis ce matin, message 'Cartouche toner vide' bloquant l'impression urgente des factures. Cordialement.",Impression,Haute
+"Urgent svp : mon ordinateur portable ne s'allume plus du tout ce matin, même branché sur secteur. Je suis complètement bloqué dans mon travail.",Matériel,Haute
+"Bonjour l'équipe IT, la recherche dans mes anciens e-mails Outlook ne renvoie aucun résultat. Cordialement.",Messagerie,Basse
+Urgent svp : plus aucun accès Internet dans tout l'open space du 3e étage. Cordialement.,Réseau et VPN,Haute
+"Depuis ce matin, je n'ai pas les droits suffisants pour accéder à l'espace SharePoint du projet. Merci.",Accès et mots de passe,Moyenne
+Urgent svp : ma souris sans fil ne répond plus malgré un changement de piles.,Matériel,Basse
+"Bonjour, accès refusé quand j'essaie d'ouvrir le dossier partagé des ressources humaines.",Accès et mots de passe,Moyenne
+"Bonjour l'équipe IT, mon archive de messagerie est pleine et je ne peux plus envoyer de courriels. Je suis complètement bloqué dans mon travail.",Messagerie,Moyenne
+"Bonjour, accès refusé quand j'essaie d'ouvrir le dossier partagé des ressources humaines. Cordialement.",Accès et mots de passe,Moyenne
