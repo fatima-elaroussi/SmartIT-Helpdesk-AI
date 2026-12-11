@@ -3,3 +3,18 @@
 __pycache__/
 *.db
 .ipynb_checkpoints/
+
+# Environnements Python
+.venv/
+.venv-1/
+.venv312/
+
+# Secrets et cles API
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Base de donnees locale
+tickets.db
