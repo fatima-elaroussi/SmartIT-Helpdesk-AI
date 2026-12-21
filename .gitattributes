@@ -1,5 +1,6 @@
 # Preserve the exact bytes used by the dataset and model integrity manifests.
 data/** -text
+modeles/** -text
 
 # Historical CSVs are stored with LF in Git and were generated with CRLF.
 # Keep their working-tree byte representation reproducible across platforms.

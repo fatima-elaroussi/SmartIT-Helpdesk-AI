@@ -1,0 +1,90 @@
+{
+  "version_modele": "v2-exp-001",
+  "statut": "expérimental",
+  "statut_annotations": "catégories candidates, validation humaine non finalisée",
+  "classes": [
+    "Accès et mots de passe",
+    "Impression",
+    "Logiciels et applications",
+    "Matériel",
+    "Messagerie",
+    "Réseau et VPN"
+  ],
+  "champ_texte": "texte (corps français brut, sans le nettoyage historique)",
+  "champ_cible": "categorie_candidate",
+  "tf_idf": {
+    "analyzer": "char_wb",
+    "ngram_range": [
+      3,
+      5
+    ],
+    "sublinear_tf": true,
+    "lowercase": true,
+    "strip_accents": null,
+    "norm": "l2"
+  },
+  "classifieur": {
+    "type": "LinearSVC",
+    "C": 0.5,
+    "class_weight": null,
+    "random_state": 42
+  },
+  "calibration": {
+    "methode": "sigmoid",
+    "ensemble": false,
+    "strategie": "StratifiedGroupKFold sur group_id",
+    "n_splits": 3,
+    "shuffle": true,
+    "graine": 342,
+    "plis": [
+      {
+        "pli": 1,
+        "tickets_entrainement": 250,
+        "tickets_calibration": 125,
+        "groupes_train": 51,
+        "groupes_calibration": 24,
+        "groupes_communs": 0,
+        "sha256_ids_calibration": "91ca8de91e491b91981f3675547b89b2aa83c669748b155a7afe78f8a6d1dc78"
+      },
+      {
+        "pli": 2,
+        "tickets_entrainement": 250,
+        "tickets_calibration": 125,
+        "groupes_train": 50,
+        "groupes_calibration": 25,
+        "groupes_communs": 0,
+        "sha256_ids_calibration": "7afa42af035f91027dcf6dae24ccf7a28af47d25b926bd1a2cebafd3b1ad2519"
+      },
+      {
+        "pli": 3,
+        "tickets_entrainement": 250,
+        "tickets_calibration": 125,
+        "groupes_train": 49,
+        "groupes_calibration": 26,
+        "groupes_communs": 0,
+        "sha256_ids_calibration": "8f019bd5002b33e322b5cf016b86d2d8e867f4c0fda9693fd8a1db7b02ec88de"
+      }
+    ]
+  },
+  "donnees": {
+    "fichier": "data/processed/tickets_entrainement_v2_candidats.csv",
+    "sha256": "e6f0f46993e98b8aca0e63cd23aafbd21014572ccba26b49090e08189c0b555b",
+    "sha256_ids": "8dd85d970597e3da26f12d513ce13c4958f13da9fd16d8f5fd2c80b12580bb21",
+    "tickets": 375,
+    "groupes": 75,
+    "sources": {
+      "it_ticket_triage": 146,
+      "smartit_original": 229
+    }
+  },
+  "versions": {
+    "python": "3.12.7",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "pandas": "3.1.2",
+    "threadpoolctl": "3.8.0"
+  },
+  "sha256_modele": "ccb4911060bd68d55049a921a020c391816a8d280c4436c00c93b2c636e8bd44"
+}
