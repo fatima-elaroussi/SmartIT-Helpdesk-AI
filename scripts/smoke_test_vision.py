@@ -58,13 +58,14 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     print(f"Codes bruts : {json.dumps(observations.codes_erreur, ensure_ascii=True)}")
     print(f"Codes normalisés : {json.dumps(observations.codes_erreur_normalises, ensure_ascii=True)}")
-    if resultat.caracteres_suspects or resultat.motif_blocage_externe:
+    if resultat.saisie_manuelle_recommandee or resultat.motif_blocage_externe:
         return 1
     visible = unicodedata.normalize("NFC", observations.texte_visible).casefold().replace("’", "'")
     visible = " ".join(visible.split())
+    logiciels = {logiciel.casefold().strip() for logiciel in observations.logiciels_systemes}
     if (
         set(observations.codes_erreur_normalises) != {"809"}
-        or "vpn windows" not in {logiciel.casefold().strip() for logiciel in observations.logiciels_systemes}
+        or not ("vpn windows" in logiciels or {"windows", "vpn"} <= logiciels)
         or "erreur 809" not in visible or _MESSAGE_TUNNEL[:-1].casefold() not in visible
     ):
         print("L'extraction ne correspond pas entièrement à la capture VPN fictive.")

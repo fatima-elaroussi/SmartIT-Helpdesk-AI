@@ -15,11 +15,15 @@ import streamlit as st
 from modules.application_v2 import analyser_declaration, cle_gemini_disponible
 from modules.audio import AVIS_TRANSMISSION_AUDIO, TAILLE_MAX_AUDIO_OCTETS, StatutAudio, transcrire_audio
 from modules.base_v2 import BaseTicketsV2, STATUTS
+from modules.classification import description_suffisante
 from modules.configuration import CATEGORIES, RACINE_PROJET, VERSION_EXPERIMENTALE, ConfigurationAudio, ConfigurationGemini
 from modules.gemini_v2 import StatutGemini
 from modules.priorite import MATRICE_PRIORITE, PRIORITES
 from modules.tableau_de_bord_v2 import afficher_dashboard
-from modules.vision import AVIS_TRANSMISSION_VISION, TAILLE_MAX_IMAGE_OCTETS, ErreurImage, preparer_image, analyser_image
+from modules.vision import (
+    AVIS_TRANSMISSION_VISION, TAILLE_MAX_IMAGE_OCTETS, ErreurImage, QualiteTexteVision,
+    afficher_unicode_vision, analyser_image, caracteres_unicode_suspects, indices_encodage_suspect, preparer_image,
+)
 
 
 _ESPACES = ("Déclaration d’incident", "Espace technicien", "Tableau de bord")
@@ -199,15 +203,31 @@ def _zones_image(prefixe, apercu):
 
 def _informations_vision(resultat):
     observations = resultat.observations
-    if observations is None:
+    structure = {True: "Valide", False: "Invalide", None: "Non évaluée"}[resultat.json_structure_valide]
+    qualite = {
+        QualiteTexteVision.NON_EVALUEE: "Non évaluée",
+        QualiteTexteVision.A_RELIRE: "Aucune anomalie Unicode ou d’encodage détectée, à relire",
+        QualiteTexteVision.CORRECTION_REQUISE: "Correction manuelle obligatoire",
+    }[resultat.qualite_texte]
+    st.caption(f"Structure JSON · {structure}")
+    if resultat.json_structure_valide and observations is None:
+        st.caption("Cohérence des observations · Rejetée")
+    st.caption(f"Qualité du texte · {qualite}")
+    if resultat.validation_humaine_requise:
+        st.caption("Validation humaine · Confirmation requise après relecture de la capture.")
+    if resultat.correction_manuelle_obligatoire:
         st.warning(resultat.message)
+    if observations is None:
+        if not resultat.correction_manuelle_obligatoire:
+            st.warning(resultat.message)
         if resultat.extraction_brute_non_validee:
             with st.expander("Réponse brute rejetée · relecture uniquement"):
-                st.code(resultat.extraction_brute_non_validee, language="json")
+                st.code(afficher_unicode_vision(resultat.extraction_brute_non_validee), language="json")
         return
-    st.info(resultat.message)
+    if not resultat.correction_manuelle_obligatoire:
+        st.info(resultat.message)
     with st.expander("Informations extraites de la capture"):
-        st.text(observations.texte_visible)
+        st.text(afficher_unicode_vision(observations.texte_visible))
         for titre, valeurs in (
             ("Messages d’erreur", observations.messages_erreur),
             ("Codes normalisés", observations.codes_erreur_normalises),
@@ -217,7 +237,10 @@ def _informations_vision(resultat):
             ("Incertitudes", observations.incertitudes),
         ):
             if valeurs:
-                st.text(f"{titre} — {' · '.join(valeurs)}")
+                st.text(afficher_unicode_vision(f"{titre} — {' · '.join(valeurs)}"))
+        if resultat.correction_manuelle_obligatoire and observations.description_synthetique:
+            st.text("Synthèse initiale · relecture uniquement")
+            st.text(afficher_unicode_vision(observations.description_synthetique))
 
 
 def _image(prefixe, config, disponible):
@@ -243,7 +266,9 @@ def _image(prefixe, config, disponible):
                 with st.spinner("Extraction de la capture…"):
                     resultat = analyser_image(apercu, config, autorisation_externe=True, confidentialite_verifiee=True)
                 st.session_state[f"{prefixe}_extraction"] = resultat
-                if not resultat.saisie_manuelle_recommandee and resultat.observations:
+                if resultat.correction_manuelle_obligatoire:
+                    _texte_propose(prefixe, "")
+                elif not resultat.saisie_manuelle_recommandee and resultat.observations:
                     _texte_propose(prefixe, resultat.observations.description_synthetique or "")
     resultat = st.session_state.get(f"{prefixe}_extraction")
     if resultat is not None:
@@ -391,12 +416,28 @@ def _declaration(base, audio, gemini, cle_gemini):
         st.session_state[f"{prefixe}_urgence_memorise"] = urgence
         empreinte = sha256(texte.encode("utf-8", errors="surrogatepass")).hexdigest()
         signature_confirmation = f"{prefixe}_confirmation_{empreinte}_{id(extraction)}"
+        correction_requise = modalite == "image" and extraction is not None and extraction.correction_manuelle_obligatoire
+        correction_confirmee = False
+        if correction_requise:
+            texte_corrige = (description_suffisante(texte) and not caracteres_unicode_suspects(texte)
+                            and not indices_encodage_suspect(texte) and not extraction.synthese_initiale_inchangee(texte))
+            if texte.strip() and not texte_corrige:
+                st.warning("Rédigez une description relue et corrigée, sans caractère ni encodage suspect.")
+            correction_confirmee = st.checkbox(
+                "J’ai relu la capture et saisi manuellement une description corrigée.",
+                key=f"{signature_confirmation}_correction", disabled=not texte_corrige,
+            ) and texte_corrige
         signataire, accord = st.session_state.get(f"{prefixe}_confirmation_memorisee", (None, False))
         if signature_confirmation not in st.session_state:
             st.session_state[signature_confirmation] = accord and signataire == signature_confirmation
-        confirme = st.checkbox("Je confirme cette description", key=signature_confirmation)
+        confirmation_disponible = not correction_requise or correction_confirmee
+        if not confirmation_disponible:
+            st.session_state[signature_confirmation] = False
+        confirme = st.checkbox("Je confirme cette description", key=signature_confirmation,
+                               disabled=not confirmation_disponible) and confirmation_disponible
         st.session_state[f"{prefixe}_confirmation_memorisee"] = (signature_confirmation, confirme)
-        gemini_disponible = cle_gemini and bool(gemini.modele) and (gemini.classification_active or gemini.assistance_active)
+        gemini_disponible = (not correction_requise and cle_gemini and bool(gemini.modele)
+                            and (gemini.classification_active or gemini.assistance_active))
         cle_accord = f"{signature_confirmation}_gemini"
         lecteur, accord = st.session_state.get(f"{prefixe}_gemini_memorise", (None, False))
         if cle_accord not in st.session_state:
@@ -419,6 +460,7 @@ def _declaration(base, audio, gemini, cle_gemini):
                 resultat = analyser_declaration(
                     texte, modalite=modalite, impact=impact, urgence=urgence, configuration=gemini,
                     confirmation_utilisateur=confirme, autorisation_gemini=autorise and not ml_indisponible, extraction=extraction,
+                    correction_manuelle_confirmee=correction_confirmee,
                 )
             en_cours = (signature, resultat, uuid4().hex)
             st.session_state["analyse_active"] = en_cours
@@ -427,6 +469,9 @@ def _declaration(base, audio, gemini, cle_gemini):
             st.error(str(exc))
     if en_cours:
         _, resultat, cle = en_cours
+        if modalite == "image" and resultat.statut_extraction is not None:
+            st.caption("Description confirmée par l’utilisateur. Extraction Vision "
+                       + ("validée après relecture." if resultat.statut_extraction == "acceptee" else "écartée au profit de la saisie manuelle."))
         _resultat_analyse(resultat)
         if st.button("Créer le ticket", type="primary", key="creer_ticket", icon=":material/add_task:"):
             try:

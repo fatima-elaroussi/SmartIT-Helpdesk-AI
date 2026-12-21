@@ -34,9 +34,12 @@ def analyser_declaration(
     confirmation_utilisateur: bool,
     autorisation_gemini: bool = False,
     extraction: ResultatTranscription | ResultatVision | None = None,
+    correction_manuelle_confirmee: bool = False,
 ) -> AnalyseDeclaration:
     if confirmation_utilisateur is not True:
         raise ValueError("Confirmer la description avant l'analyse.")
+    if isinstance(extraction, ResultatVision) and modalite != "image":
+        raise ValueError("Associer l'extraction Vision à une déclaration image.")
     if not description_suffisante(texte) or len(texte.strip()) > 4000:
         raise ValueError("Décrire l'incident en 4000 caractères au maximum.")
     suspects = caracteres_unicode_suspects(texte)
@@ -74,10 +77,11 @@ def analyser_declaration(
     statut = motif = None
     if modalite == "image" and isinstance(extraction, ResultatVision):
         suite = analyser_description_vision(
-            extraction, texte, moteur=moteur, confirmation_utilisateur=True, impact=impact, urgence=urgence,
+            extraction, texte, moteur=moteur, confirmation_utilisateur=True,
+            correction_manuelle_confirmee=correction_manuelle_confirmee, impact=impact, urgence=urgence,
         )
         analyse = suite.analyse
-        statut = "rejetee" if extraction.saisie_manuelle_recommandee else "acceptee"
+        statut = "acceptee" if suite.extraction_validee_par_utilisateur else "rejetee"
         motif = suite.motif_blocage_externe
     elif modalite == "audio" and isinstance(extraction, ResultatTranscription) and extraction.statut == StatutAudio.TRANSCRIT:
         suite = analyser_transcription(

@@ -1,0 +1,10 @@
+{
+  "texte_visible": "VPN Windows · Capture fictive\n\nErreur 809\n\nLe tunnel VPN n'a pas pu être établi.",
+  "messages_erreur": [],
+  "codes_erreur": ["809"],
+  "logiciels_systemes": ["Windows", "VPN"],
+  "symptomes_observables": [],
+  "description_synthetique": "L'image montre une interface affichant un message d'échec de connexion VPN avec le code d'erreur 809.",
+  "informations_manquantes": [],
+  "incertitudes": []
+}

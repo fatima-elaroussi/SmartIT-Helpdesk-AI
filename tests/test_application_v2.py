@@ -24,7 +24,7 @@ from modules.base_v2 import BaseTicketsV2, ouvrir_sqlite
 from modules.classification import ErreurModele, charger_modele_categorie
 from modules.configuration import RACINE_PROJET, ConfigurationClassification, ModeClassification
 from modules.gemini_v2 import StatutGemini
-from modules.vision import ResultatVision
+from modules.vision import ObservationsVision, QualiteTexteVision, ResultatVision
 from scripts.migrer_sqlite_v2 import migrer_vers_copie
 from scripts.smoke_test_vision import creer_capture_fictive
 from test_base_v2 import TEXTE, _historique_v1
@@ -327,6 +327,123 @@ class TestApplicationV2(unittest.TestCase):
                 self._run()
         ticket = self.repo.lister_tickets()[0]
         self.assertEqual((ticket["modalite"], ticket["statut_extraction"]), ("image", "rejetee"))
+        self.transport.assert_not_called()
+
+    def test_image_unicode_corrompue_exige_reprise_et_confirmation(self):
+        brut = (Path(__file__).parent / "fixtures/vision_vpn_809_structure_valide_unicode.json").read_text(encoding="utf-8")
+        octets = creer_capture_fictive()
+        fichier = SimpleNamespace(name="test.png", size=len(octets), getvalue=lambda: octets)
+        with patch.dict(environ, {
+            "SMARTIT_GEMINI_VISION_ACTIVE": "1", "SMARTIT_GEMINI_CLASSIFICATION_ACTIVE": "1",
+            "SMARTIT_GEMINI_ASSISTANCE_ACTIVE": "1",
+        }), patch("streamlit.file_uploader", return_value=fichier), patch("modules.vision.genai.Client") as client:
+            generation = client.return_value.__enter__.return_value.models.generate_content
+            generation.return_value.text = brut
+            self._run()
+            self.app.radio(key="b0_modalite").set_value("image")
+            self._run()
+            # A previously typed description must not be reused automatically.
+            self.app.text_area(key="b0_image_saisie").set_value(TEXTE)
+            self._run()
+            self._confirmer()
+            next(c for c in self.app.checkbox if "J’ai vérifié" in c.label).check()
+            next(c for c in self.app.checkbox if "aperçu à Gemini" in c.label).check()
+            self._run()
+            self.app.button(key="b0_image_vision").click()
+            self._run()
+            generation.assert_called_once()
+            extraction = self.app.session_state["b0_image_extraction"]
+            self.assertTrue(extraction.json_structure_valide)
+            self.assertEqual(extraction.qualite_texte, QualiteTexteVision.CORRECTION_REQUISE)
+            self.assertEqual(extraction.caracteres_suspects, ("U+0083",))
+            self.assertEqual(extraction.observations.codes_erreur_normalises, ("809",))
+            self.assertEqual(self.app.text_area(key="b0_image_saisie").value, "")
+            self.assertTrue(any("U+0083" in e.value for e in self.app.warning))
+            self.assertTrue(any("Structure JSON · Valide" in c.value for c in self.app.caption))
+            self.assertTrue(any("[U+0083]" in t.value for t in self.app.text))
+            self.assertTrue(self.app.button(key="lancer_analyse").disabled)
+
+            def correction():
+                return next(c for c in self.app.checkbox if "saisi manuellement" in c.label)
+
+            def confirmation():
+                return next(c for c in self.app.checkbox if c.label == "Je confirme cette description")
+
+            for texte_non_corrige in (extraction.observations.description_synthetique, TEXTE + "\u0083"):
+                self.app.text_area(key="b0_image_saisie").set_value(texte_non_corrige)
+                self._run()
+                self.assertTrue(correction().disabled)
+                self.assertTrue(confirmation().disabled)
+                self.assertTrue(self.app.button(key="lancer_analyse").disabled)
+
+            self.app.text_area(key="b0_image_saisie").set_value(TEXTE)
+            self._run()
+            self.assertFalse(correction().disabled)
+            self.assertTrue(confirmation().disabled)
+            self.assertTrue(self.app.button(key="lancer_analyse").disabled)
+            correction().check()
+            self._run()
+            self.assertFalse(confirmation().disabled)
+            self.assertTrue(self.app.button(key="lancer_analyse").disabled)
+            self._confirmer()
+            self.assertFalse(self.app.button(key="lancer_analyse").disabled)
+            # Changing the corrected description invalidates both approvals.
+            corrige = TEXTE + " Le tunnel VPN ne peut pas être établi."
+            self.app.text_area(key="b0_image_saisie").set_value(corrige)
+            self._run()
+            self.assertFalse(correction().value)
+            self.assertTrue(confirmation().disabled)
+            self.assertTrue(self.app.button(key="lancer_analyse").disabled)
+            correction().check()
+            self._run()
+            self._confirmer()
+            self.app.button(key="lancer_analyse").click()
+            self._run()
+            resultat = self.app.session_state["analyse_active"][1]
+            self.assertEqual(resultat.statut_extraction, "rejetee")
+            self.assertEqual(resultat.texte_confirme, corrige)
+            self.assertEqual(resultat.reponses_gemini, 0)
+            self.assertEqual(resultat.analyse.classification.categorie_ml, "Réseau et VPN")
+            self.assertIn("NET-01", [f.fiche.kb_id for f in resultat.analyse.recherche_rag.fiches])
+            self.app.button(key="creer_ticket").click()
+            self._run()
+            ticket = self.repo.lister_tickets()[0]
+            self.assertEqual((ticket["modalite"], ticket["statut_extraction"]), ("image", "rejetee"))
+            generation.assert_called_once()
+        self.transport.assert_not_called()
+
+    def test_image_francaise_valide_conserve_la_prefill_et_la_confirmation(self):
+        octets = creer_capture_fictive()
+        fichier = SimpleNamespace(name="test.png", size=len(octets), getvalue=lambda: octets)
+        description = "Le VPN Windows affiche l’erreur 809. Le tunnel n’a pas pu être établi."
+        observations = ObservationsVision.model_validate({
+            "texte_visible": "VPN Windows · Erreur 809\nLe tunnel VPN n'a pas pu être établi.",
+            "messages_erreur": ["Le tunnel VPN n'a pas pu être établi."], "codes_erreur": ["809"],
+            "logiciels_systemes": ["VPN Windows"], "symptomes_observables": [],
+            "description_synthetique": description, "informations_manquantes": [], "incertitudes": [],
+        })
+        resultat = ResultatVision(StatutGemini.PROPOSITION, "modele-fictif", observations)
+        with patch.dict(environ, {"SMARTIT_GEMINI_VISION_ACTIVE": "1"}), patch(
+            "streamlit.file_uploader", return_value=fichier,
+        ), patch("modules.vision.analyser_image", return_value=resultat) as vision:
+            self._run()
+            self.app.radio(key="b0_modalite").set_value("image")
+            self._run()
+            next(c for c in self.app.checkbox if "J’ai vérifié" in c.label).check()
+            next(c for c in self.app.checkbox if "aperçu à Gemini" in c.label).check()
+            self._run()
+            self.app.button(key="b0_image_vision").click()
+            self._run()
+            self.assertEqual(self.app.text_area(key="b0_image_saisie").value, description)
+            self.assertFalse(any("saisi manuellement" in c.label for c in self.app.checkbox))
+            self.assertTrue(self.app.button(key="lancer_analyse").disabled)
+            self._confirmer()
+            self.app.button(key="lancer_analyse").click()
+            self._run()
+            analyse = self.app.session_state["analyse_active"][1]
+            self.assertEqual(analyse.statut_extraction, "acceptee")
+            self.assertEqual(analyse.texte_confirme, description)
+            vision.assert_called_once()
         self.transport.assert_not_called()
 
     def test_atomicite_et_idempotence_sqlite(self):
