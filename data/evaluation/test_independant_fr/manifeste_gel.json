@@ -1,0 +1,68 @@
+{
+  "version_schema": 1,
+  "statut_gel": "a_preparer",
+  "version_jeu_test": null,
+  "horodatage_gel_utc": null,
+  "coordinateur_alias": null,
+  "approbateurs_alias": [],
+  "protocole": {
+    "fichier": "docs/protocole_evaluation_finale.md",
+    "sha256": null,
+    "revision_code_evaluation": null,
+    "graine_reechantillonnage": null
+  },
+  "collecte": {
+    "langue_cible": "fr",
+    "objectif_tickets": 108,
+    "objectif_par_categorie": 18,
+    "objectif_par_membre": 27,
+    "nombre_recu": null,
+    "nombre_analyse_principale": null,
+    "nombre_analyse_abstention": null,
+    "nombre_exclu": null,
+    "effectifs_finaux_par_categorie": {
+      "Matériel": null,
+      "Réseau et VPN": null,
+      "Accès et mots de passe": null,
+      "Logiciels et applications": null,
+      "Messagerie": null,
+      "Impression": null
+    }
+  },
+  "fichiers_figes": {
+    "jeu_test_fr": {"fichier": null, "sha256": null},
+    "references_humaines": {"fichier": null, "sha256": null},
+    "avis_independants_A": {"fichier": null, "sha256": null},
+    "avis_independants_B": {"fichier": null, "sha256": null},
+    "arbitrages": {"fichier": null, "sha256": null},
+    "registre_exclusions_et_correspondance": {"fichier": null, "sha256": null},
+    "corpus_developpement": {"fichier": null, "sha256": null}
+  },
+  "controle_independance": {
+    "double_annotation_terminee": null,
+    "arbitrages_termines": null,
+    "categories_de_redaction_absentes_des_supports_A_et_B": null,
+    "doublons_et_familles_verifies": null,
+    "recette_et_tests_historiques_exclus": null,
+    "rapport_controle_fuites": {"fichier": null, "sha256": null},
+    "justification_des_exclusions": null,
+    "date_ouverture_references_utc": null
+  },
+  "artefacts": {
+    "v1_categorie": {"version": null, "fichier": null, "sha256": null},
+    "v1_priorite": {"version": null, "fichier": null, "sha256": null},
+    "v2_categorie": {"version_prevue": "v2-exp-001", "version_figee": null, "fichier": null, "sha256": null},
+    "regles_priorite_v2": {"version": null, "fichier": null, "sha256": null},
+    "base_rag": {"version": null, "fichier": null, "sha256": null}
+  },
+  "parametres_prevus": {
+    "seuil_ml_operationnel": 0.60,
+    "seuil_ml_secondaire": 0.70,
+    "seuil_rag": 0.30,
+    "top_k_rag": 3,
+    "contextualisation_rag_par_code": true,
+    "version_gemini_utilisee": null,
+    "version_whisper_utilisee": null,
+    "version_vision_utilisee": null
+  }
+}
