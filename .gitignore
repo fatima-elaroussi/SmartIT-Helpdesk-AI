@@ -18,3 +18,36 @@ __pycache__/
 
 # Base de donnees locale
 tickets.db
+
+# Secrets locaux et variantes de configuration
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Environnements et fichiers temporaires
+.venv*/
+venv/
+.pytest_cache/
+~$*.xlsx
+
+# Journaux et autres extensions SQLite
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Sauvegarde privee et fichiers en attente de validation de publication
+/.smartit-private-backup/
+/data/raw/X_train.csv
+/data/raw/y_train.csv
+/data/raw/X_test.csv
+/data/raw/y_test.csv
+/data/processed/tickets_a_valider.csv
+/data/processed/tickets_entrainement_v2_candidats.csv
+/data/processed/tickets_originaux_nettoyes.csv
+/data/processed/tickets_relecture_simplifiee.csv
+/data/processed/tickets_v2_regles_metier.csv
+/data/validation_humaine/liens_groupement_A.xlsx
+/data/validation_humaine/liens_groupement_B.xlsx
+/data/validation_humaine/relecture_membre_1.xlsx
