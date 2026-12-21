@@ -1,0 +1,51 @@
+{
+  "dataset": "shreyabatra6/it-ticket-triage",
+  "author": "shreyabatra6",
+  "revision": "fbf50955e7b6a8a8ee71fb236a87892cadd5af00",
+  "revision_date_utc": "2026-11-26T11:31:25.000Z",
+  "acquired_at_utc": "2026-12-11T22:22:39+00:00",
+  "snapshot_url": "https://huggingface.co/datasets/shreyabatra6/it-ticket-triage/tree/fbf50955e7b6a8a8ee71fb236a87892cadd5af00",
+  "metadata_url": "https://huggingface.co/api/datasets/shreyabatra6/it-ticket-triage/revision/fbf50955e7b6a8a8ee71fb236a87892cadd5af00?blobs=true",
+  "license": "Apache-2.0",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+  "language_declared": [
+    "en"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/datasets/shreyabatra6/it-ticket-triage/resolve/fbf50955e7b6a8a8ee71fb236a87892cadd5af00/README.md",
+      "bytes": 4756,
+      "sha256": "88dc8d27dc39dcadf224a2722e01bfec4083f0d7785986d35bd3fbbdb4f67655",
+      "reference_verified": "Hugging Face Git blob ID"
+    },
+    {
+      "path": "data/test-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/shreyabatra6/it-ticket-triage/resolve/fbf50955e7b6a8a8ee71fb236a87892cadd5af00/data/test-00000-of-00001.parquet",
+      "bytes": 31559,
+      "sha256": "39e7d2d0e0b203282a9bc246b44cd3f3ca854dc22076ef49e133b0024c8a3e39",
+      "reference_verified": "Hugging Face LFS SHA-256"
+    },
+    {
+      "path": "data/train-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/shreyabatra6/it-ticket-triage/resolve/fbf50955e7b6a8a8ee71fb236a87892cadd5af00/data/train-00000-of-00001.parquet",
+      "bytes": 273061,
+      "sha256": "b298c34c5bc8af396d6970f92486ded6fe548e7ad314303b732b1cbd3fd72837",
+      "reference_verified": "Hugging Face LFS SHA-256"
+    },
+    {
+      "path": "data/validation-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/shreyabatra6/it-ticket-triage/resolve/fbf50955e7b6a8a8ee71fb236a87892cadd5af00/data/validation-00000-of-00001.parquet",
+      "bytes": 30800,
+      "sha256": "371026a9bd395944bed456931a248d91826267b5f03a60ca65e2ef324891d4e1",
+      "reference_verified": "Hugging Face LFS SHA-256"
+    },
+    {
+      "path": "LICENSE-APACHE-2.0.txt",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "reference_verified": "Apache Software Foundation"
+    }
+  ]
+}

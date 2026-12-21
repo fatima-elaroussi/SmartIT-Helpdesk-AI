@@ -1,0 +1,1301 @@
+id_source,source,partition_source,revision_source,template_id,famille_incident,categorie_source,priorite_source,categorie_candidate,priorite_candidate,texte_source_en,texte_fr,traduction_ia,methode_traduction,lot_traduction,statut_traduction,statut_annotation
+tkt-02896,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/0/2,Access/Accounts/0,Access/Accounts,High,Accès et mots de passe,Haute,"Dear IT Support,
+
+It says my password is incorrect but I'm sure it's right. I'm on a Mac. I need this sorted before my 10am meeting. We can't work at all. Separately, who do I ask about a parking permit?
+
+Many thanks,
+Aisha","Bonjour l’équipe du support informatique,
+
+On m’indique que mon mot de passe est incorrect, mais je suis sûr qu’il est bon. Je suis sur Mac. Il faut régler ça avant ma réunion de 10 h. Nous ne pouvons plus du tout travailler. Autre question : à qui dois-je m’adresser pour un permis de stationnement ?
+
+Merci beaucoup,
+Aisha",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-03552,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/0/1,Access/Accounts/0,Access/Accounts,Medium,Accès et mots de passe,Moyenne,"Hiya,
+
+My password expired while I was on leave and now I cannot log in. I can still work but it's frustrating.
+
+thx","Salut,
+
+Mon mot de passe a expiré pendant mon congé et maintenant je ne peux plus me connecter. Je peux encore travailler, mais c’est frustrant.
+
+Merci",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-01807,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/1/1,Access/Accounts/1,Access/Accounts,High,Accès et mots de passe,Haute,"Hi,
+
+I keep getting locked out every morning even after resetting my password. This is the third time I've reported this. I can't do my job until this is fixed.","Bonjour,
+
+Mon compte se verrouille tous les matins, même après avoir réinitialisé mon mot de passe. C’est la troisième fois que je le signale. Je ne peux pas faire mon travail tant que ce n’est pas réglé.",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-03606,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/1/0,Access/Accounts/1,Access/Accounts,Medium,Accès et mots de passe,Moyenne,"Dear IT Support,
+
+My account is locked after too many attempts. Nobody else has mentioned it.
+
+Thank you in advance.
+Priya","Bonjour l’équipe du support informatique,
+
+Mon compte est verrouillé après un trop grand nombre de tentatives. Personne d’autre n’en a parlé.
+
+Merci d’avance.
+Priya",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-01225,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/2/2,Access/Accounts/2,Access/Accounts,Medium,Accès et mots de passe,Moyenne,"Dear Service Desk,
+
+It says my verification code is wrong every time. It's making everything take twice as long. No rush.
+
+Kind regards,
+Grace","Bonjour l’équipe du service d’assistance,
+
+On m’indique à chaque fois que mon code de vérification est incorrect. Tout me prend deux fois plus de temps. Rien ne presse.
+
+Cordialement,
+Grace",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-03374,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/2/0,Access/Accounts/2,Access/Accounts,High,Accès et mots de passe,Haute,i got a new phone and the authenticator app no longer has my work account. whenever is convenient.,J’ai changé de téléphone et mon compte professionnel n’apparaît plus dans l’application d’authentification. Quand vous aurez le temps.,oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-00749,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/3/2,Access/Accounts/3,Access/Accounts,Medium,Accès et mots de passe,Moyenne,"Dear Service Desk,
+
+Can I get edit rights on the Finance shared drive? I only have read-only. I moved from Marketing last month.
+
+My manager Arjun has approved it. My manager asked me to raise a ticket. Would be good to get this sorted this week.
+
+Many thanks,
+Arjun","Bonjour l’équipe du service d’assistance,
+
+Puis-je avoir des droits de modification sur le lecteur partagé de la Finance ? Je n’ai que l’accès en lecture seule. J’ai quitté le Marketing le mois dernier.
+
+Mon responsable Arjun a donné son accord. Mon responsable m’a demandé d’ouvrir un ticket. Ce serait bien de régler ça cette semaine.
+
+Merci beaucoup,
+Arjun",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-01737,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/3/1,Access/Accounts/3,Access/Accounts,High,Accès et mots de passe,Haute,"Hi
+
+I get 'Access denied' when I open the Contracts folder, I had access last week. This is my first week so sorry if it's a silly question. I'm presenting to a client this afternoon. I'm completely stuck.
+
+Sent from my iPhone","Bonjour,
+
+J’obtiens « Access denied » quand j’ouvre le dossier Contracts. J’y avais accès la semaine dernière. C’est ma première semaine, désolé si la question est bête. Je fais une présentation à un client cet après-midi. Je suis complètement bloqué.
+
+Envoyé de mon iPhone",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-02466,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/3/0,Access/Accounts/3,Access/Accounts,Low,Accès et mots de passe,Basse,"Dear Service Desk,
+
+I need access to the Projects folder on SharePoint for the audit. I already restarted my laptop. It's more of a request than a problem. It's only affecting me as far as I know.
+
+Many thanks,
+Kwame","Bonjour l’équipe du service d’assistance,
+
+J’ai besoin d’accéder au dossier Projects sur SharePoint pour l’audit. J’ai déjà redémarré mon portable. C’est plutôt une demande qu’un problème. À ma connaissance, ça ne touche que moi.
+
+Merci beaucoup,
+Kwame",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-01433,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/4/0,Access/Accounts/4,Access/Accounts,Low,Accès et mots de passe,Basse,"Hi!
+
+i need an account for the erp, my manager has approved it. i need the same access as tom.
+
+the ticket from last month was closed without a fix. no rush. i can manage without it for now.
+
+Thanks a lot","Salut !
+
+Il me faut un compte pour l’ERP, mon responsable a donné son accord. Il me faut les mêmes accès que Tom.
+
+Le ticket du mois dernier a été fermé sans résolution. Rien ne presse. Je peux m’en passer pour le moment.
+
+Merci beaucoup",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-02279,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/4/1,Access/Accounts/4,Access/Accounts,Medium,Accès et mots de passe,Moyenne,"Good morning,
+
+I can log in to the expenses portal but I can't see the approvals screen anymore. It's only affecting me as far as I know.
+
+Best regards,
+Tom (Finance)","Bonjour,
+
+Je peux me connecter au portail des notes de frais, mais je ne vois plus l’écran des validations. À ma connaissance, ça ne touche que moi.
+
+Cordialement,
+Tom (Finance)",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-02678,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/4/2,Access/Accounts/4,Access/Accounts,High,Accès et mots de passe,Haute,"Hi IT,
+
+My Workday access was removed after my team change. I'm presenting to a client this afternoon. I can't do any work at all.","Bonjour l’équipe informatique,
+
+Mon accès à Workday a été supprimé après mon changement d’équipe. Je fais une présentation à un client cet après-midi. Je ne peux plus du tout travailler.",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-00173,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/5/0,Access/Accounts/5,Access/Accounts,Medium,Accès et mots de passe,Moyenne,"Hello team,
+
+Fatima joins Marketing on Friday; please create their network account and email. Their line manager is Fatima.
+
+They need the standard Marketing access. I already restarted my machine.
+
+Thanks and regards,
+Fatima","Bonjour l’équipe,
+
+Fatima rejoint le Marketing vendredi. Merci de créer son compte réseau et sa messagerie. Fatima est son responsable hiérarchique.
+
+Il lui faut les accès habituels du Marketing. J’ai déjà redémarré mon poste.
+
+Merci et cordialement,
+Fatima",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-00945,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/5/0,Access/Accounts/5,Access/Accounts,High,Accès et mots de passe,Haute,"Morning all,
+
+Kwame joins Customer Support on Tuesday; please create their network account and email. Their line manager is Kwame. They need the standard Customer Support access.
+
+thx","Bonjour à tous,
+
+Kwame rejoint le support client mardi. Merci de créer son compte réseau et sa messagerie. Kwame est son responsable hiérarchique. Il lui faut les accès habituels du support client.
+
+Merci",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-02540,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/5/0,Access/Accounts/5,Access/Accounts,Low,Accès et mots de passe,Basse,"Dear Sir/Madam,
+
+Tom joins Logistics on Friday; kindly create their network account and email. They need the standard Logistics access.
+
+Thanks and regards,
+Tom","Madame, Monsieur,
+
+Tom rejoint la Logistique vendredi. Merci de créer son compte réseau et sa messagerie. Il lui faut les accès habituels de la Logistique.
+
+Merci et cordialement,
+Tom",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-00330,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/6/0,Access/Accounts/6,Access/Accounts,High,Accès et mots de passe,Haute,"Respected IT team,
+
+Sophie leaves on Tuesday, please disable their accounts at 5pm. Please forward their email to their manager. It's only affecting me as far as I know. It's making everything take twice as long. This needs immediate attention.
+
+Please revert at the earliest.","Bonjour l’équipe informatique,
+
+Sophie quitte l’entreprise mardi. Merci de désactiver ses comptes à 17 h. Merci de transférer ses courriels à son responsable. À ma connaissance, ça ne touche que moi. Tout me prend deux fois plus de temps. Il faut intervenir sans attendre.
+
+Merci de me répondre au plus vite.",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-02440,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/6/0,Access/Accounts/6,Access/Accounts,Medium,Accès et mots de passe,Moyenne,"Hi!
+
+Priya leaves on Friday, please disable their accounts at 5pm. I already restarted my laptop. It keeps interrupting my work. In the next few days if possible.
+
+Thanks a lot","Salut !
+
+Priya quitte l’entreprise vendredi. Merci de désactiver ses comptes à 17 h. J’ai déjà redémarré mon portable. Ça interrompt sans arrêt mon travail. Dans les prochains jours si possible.
+
+Merci beaucoup",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-02973,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/6/0,Access/Accounts/6,Access/Accounts,Low,Accès et mots de passe,Basse,"sophie leaves on tomorrow, please disable their acccounts at 5pm. hr has confirmed the date. pllease forward their email to their manager.
+
+ticket number from last time was inc010482. only me so far. whenever you get a chance.
+
+Sent from my iPhone","Sophie quitte l’entreprise demain. Merci de désactiver ses comptes à 17 h. Les RH ont confirmé la date. Merci de transférer ses courriels à son responsable.
+
+Le numéro du ticket précédent était inc010482. Seulement moi pour l’instant. Quand vous aurez le temps.
+
+Envoyé de mon iPhone",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-01032,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/7/0,Access/Accounts/7,Access/Accounts,Medium,Accès et mots de passe,Moyenne,"Hiya,
+
+a contractors contract ended last week but they can still log in to confluence. ticket number from last time was inc08482. just me, my colleagues are fine.
+
+cheers, Rahul","Salut,
+
+Le contrat d’un prestataire s’est terminé la semaine dernière, mais cette personne peut encore se connecter à Confluence. Le numéro du ticket précédent était inc08482. Ça ne touche que moi, mes collègues n’ont pas de problème.
+
+Merci, Rahul",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-02287,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/7/1,Access/Accounts/7,Access/Accounts,High,Accès et mots de passe,Haute,"Respected IT team,
+
+Someone who left last month still has an active account in Workday. HR confirmed their end date.
+
+My manager asked me to raise a ticket. I can't do my job until this is fixed. Separately, is it okay to use my personal USB stick for presentations?
+
+Please revert at the earliest.","Bonjour l’équipe informatique,
+
+Une personne partie le mois dernier a toujours un compte actif dans Workday. Les RH ont confirmé sa date de départ.
+
+Mon responsable m’a demandé d’ouvrir un ticket. Je ne peux pas faire mon travail tant que ce n’est pas réglé. Autre question : puis-je utiliser ma clé USB personnelle pour des présentations ?
+
+Merci de me répondre au plus vite.",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-00225,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/8/0,Access/Accounts/8,Access/Accounts,High,Accès et mots de passe,Haute,"Dear Sir/Madam,
+
+Single sign-on is failing with an 'AADSTS50011' error when we open Confluence. I'm completely stuck.
+
+Kindly help on priority.","Madame, Monsieur,
+
+L’authentification unique échoue avec l’erreur « AADSTS50011 » quand nous ouvrons Confluence. Je suis complètement bloqué.
+
+Merci de traiter la demande en priorité.",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-02482,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Access/Accounts/8/1,Access/Accounts/8,Access/Accounts,Medium,Accès et mots de passe,Moyenne,"Hiya,
+
+We can't log in to NetSuite this morning, it loops back to the login page. It keeps interrupting my work. Sometime this week would be great. Just me, my colleagues are fine.
+
+Thanks a lot","Salut,
+
+Nous n’arrivons pas à nous connecter à NetSuite ce matin. On revient en boucle sur la page de connexion. Ça interrompt sans arrêt mon travail. Ce serait bien de régler ça cette semaine. Ça ne touche que moi, mes collègues n’ont pas de problème.
+
+Merci beaucoup",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-00993,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/0/2,Email/0,Email,High,Messagerie,Haute,"Dear IT Support,
+
+My inbox stopped updating, the last email I got was hours ago. Nothing in the junk folder either. I can't do my job until this is fixed. It's only affecting me as far as I know. We have a deadline at 2pm today.
+
+Best regards,
+Elena (HR)","Bonjour l’équipe du support informatique,
+
+Ma boîte de réception ne se met plus à jour. Le dernier courriel que j’ai reçu remonte à plusieurs heures. Rien non plus dans les indésirables. Je ne peux pas faire mon travail tant que ce n’est pas réglé. À ma connaissance, ça ne touche que moi. Nous avons une échéance aujourd’hui à 14 h.
+
+Cordialement,
+Elena (RH)",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-01299,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/0/0,Email/0,Email,Low,Messagerie,Basse,"Morning all,
+
+i haven't received any external emails since the update last night. internal emails arrive fine.
+
+nothing in the junk folder either. not urgent. it's more of a request than a problem.
+
+Thanks a lot","Bonjour à tous,
+
+Je n’ai reçu aucun courriel externe depuis la mise à jour d’hier soir. Les courriels internes arrivent bien.
+
+Rien non plus dans les indésirables. Ce n’est pas urgent. C’est plutôt une demande qu’un problème.
+
+Merci beaucoup",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-01313,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/0/1,Email/0,Email,Medium,Messagerie,Moyenne,"Dear IT Support,
+
+Emails from one of our clients aren't arriving, they say they sent them.
+
+Best regards,
+James (Engineering)","Bonjour l’équipe du support informatique,
+
+Les courriels d’un de nos clients n’arrivent pas. De son côté, il dit les avoir envoyés.
+
+Cordialement,
+James (Ingénierie)",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-01625,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/1/1,Email/1,Email,Medium,Messagerie,Moyenne,"Hiya,
+
+My emails are stuck in the Outbox. Only me so far.","Salut,
+
+Mes courriels restent bloqués dans la boîte d’envoi. Seulement moi pour l’instant.",oui,Traduction directe par Codex,1,À relire,Projection des étiquettes source à valider
+tkt-01631,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/1/2,Email/1,Email,High,Messagerie,Haute,"I get 'Mailbox full' when I try to send anything. Sending from webmail works. Only me so far. I'm losing time everry day because of this. Payroll has to be submitted by end of day.
+
+thanks!","J’obtiens « Mailbox full » dès que j’essaie d’envoyer quelque chose. L’envoi depuis le webmail fonctionne. Seulement moi pour l’instant. Ça me fait perdre du temps tous les jours. La paie doit être soumise d’ici la fin de la journée.
+
+Merci !",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-01701,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/1/0,Email/1,Email,Low,Messagerie,Basse,"Dear Sir/Madam,
+
+Every email I send to external addresses bounces back with '550 5.7.1'. The internet works fine. This is my first week so sorry if it's a silly question. It's not a big deal.
+
+Kindly help on priority.","Madame, Monsieur,
+
+Tous les courriels que j’envoie à des adresses externes me reviennent avec « 550 5.7.1 ». Internet fonctionne bien. C’est ma première semaine, désolé si la question est bête. Ce n’est pas bien grave.
+
+Merci de traiter la demande en priorité.",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-01735,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/2/0,Email/2,Email,Low,Messagerie,Basse,"Dear IT Support,
+
+Outlook is stuck on 'Loading profile'. I restarted Outlook and my machine. I have a workaround for now. In the next few days if possible.
+
+Thank you in advance.
+Hannah","Bonjour l’équipe du support informatique,
+
+Outlook reste bloqué sur « Loading profile ». J’ai redémarré Outlook et mon poste. J’ai une solution de contournement pour le moment. Dans les prochains jours si possible.
+
+Merci d’avance.
+Hannah",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-01830,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/2/0,Email/2,Email,High,Messagerie,Haute,Outlook is stuck on 'Loading profile'. I'm ccompletely stuck.,Outlook reste bloqué sur « Loading profile ». Je suis complètement bloqué.,oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-01849,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/2/2,Email/2,Email,Medium,Messagerie,Moyenne,"Good morning,
+
+Outlook search doesn't find any emails older than a week. Webmail works fine. It keeps interrupting my work. Sometime this week would be great. Only me so far.
+
+Many thanks,
+Omar","Bonjour,
+
+La recherche dans Outlook ne trouve aucun courriel de plus d’une semaine. Le webmail fonctionne bien. Ça interrompt sans arrêt mon travail. Ce serait bien de régler ça cette semaine. Seulement moi pour l’instant.
+
+Merci beaucoup,
+Omar",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-00077,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/3/2,Email/3,Email,High,Messagerie,Haute,I need send-as permission for the support@ shared mailbox. I can't do my job until this is fixed.,Il me faut l’autorisation d’envoyer en tant que la boîte partagée support@. Je ne peux pas faire mon travail tant que ce n’est pas réglé.,oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-00396,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/3/2,Email/3,Email,Low,Messagerie,Basse,"Dear IT Support,
+
+I need send-as permission for the finance-approvals group. My manager Rahul approved this. No rush. Separately, the printer by the kitchen is low on toner.
+
+Best regards,
+Rahul (Customer Support)","Bonjour l’équipe du support informatique,
+
+Il me faut l’autorisation d’envoyer en tant que le groupe finance-approvals. Mon responsable Rahul a donné son accord. Rien ne presse. Autre chose : l’imprimante près de la cuisine manque de toner.
+
+Cordialement,
+Rahul (support client)",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-00947,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/3/0,Email/3,Email,Medium,Messagerie,Moyenne,"Dear IT Support,
+
+Please add me to the sales-team distribution list. Others in HR already have it. Would be good to get this sorted this week. It's slowing me down quite a bit. Only me so far.
+
+Many thanks,
+Elena","Bonjour l’équipe du support informatique,
+
+Merci de m’ajouter à la liste de diffusion sales-team. D’autres personnes aux RH y ont déjà accès. Ce serait bien de régler ça cette semaine. Ça me ralentit pas mal. Seulement moi pour l’instant.
+
+Merci beaucoup,
+Elena",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-00713,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/4/0,Email/4,Email,Medium,Messagerie,Moyenne,"My calendar on my phone doesnt show the meetings I accpt on my computer. I checked the time zone settings. Please could it be fixed today?
+
+Sent from Outlook for Android","Le calendrier de mon téléphone n’affiche pas les réunions que j’accepte sur mon ordinateur. J’ai vérifié les paramètres de fuseau horaire. Pourriez-vous régler ça aujourd’hui ?
+
+Envoyé d’Outlook pour Android",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-01740,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/4/1,Email/4,Email,High,Messagerie,Haute,"Hi,
+
+Meeting invites I send show an hour off for people in other time zones. Please actually fix it this time. Not urgent.
+
+Thanks.","Bonjour,
+
+Les invitations que j’envoie affichent un décalage d’une heure pour les personnes dans d’autres fuseaux horaires. Merci de vraiment régler ça cette fois. Ce n’est pas urgent.
+
+Merci.",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-03874,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/4/1,Email/4,Email,Low,Messagerie,Basse,"Hi
+
+Meeting invites I send show an hour off for people in other time zones. No rush. I can manage without it for now.
+
+Sent from Outlook for Android","Bonjour,
+
+Les invitations que j’envoie affichent un décalage d’une heure pour les personnes dans d’autres fuseaux horaires. Rien ne presse. Je peux m’en passer pour le moment.
+
+Envoyé d’Outlook pour Android",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-00968,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/5/1,Email/5,Email,High,Messagerie,Haute,"Dear Sir/Madam,
+
+How do I archive old emails? My mailbox is at 49.5 GB. I've already emptied deleted items. Just me, my colleagues are fine. It's not a big deal.
+
+Kindly help on priority.","Madame, Monsieur,
+
+Comment archiver mes anciens courriels ? Ma boîte est à 49,5 Go. J’ai déjà vidé les éléments supprimés. Ça ne touche que moi, mes collègues n’ont pas de problème. Ce n’est pas bien grave.
+
+Merci de traiter la demande en priorité.",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-01178,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/5/1,Email/5,Email,Low,Messagerie,Basse,"Hello IT team,
+
+How do I archive old emails? My mailbox is at 49.5 GB. I've already emptied deleted items. Ticket number from last time was INC06482.
+
+Kind regards,
+Aisha","Bonjour l’équipe informatique,
+
+Comment archiver mes anciens courriels ? Ma boîte est à 49,5 Go. J’ai déjà vidé les éléments supprimés. Le numéro du ticket précédent était INC06482.
+
+Cordialement,
+Aisha",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-03448,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/5/0,Email/5,Email,Medium,Messagerie,Moyenne,"I keep getting warnings that my mailbox is almost full. My manager asked me to raise a ticket. It keeps interrupting my work.
+
+Thanks a lot","Je reçois sans arrêt des avertissements m’indiquant que ma boîte de réception est presque pleine. Mon responsable m’a demandé d’ouvrir un ticket. Ça interrompt sans arrêt mon travail.
+
+Merci beaucoup",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-00364,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/6/1,Email/6,Email,Low,Messagerie,Basse,"Hi IT,
+
+can you help me set up work email on my new android phone? it's only affecting me as far as i know.
+
+cheers, Aisha","Bonjour l’équipe informatique,
+
+Pouvez-vous m’aider à configurer ma messagerie professionnelle sur mon nouveau téléphone Android ? À ma connaissance, ça ne touche que moi.
+
+Merci, Aisha",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-00593,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/6/1,Email/6,Email,Medium,Messagerie,Moyenne,"Hi IT,
+
+can you help me set up work email on my new android phone? i'm using the outlook app. i'm working from home today.
+
+thx","Bonjour l’équipe informatique,
+
+Pouvez-vous m’aider à configurer ma messagerie professionnelle sur mon nouveau téléphone Android ? J’utilise l’application Outlook. Je travaille de chez moi aujourd’hui.
+
+Merci",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-03302,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/7/2,Email/7,Email,High,Messagerie,Haute,"Hi
+
+The invoices@ amilbox stopped receiving, and customers send payment confirmations there. Webmail shows the same.
+
+Sent from my phone, sorry for typos","Bonjour,
+
+La boîte invoices@ ne reçoit plus de courriels. Les clients y envoient leurs confirmations de paiement. Même chose sur le webmail.
+
+Envoyé de mon téléphone, désolé pour les fautes",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-00036,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/8/1,Email/8,Email,Medium,Messagerie,Moyenne,"Dear IT Support,
+
+PDF attachments arrive as winmail.dat for the people I send them to. It's a scanned contract. It keeps interrupting my work. Would be good to get this sorted this week.
+
+Kind regards,
+Elena","Bonjour l’équipe du support informatique,
+
+Les pièces jointes PDF arrivent sous le nom winmail.dat chez les destinataires. Il s’agit d’un contrat numérisé. Ça interrompt sans arrêt mon travail. Ce serait bien de régler ça cette semaine.
+
+Cordialement,
+Elena",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-01895,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/8/0,Email/8,Email,High,Messagerie,Haute,"Morning all,
+
+i cant send a 30 mb file, it says it exceeds the size limit. its a scanned contract. im in the leeds office this week.
+
+Thanks a lot","Bonjour à tous,
+
+Je ne peux pas envoyer un fichier de 30 Mo. On m’indique qu’il dépasse la taille maximale. C’est un contrat numérisé. Je suis au bureau de Leeds cette semaine.
+
+Merci beaucoup",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-03698,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Email/8/0,Email/8,Email,Low,Messagerie,Basse,"Good morning,
+
+I can't send a 30 MB file, it says it exceeds the size limit.
+
+Best regards,
+Olga (Procurement)","Bonjour,
+
+Je ne peux pas envoyer un fichier de 30 Mo. On m’indique qu’il dépasse la taille maximale.
+
+Cordialement,
+Olga (Achats)",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-00243,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/0/3,Hardware/0,Hardware,Medium,Matériel,Moyenne,"Hiya,
+
+My desktop PC won't start, it just beeps three times when I press the power button. The charging light blinks orange. I held the poower button for 30 seconds like the guide says.
+
+I'm on a Mac. I can still work but it's frustrating. Would be good to get this sorted this week.
+
+cheers, Grace","Salut,
+
+Mon PC fixe ne démarre plus. Il émet simplement trois bips quand j’appuie sur le bouton d’alimentation. Le voyant de charge clignote en orange. J’ai maintenu le bouton d’alimentation enfoncé pendant 30 secondes, comme indiqué dans le guide.
+
+Je suis sur Mac. Je peux encore travailler, mais c’est frustrant. Ce serait bien de régler ça cette semaine.
+
+Merci, Grace",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-02829,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/0/1,Hardware/0,Hardware,High,Matériel,Haute,"Morning all,
+
+I press the power button and nothing happens, even when its plugged in. Ive tried a different charger. I already restarted my laptop. I cant do any work at all. Please could it be fixed today?
+
+Thanks a lot","Bonjour à tous,
+
+J’appuie sur le bouton d’alimentation et il ne se passe rien, même quand l’appareil est branché. J’ai essayé un autre chargeur. J’ai déjà redémarré mon portable. Je ne peux plus du tout travailler. Pourriez-vous régler ça aujourd’hui ?
+
+Merci beaucoup",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-01686,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/1/0,Hardware/1,Hardware,Low,Matériel,Basse,"Dear Service Desk,
+
+My laptop screen flickers, especially when I join Teams calls. It's making everything take twice as long.
+
+Kind regards,
+Elena","Bonjour l’équipe du service d’assistance,
+
+L’écran de mon portable clignote, surtout quand je rejoins des appels Teams. Tout me prend deux fois plus de temps.
+
+Cordialement,
+Elena",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-03334,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/1/3,Hardware/1,Hardware,Medium,Matériel,Moyenne,"Hi!
+
+The sceen goes dim and I can't change the brightness. Restarting doesn't help. I'm losing time every day because of this. Sometime this week would be great. It's only affecting me as far as I know.
+
+cheers, Kwame","Salut !
+
+L’écran s’assombrit et je ne peux pas changer la luminosité. Redémarrer n’aide pas. Ça me fait perdre du temps tous les jours. Ce serait bien de régler ça cette semaine. À ma connaissance, ça ne touche que moi.
+
+Merci, Kwame",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-03492,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/1/1,Hardware/1,Hardware,High,Matériel,Haute,"Hi
+
+I dropped my Dell XPS 13 and now the screen has a crack across the corner. I cant do my job until this is fixed.
+
+Sent from my phone, sorry for typos","Bonjour,
+
+J’ai fait tomber mon Dell XPS 13 et l’écran est maintenant fissuré dans un coin. Je ne peux pas faire mon travail tant que ce n’est pas réglé.
+
+Envoyé de mon téléphone, désolé pour les fautes",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-00808,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/10/0,Hardware/10,Hardware,High,Matériel,Haute,"I spilled coffee on my keyboard and now some keys don't work.
+
+Sent from my phone, sorry for typos","J’ai renversé du café sur mon clavier et certaines touches ne fonctionnent plus.
+
+Envoyé de mon téléphone, désolé pour les fautes",oui,Traduction directe par Codex,2,À relire,Projection des étiquettes source à valider
+tkt-03239,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/10/1,Hardware/10,Hardware,Medium,Matériel,Moyenne,"Hello IT team,
+
+I knocked a glass of water over my HP EliteBook 840 and it switched off. It keeps interrupting my work.
+
+Many thanks,
+Hannah","Bonjour l’équipe informatique,
+
+J’ai renversé un verre d’eau sur mon HP EliteBook 840 et il s’est éteint. Ça interrompt sans arrêt mon travail.
+
+Merci beaucoup,
+Hannah",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-00056,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/2/2,Hardware/2,Hardware,Medium,Matériel,Moyenne,"Respected IT team,
+
+My external display goes black every few minutes when I'm docked. Whenever is convenient.
+
+Kindly do the needful.","Bonjour l’équipe informatique,
+
+Mon écran externe devient noir toutes les quelques minutes quand mon ordinateur est branché à la station d’accueil. Quand vous aurez le temps.
+
+Merci de faire le nécessaire.",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-01365,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/2/1,Hardware/2,Hardware,High,Matériel,Haute,The dock stopped charging my laptop and the screens stay black. Whenever is convenient.,La station d’accueil ne recharge plus mon portable et les écrans restent noirs. Quand vous aurez le temps.,oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-03087,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/2/0,Hardware/2,Hardware,Low,Matériel,Basse,"hey team
+
+My LG ultrawide isnt detected when I connect through the docking station. It works if I plug the monitor straight into the laptop. Not urgent. Im losing time every day because of this.
+
+Thanks a lot","Salut l’équipe,
+
+Mon écran LG ultralarge n’est pas détecté quand je passe par la station d’accueil. Il fonctionne si je le branche directement au portable. Ce n’est pas urgent. Ça me fait perdre du temps tous les jours.
+
+Merci beaucoup",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-00946,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/3/1,Hardware/3,Hardware,High,Matériel,Haute,"Morning all,
+
+could i get a new webcam? mine is falling apart. i'm in the austin office this week. nnobody else has mentioned it. i can still work but it's frustrating.
+
+thanks!","Bonjour à tous,
+
+Pourrais-je avoir une nouvelle webcam ? La mienne tombe en morceaux. Je suis au bureau d’Austin cette semaine. Personne d’autre n’en a parlé. Je peux encore travailler, mais c’est frustrant.
+
+Merci !",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-01600,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/3/3,Hardware/3,Hardware,Low,Matériel,Basse,"Hi!
+
+My computer doesnt recognise my headset anymore. A colleagues one works on my laptop, so its the device. It keeps interrupting my work. Unrelated, but the coffee machine is broken again!
+
+thx","Salut !
+
+Mon ordinateur ne reconnaît plus mon casque. Celui d’un collègue fonctionne sur mon portable, donc c’est le casque qui pose problème. Ça interrompt sans arrêt mon travail. Rien à voir, mais la machine à café est encore en panne !
+
+Merci",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-02079,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/3/0,Hardware/3,Hardware,Medium,Matériel,Moyenne,"Good morning,
+
+My webcam stopped working, I think it's broken.
+
+Thank you in advance.
+Arjun","Bonjour,
+
+Ma webcam ne fonctionne plus, je pense qu’elle est en panne.
+
+Merci d’avance.
+Arjun",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-00431,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/4/1,Hardware/4,Hardware,High,Matériel,Haute,"Hi,
+
+The battery icon says 'plugged in, not charging'. Honestly this keeps happening. I can't do any work at all.
+
+Rahul","Bonjour,
+
+L’icône de la batterie affiche « plugged in, not charging ». Franchement, ça n’arrête pas de se produire. Je ne peux plus du tout travailler.
+
+Rahul",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-01372,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/4/1,Hardware/4,Hardware,Low,Matériel,Basse,"Hi
+
+the battery icon says 'plugged in, not charging'. i can manage without it for now.
+
+Sent from my phone, sorry for typos","Bonjour,
+
+L’icône de la batterie affiche « plugged in, not charging ». Je peux m’en passer pour le moment.
+
+Envoyé de mon téléphone, désolé pour les fautes",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-01607,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/4/1,Hardware/4,Hardware,Medium,Matériel,Moyenne,"The battery icon says 'plugged in, not charging'. The computer is about three years old.
+
+Battery health in settings says 'Service recommended'. It's making everything take twice as long.
+
+Thanks a lot","L’icône de la batterie affiche « plugged in, not charging ». L’ordinateur a environ trois ans.
+
+Dans les paramètres, l’état de la batterie indique « Service recommended ». Tout me prend deux fois plus de temps.
+
+Merci beaucoup",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-00987,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/5/1,Hardware/5,Hardware,Medium,Matériel,Moyenne,"hey team
+
+my macbook pro gets so hot it switches itself off during video calls. i keep it on a desk, not on my lap. would be good to get this sorted this week. i'm losing time every day because of this.
+
+thx","Salut l’équipe,
+
+Mon MacBook Pro chauffe tellement qu’il s’éteint tout seul pendant les appels vidéo. Je le pose sur un bureau, pas sur mes genoux. Ce serait bien de régler ça cette semaine. Ça me fait perdre du temps tous les jours.
+
+Merci",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-01041,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/5/0,Hardware/5,Hardware,High,Matériel,Haute,"The laptop gets very hot and the fan is loud all the time. I cannot do any work at all. Its only affecting me as far as I know.
+
+thanks!","Le portable chauffe beaucoup et le ventilateur fait du bruit en permanence. Je ne peux plus du tout travailler. À ma connaissance, ça ne touche que moi.
+
+Merci !",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-01258,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/5/0,Hardware/5,Hardware,Low,Matériel,Basse,"Hello IT team,
+
+The laptop gets very hot and the fan is loud all the time. Sometime this week would be great.
+
+Many thanks,
+Priya","Bonjour l’équipe informatique,
+
+Le portable chauffe beaucoup et le ventilateur fait du bruit en permanence. Ce serait bien de régler ça cette semaine.
+
+Merci beaucoup,
+Priya",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-00502,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/6/1,Hardware/6,Hardware,Medium,Matériel,Moyenne,"Hello team,
+
+We have a new hire starting on Monday, can we get a ThinkPad X1 Carbon set up for them? Same setup as the rest of Procurement please. Could someone look at it before Monday? It keeps interrupting my work.
+
+Please revert at the earliest.","Bonjour l’équipe,
+
+Une nouvelle recrue commence lundi. Pourriez-vous lui préparer un ThinkPad X1 Carbon ? Avec la même configuration que le reste du service des Achats, s’il vous plaît. Quelqu’un pourrait-il s’en occuper avant lundi ? Ça interrompt sans arrêt mon travail.
+
+Merci de me répondre au plus vite.",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-02113,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/6/0,Hardware/6,Hardware,Low,Matériel,Basse,"Good morning,
+
+Priya starts in HR next week and will need a laptop and two monitors. They'll be based in the Berlin office. I'm in the Berlin office this week. It's more of a request than a problem. Just me, my colleagues are fine. Not urgent.
+
+Many thanks,
+Priya","Bonjour,
+
+Priya commence aux RH la semaine prochaine et aura besoin d’un portable et de deux écrans. Son poste sera basé au bureau de Berlin. Je suis au bureau de Berlin cette semaine. C’est plutôt une demande qu’un problème. Ça ne touche que moi, mes collègues n’ont pas de problème. Ce n’est pas urgent.
+
+Merci beaucoup,
+Priya",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-02494,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/6/0,Hardware/6,Hardware,High,Matériel,Haute,Olga starts in Legal next week and will need a laptop and two monitors. We need help right now.,Olga rejoint le service juridique la semaine prochaine et aura besoin d’un portable et de deux écrans. Nous avons besoin d’aide tout de suite.,oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-02061,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/7/2,Hardware/7,Hardware,Medium,Matériel,Moyenne,"Dear IT Support,
+
+My work mobile's screen cracked and the touch doesn't respond in one corner. Would be good to get this sorted this week. I have a workaround for now.
+
+Many thanks,
+Sophie","Bonjour l’équipe du support informatique,
+
+L’écran de mon téléphone professionnel est fissuré et le tactile ne répond pas dans un coin. Ce serait bien de régler ça cette semaine. J’ai une solution de contournement pour le moment.
+
+Merci beaucoup,
+Sophie",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-02696,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/7/2,Hardware/7,Hardware,High,Matériel,Haute,"hey team
+
+My work mobile's screen cracked and the touch doesn't respond in one corner. I'm completely stuck. Every minute coounts here. It's only affecting me as far as I know.","Salut l’équipe,
+
+L’écran de mon téléphone professionnel est fissuré et le tactile ne répond pas dans un coin. Je suis complètement bloqué. Chaque minute compte. À ma connaissance, ça ne touche que moi.",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-03245,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/7/1,Hardware/7,Hardware,Low,Matériel,Basse,"Morning all,
+
+The company iPhone I was given wont charge anymore. Its slowing me down quite a bit.","Bonjour à tous,
+
+L’iPhone que l’entreprise m’a fourni ne se recharge plus. Ça me ralentit pas mal.",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-01457,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/8/1,Hardware/8,Hardware,Medium,Matériel,Moyenne,"Hello team,
+
+The conference camera in Thames isn't working. We tried both HDMI cables on the table. The room panel says the device is offline.
+
+The remote has new batteries. Whenever you get a chance. Just me, my colleagues are fine.
+
+Kindly do the needful.","Bonjour l’équipe,
+
+La caméra de visioconférence de la salle Thames ne fonctionne pas. Nous avons essayé les deux câbles HDMI sur la table. Le panneau de commande de la salle indique que l’appareil est hors ligne.
+
+Les piles de la télécommande sont neuves. Quand vous aurez le temps. Ça ne touche que moi, mes collègues n’ont pas de problème.
+
+Merci de faire le nécessaire.",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-03287,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/8/0,Hardware/8,Hardware,Low,Matériel,Basse,"Hi IT,
+
+The big screen in meeting room Everest shows nothing when we plug in. It's happening to everyone in my team.","Bonjour l’équipe informatique,
+
+Le grand écran de la salle de réunion Everest n’affiche rien quand on le branche. Ça arrive à tout le monde dans mon équipe.",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-03704,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/8/2,Hardware/8,Hardware,High,Matériel,Haute,"Dear IT Support,
+
+The projector in the training room keeps turning itself off after a few minutes.
+
+Best regards,
+Mei (Marketing)","Bonjour l’équipe du support informatique,
+
+Le vidéoprojecteur de la salle de formation s’éteint tout seul au bout de quelques minutes.
+
+Cordialement,
+Mei (Marketing)",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-02145,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/9/0,Hardware/9,Hardware,High,Matériel,Haute,"Hi IT,
+
+My laptop is making a clicking noise and files take forever to open. No rush.
+
+thanks!","Bonjour l’équipe informatique,
+
+Mon portable fait un bruit de cliquetis et les fichiers mettent un temps fou à s’ouvrir. Rien ne presse.
+
+Merci !",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-02825,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Hardware/9/1,Hardware/9,Hardware,Medium,Matériel,Moyenne,"Morning all,
+
+windows says no bootable device found when i start up. i havent backed up my desktop folder recently.
+
+i turned it off straight away. i tried logging out and back in. sometime this week would be great.
+
+thx","Bonjour à tous,
+
+Windows affiche « no bootable device found » au démarrage. Je n’ai pas sauvegardé récemment mon dossier Bureau.
+
+J’ai éteint l’ordinateur tout de suite. J’ai essayé de me déconnecter puis de me reconnecter. Ce serait bien de régler ça cette semaine.
+
+Merci",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-02647,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/0/3,Network/0,Network,Low,Réseau et VPN,Basse,"Hello IT team,
+
+Teams calls keep dropping and websites time out, I think it's the Wi-Fi. Ticket number from last time was INC08482. PS: who do I ask about a parking permit?
+
+Kind regards,
+Tom","Bonjour l’équipe informatique,
+
+Les appels Teams se coupent sans arrêt et les sites web ne répondent pas dans les délais. Je pense que ça vient du Wi-Fi. Le numéro du ticket précédent était INC08482. P.-S. : à qui dois-je m’adresser pour un permis de stationnement ?
+
+Cordialement,
+Tom",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-03630,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/0/2,Network/0,Network,Medium,Réseau et VPN,Moyenne,"hey team
+
+Wi-Fi is really slow at my desk on the 3rd floor. I'm on a Mac. Could someone look at it before Thursday? It's only affecting me as far as I know. I can still work but it's frustrating.
+
+cheers, Mei","Salut l’équipe,
+
+Le Wi-Fi est très lent à mon bureau au 3e étage. Je suis sur Mac. Quelqu’un pourrait-il regarder ça avant jeudi ? À ma connaissance, ça ne touche que moi. Je peux encore travailler, mais c’est frustrant.
+
+Merci, Mei",oui,Traduction directe par Codex,3,À relire,Projection des étiquettes source à valider
+tkt-03763,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/0/1,Network/0,Network,High,Réseau et VPN,Haute,"Hiya,
+
+I can see the corporate Wi-Fi but it wont connect, it juust says Cant connect to this network. Other devices seem fine. Its fine when I use my phone hotspot.
+
+I forgto the network and re-added it. Only me so far. Please could it be fixed today? Im totally blocked.","Salut,
+
+Je vois le Wi-Fi de l’entreprise, mais je n’arrive pas à m’y connecter. Le seul message est « Cant connect to this network ». Les autres appareils semblent fonctionner. Ça marche quand j’utilise le partage de connexion de mon téléphone.
+
+J’ai oublié le réseau puis je l’ai ajouté de nouveau. Seulement moi pour l’instant. Pourriez-vous régler ça aujourd’hui ? Je suis complètement bloqué.",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-02334,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/1/0,Network/1,Network,High,Réseau et VPN,Haute,"hey team
+
+Cisco AnyConnect fails with 'Connection attempt has failed' when I work from home. It worked yesterday from the same place. My home internet works fine otherwise. I restarted my router.
+
+This is my first week so sorry if it's a silly question. I can't do my job until this is fixed. It's only affecting me as far as I know. Payroll has to be submitted by end of day.
+
+thanks!","Salut l’équipe,
+
+Cisco AnyConnect échoue avec le message « Connection attempt has failed » quand je travaille de chez moi. Ça fonctionnait hier au même endroit. Ma connexion Internet à domicile fonctionne bien par ailleurs. J’ai redémarré mon routeur.
+
+C’est ma première semaine, désolé si la question est bête. Je ne peux pas faire mon travail tant que ce n’est pas réglé. À ma connaissance, ça ne touche que moi. La paie doit être soumise avant la fin de la journée.
+
+Merci !",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-02865,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/1/1,Network/1,Network,Medium,Réseau et VPN,Moyenne,"Hiya,
+
+The VPN connects but then I cannot reach any internal sites. Nobody else has mentioned it. It's more of a request than a problem.
+
+cheers, Mei","Salut,
+
+Le VPN se connecte, mais ensuite je n’arrive à joindre aucun site interne. Personne d’autre n’en a parlé. C’est plutôt une demande qu’un problème.
+
+Merci, Mei",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-03482,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/1/3,Network/1,Network,Low,Réseau et VPN,Basse,"hey team
+
+I get error 809 when I try to connect to the VPN. It worked yesterday from the same place. In the next few days if possible.","Salut l’équipe,
+
+J’obtiens l’erreur 809 quand j’essaie de me connecter au VPN. Ça fonctionnait hier au même endroit. Dans les prochains jours si possible.",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-00977,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/2/0,Network/2,Network,High,Réseau et VPN,Haute,"Dear Service Desk,
+
+We can't get online on the 5th floor, wired or wireless.
+
+Thank you in advance.
+Priya","Bonjour l’équipe du service d’assistance,
+
+Nous n’avons plus accès à Internet au 5e étage, ni en filaire ni en Wi-Fi.
+
+Merci d’avance.
+Priya",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-01821,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/3/2,Network/3,Network,Low,Réseau et VPN,Basse,"Dear IT Support,
+
+Video calls are choppy and freeze for people in the HR area. Speed test attached. I can manage without it for now. Whenever you get a chance. While I have you, my password expires next week, will I get a reminder?
+
+Thank you in advance.
+Elena","Bonjour l’équipe du support informatique,
+
+Les appels vidéo sont saccadés et se figent pour les personnes dans la zone des RH. Test de débit en pièce jointe. Je peux m’en passer pour le moment. Quand vous aurez le temps. Puisque je vous écris, mon mot de passe expire la semaine prochaine. Vais-je recevoir un rappel ?
+
+Merci d’avance.
+Elena",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-02872,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/3/0,Network/3,Network,High,Réseau et VPN,Haute,"Hello IT team,
+
+Everything online is really slow today, copying files to the Marketing team files takes ages.
+
+Best regards,
+Fatima (Engineering)","Bonjour l’équipe informatique,
+
+Tout est très lent en ligne aujourd’hui. Copier des fichiers vers le dossier de l’équipe Marketing prend un temps fou.
+
+Cordialement,
+Fatima (Ingénierie)",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-02940,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/3/0,Network/3,Network,Medium,Réseau et VPN,Moyenne,"Hi
+
+Everything online is really slow today, copying files to the S: drive takes ages. I tried logging out and back in. The wholle Finance team is affected. It keeps interrupting my work.
+
+Sent from my phone, sorry for typos","Bonjour,
+
+Tout est très lent en ligne aujourd’hui. Copier des fichiers vers le lecteur S: prend un temps fou. J’ai essayé de me déconnecter puis de me reconnecter. Toute l’équipe de la Finance est touchée. Ça interrompt sans arrêt mon travail.
+
+Envoyé de mon téléphone, désolé pour les fautes",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-00535,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/4/1,Network/4,Network,Medium,Réseau et VPN,Moyenne,"Dear Service Desk,
+
+When I plug in the ethernet cable it says 'Unidentified network'. I tried logging out and back in. Whenever you get a chance. Just me, my colleagues are fine.
+
+Best regards,
+Aisha (Logistics)","Bonjour l’équipe du service d’assistance,
+
+Quand je branche le câble Ethernet, le message « Unidentified network » s’affiche. J’ai essayé de me déconnecter puis de me reconnecter. Quand vous aurez le temps. Ça ne touche que moi, mes collègues n’ont pas de problème.
+
+Cordialement,
+Aisha (Logistique)",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-00691,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/4/1,Network/4,Network,Low,Réseau et VPN,Basse,When I plug in the ethernet cable it says 'Unidentified network'. I have a workaround for now.,"Quand je branche le câble Ethernet, le message « Unidentified network » s’affiche. J’ai une solution de contournement pour le moment.",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-01298,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/4/1,Network/4,Network,High,Réseau et VPN,Haute,"When I plug in the ethernet cable it says 'Unidentified network'. The desk number is on the label: 5th floor-17. I tried a different cable.
+
+I tried logging out and back in. I cannot do any work at all. Every minute counts here. Nobody else has mentioned it.","Quand je branche le câble Ethernet, le message « Unidentified network » s’affiche. Le numéro du bureau est sur l’étiquette : « 5th floor-17 ». J’ai essayé un autre câble.
+
+J’ai essayé de me déconnecter puis de me reconnecter. Je ne peux plus du tout travailler. Chaque minute compte. Personne d’autre n’en a parlé.",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-00919,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/5/1,Network/5,Network,Medium,Réseau et VPN,Moyenne,"Hello IT team,
+
+Some websites will not load at all, others are fine. I'm losing time every day because of this.
+
+Many thanks,
+James","Bonjour l’équipe informatique,
+
+Certains sites web ne se chargent pas du tout, alors que d’autres fonctionnent. Ça me fait perdre du temps tous les jours.
+
+Merci beaucoup,
+James",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-02966,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/5/1,Network/5,Network,High,Réseau et VPN,Haute,"Dear Sir/Madam,
+
+Some websites doesn't load at all, others are fine. Same in Firefox and another browser.
+
+Please revert at the earliest.","Madame, Monsieur,
+
+Certains sites web ne se chargent pas du tout, alors que d’autres fonctionnent. Même chose dans Firefox et dans un autre navigateur.
+
+Merci de me répondre au plus vite.",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-03322,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/5/1,Network/5,Network,Low,Réseau et VPN,Basse,"Dear Sir/Madam,
+
+Some websites will not load at all, others are fine. Same in Edge and another browser. My colleague's notebook does it too.
+
+Not urgent. It's only affecting me as far as I know. It's not stopping me from working. Also, Excel has been a bit slow lately, not a big deal.
+
+Thanks and regards,
+Arjun","Madame, Monsieur,
+
+Certains sites web ne se chargent pas du tout, alors que d’autres fonctionnent. Même chose dans Edge et dans un autre navigateur. Ça arrive aussi sur le portable de mon collègue.
+
+Ce n’est pas urgent. À ma connaissance, ça ne touche que moi. Ça ne m’empêche pas de travailler. Aussi, Excel est un peu lent ces derniers temps, mais ce n’est pas bien grave.
+
+Merci et cordialement,
+Arjun",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-01471,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/6/1,Network/6,Network,High,Réseau et VPN,Haute,"the guest wi-fi portal isn't sending the access code to our visitors. i'm completely stuck. every minute counts here.
+
+Sent from Outlook for Android","Le portail du Wi-Fi invité n’envoie pas le code d’accès à nos visiteurs. Je suis complètement bloqué. Chaque minute compte.
+
+Envoyé d’Outlook pour Android",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-02986,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/6/1,Network/6,Network,Low,Réseau et VPN,Basse,"Dear Sir/Madam,
+
+The guest Wi-Fi portal isn't sending the access code to our visitors. They're from a client, around 6 people.
+
+It's not a big deal. No rush. Separately, the printer by the kitchen is low on toner.
+
+Kindly help on priority.","Madame, Monsieur,
+
+Le portail du Wi-Fi invité n’envoie pas le code d’accès à nos visiteurs. Ils viennent d’un client. Il y a environ 6 personnes.
+
+Ce n’est pas bien grave. Rien ne presse. Autre chose : l’imprimante près de la cuisine manque de toner.
+
+Merci de traiter la demande en priorité.",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-03514,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/6/0,Network/6,Network,Medium,Réseau et VPN,Moyenne,"IT,
+
+We have visitors coming on tomorrow who will need guest Wi-Fi. This is the third time I've reported this.
+
+Thanks.","Bonjour l’équipe informatique,
+
+Nous avons des visiteurs qui arrivent demain et qui auront besoin du Wi-Fi invité. C’est la troisième fois que je le signale.
+
+Merci.",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-01966,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Network/7/1,Network/7,Network,High,Réseau et VPN,Haute,"Dear IT Support,
+
+The card machines in our Austin shop can't connect because the network is down. The router lights are all red.
+
+The internet provider says there's no fault on their side. I need this sorted before my 4:30 meeting. A few of us on the 2nd floor are affected.
+
+Many thanks,
+Arjun","Bonjour l’équipe du support informatique,
+
+Les terminaux de paiement de notre magasin d’Austin ne peuvent pas se connecter parce que le réseau est en panne. Tous les voyants du routeur sont rouges.
+
+Le fournisseur Internet dit qu’il n’y a pas de panne de son côté. Il faut régler ça avant ma réunion de 4 h 30. Nous sommes quelques-uns à être touchés au 2e étage.
+
+Merci beaucoup,
+Arjun",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-01469,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/0/0,Printer/0,Printer,Low,Impression,Basse,"Dear Service Desk,
+
+The colour printer in Marketing keeps saying paper jam but there's no paper stuck. It's been like this since I came back from leave. I opened all the doors and checked.
+
+I already restarted my laptop. It's only affecting me as far as I know. Not urgent. I can still work but it's frustrating.
+
+Many thanks,
+Elena","Bonjour l’équipe du service d’assistance,
+
+L’imprimante couleur du Marketing indique sans arrêt un bourrage papier (« paper jam »), mais aucune feuille n’est coincée. Ça dure depuis mon retour de congé. J’ai ouvert tous les capots et vérifié.
+
+J’ai déjà redémarré mon portable. À ma connaissance, ça ne touche que moi. Ce n’est pas urgent. Je peux encore travailler, mais c’est frustrant.
+
+Merci beaucoup,
+Elena",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-02102,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/0/2,Printer/0,Printer,High,Impression,Haute,"Good morning,
+
+The big Xerox by reception jams on every double-sided job. Not urgent. I'm completely stuck. The whole HR team is affected.
+
+Best regards,
+Arjun (HR)","Bonjour,
+
+Le grand Xerox de l’accueil se bloque à chaque impression recto verso. Ce n’est pas urgent. Je suis complètement bloqué. Toute l’équipe des RH est touchée.
+
+Cordialement,
+Arjun (RH)",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-03535,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/0/1,Printer/0,Printer,Medium,Impression,Moyenne,"IT,
+
+The colour printer in Marketing is jammed in tray 2 and I can't get the paper out. I've been waiting two days for a reply already. It's not stopping me from working. Everyone sitting near me has the same issue.
+
+Carlos","Bonjour l’équipe informatique,
+
+L’imprimante couleur du Marketing est coincée au niveau du bac 2 et je n’arrive pas à sortir le papier. J’attends déjà une réponse depuis deux jours. Ça ne m’empêche pas de travailler. Toutes les personnes assises près de moi ont le même problème.
+
+Carlos",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-01717,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/1/0,Printer/1,Printer,High,Impression,Haute,"Respected IT team,
+
+My print jobs go to the queue but nothing comes out of the HP LaserJet on the 3rd floor. I restarted the print spooler. I tried logging out and back in. I'm completely stuck. Every minute counts here. The whole Payroll team is affected.
+
+Kindly do the needful.","Bonjour l’équipe informatique,
+
+Mes impressions arrivent dans la file d’attente, mais rien ne sort de la HP LaserJet du 3e étage. J’ai redémarré le spouleur d’impression. J’ai essayé de me déconnecter puis de me reconnecter. Je suis complètement bloqué. Chaque minute compte. Toute l’équipe de la paie est touchée.
+
+Merci de faire le nécessaire.",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-01814,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/1/0,Printer/1,Printer,Low,Impression,Basse,My print jobs go to the queue but nothing comes out of the Canon copier in the mailroom. Not urgent.,"Mes impressions arrivent dans la file d’attente, mais rien ne sort du copieur Canon du service courrier. Ce n’est pas urgent.",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-01842,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/1/2,Printer/1,Printer,Medium,Impression,Moyenne,"Hiya,
+
+Jobs to the HP LaserJet on the 3rd floor just sit in the queue. It's slowing me down quite a bit.
+
+thanks!","Salut,
+
+Les impressions envoyées à la HP LaserJet du 3e étage restent dans la file d’attente. Ça me ralentit pas mal.
+
+Merci !",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-00598,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/2/0,Printer/2,Printer,Medium,Impression,Moyenne,"Good morning,
+
+How do I add the printer next to the kitchen to my new computer? I followed the intranet guide. I can still work but it's frustrating. Sometime this week would be great.
+
+Best regards,
+Rahul (Customer Support)","Bonjour,
+
+Comment ajouter l’imprimante près de la cuisine à mon nouvel ordinateur ? J’ai suivi le guide de l’intranet. Je peux encore travailler, mais c’est frustrant. Ce serait bien de régler ça cette semaine.
+
+Cordialement,
+Rahul (support client)",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-01163,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/2/2,Printer/2,Printer,Low,Impression,Basse,Priting to the Ricoh on floor 2 from my Mac gives pages of garbled characters. Ticket number from last time was INC03482. It's making everthing taake twice as long.,"Quand j’imprime depuis mon Mac sur la Ricoh du 2e étage, les pages sortent avec des caractères illisibles. Le numéro du ticket précédent était INC03482. Tout me prend deux fois plus de temps.",oui,Traduction directe par Codex,4,À relire,Projection des étiquettes source à valider
+tkt-03300,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/2/1,Printer/2,Printer,High,Impression,Haute,"Morning all,
+
+the hp laserjet on the 3rd loor doesn't show up in the list when i try to add it. i followed the intranet guide. could someone look at it before thursday? it keeps interrupting my work. only me so far.
+
+cheers, Ben","Bonjour à tous,
+
+La HP LaserJet du 3e étage n’apparaît pas dans la liste quand j’essaie de l’ajouter. J’ai suivi le guide de l’intranet. Quelqu’un pourrait-il regarder ça avant jeudi ? Ça interrompt sans arrêt mon travail. Seulement moi pour l’instant.
+
+Merci, Ben",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-00089,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/3/0,Printer/3,Printer,Low,Impression,Basse,"Dear IT Support,
+
+Everything printed from the printer next to the kitchen has a grey streak down the middle. I ran the cleaning cycle.
+
+Just me, my colleagues are fine. I'm losing time every day because of this. Whenever is convenient.
+
+Many thanks,
+Fatima","Bonjour l’équipe du support informatique,
+
+Tout ce qui sort de l’imprimante près de la cuisine a une traînée grise au milieu de la page. J’ai lancé le cycle de nettoyage.
+
+Ça ne touche que moi, mes collègues n’ont pas de problème. Ça me fait perdre du temps tous les jours. Quand vous aurez le temps.
+
+Merci beaucoup,
+Fatima",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-01710,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/3/2,Printer/3,Printer,High,Impression,Haute,"Hello IT team,
+
+Colours are completely wrong on the HP LaserJet on the 3rd floor. It's making everything take twice as long.
+
+Many thanks,
+Priya","Bonjour l’équipe informatique,
+
+Les couleurs sont complètement fausses sur la HP LaserJet du 3e étage. Tout me prend deux fois plus de temps.
+
+Merci beaucoup,
+Priya",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-03740,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/3/2,Printer/3,Printer,Medium,Impression,Moyenne,"Respected IT team,
+
+Colours are completely wrong on the big Xerox by reception. I ran the cleaning cycle. Not urgent. It's slowing me down quite a bit.
+
+Thanks and regards,
+Sophie","Bonjour l’équipe informatique,
+
+Les couleurs sont complètement fausses sur le grand Xerox de l’accueil. J’ai lancé le cycle de nettoyage. Ce n’est pas urgent. Ça me ralentit pas mal.
+
+Merci et cordialement,
+Sophie",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-00222,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/4/1,Printer/4,Printer,Medium,Impression,Moyenne,"Scan to folder on the colour printer in Marketing fails with 'Cannot connect to server'. Normal emails arrive fine. It's slowing me down quite a bit. I'm presenting to a client this afternoon.
+
+Thanks a lot","La numérisation vers un dossier échoue sur l’imprimante couleur du Marketing avec le message « Cannot connect to server ». Les courriels ordinaires arrivent bien. Ça me ralentit pas mal. Je fais une présentation à un client cet après-midi.
+
+Merci beaucoup",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-00232,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/4/0,Printer/4,Printer,Low,Impression,Basse,"Hello IT team,
+
+When I scan on the printer next to the kitchen the email never arrives in my inbox. It worked last week.
+
+Normal emails arrive fine. I'm on a Mac. Nobody else has mentioned it.
+
+Best regards,
+Rahul (Customer Support)","Bonjour l’équipe informatique,
+
+Quand je numérise sur l’imprimante près de la cuisine, le courriel n’arrive jamais dans ma boîte de réception. Ça fonctionnait la semaine dernière.
+
+Les courriels ordinaires arrivent bien. Je suis sur Mac. Personne d’autre n’en a parlé.
+
+Cordialement,
+Rahul (support client)",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-02963,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/4/2,Printer/4,Printer,High,Impression,Haute,"Hi,
+
+The scanner on the Canon copier in the mailroom shows 'SMTP error' after scanning. Please actually fix it this time. Ticket number from last time was INC08482. No rush.
+
+Tom","Bonjour,
+
+Le scanner du copieur Canon du service courrier affiche « SMTP error » après la numérisation. Merci de vraiment régler ça cette fois. Le numéro du ticket précédent était INC08482. Rien ne presse.
+
+Tom",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-02165,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/5/0,Printer/5,Printer,Medium,Impression,Moyenne,"The HP LaserJet on the 3rd floor is out of black toner. The display says 'Replace cartridge'. I'm working from home today.
+
+It keeps interrupting my work. A few of us on the 2nd floor are affected. Whenever is convenient.","La HP LaserJet du 3e étage n’a plus de toner noir. L’écran affiche « Replace cartridge ». Je travaille de chez moi aujourd’hui.
+
+Ça interrompt sans arrêt mon travail. Nous sommes quelques-uns à être touchés au 2e étage. Quand vous aurez le temps.",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-03943,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/5/1,Printer/5,Printer,Low,Impression,Basse,"Good morning,
+
+Can we get more toner cartridges for the Canon copier in the mailroom? It's not a big deal.
+
+Many thanks,
+Carlos","Bonjour,
+
+Pourrions-nous avoir plus de cartouches de toner pour le copieur Canon du service courrier ? Ce n’est pas bien grave.
+
+Merci beaucoup,
+Carlos",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-03318,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Printer/6/0,Printer/6,Printer,High,Impression,Haute,"Good morning,
+
+The warehouse label printer stopped printing and we can't ship orders. The courier collects at 2pm. Ticket number from last time was INC03482. Whenever is convenient. We cannot work at all. A few of us on the 4th floor are affected.
+
+Many thanks,
+Kwame","Bonjour,
+
+L’imprimante à étiquettes de l’entrepôt n’imprime plus et nous ne pouvons pas expédier les commandes. Le transporteur passe à 14 h. Le numéro du ticket précédent était INC03482. Quand vous aurez le temps. Nous ne pouvons plus du tout travailler. Nous sommes quelques-uns à être touchés au 4e étage.
+
+Merci beaucoup,
+Kwame",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-00016,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/0/1,Software/0,Software,High,Logiciels et applications,Haute,"Hello team,
+
+Zoom freezes and then closes without any error message. I've restarted my laptop twice. It started after the update IT pushed last night.
+
+The error says 'The application was unable to start correctly (0xc000007b)'. I tried logging out and back in. I can't do any work at all. I need this sorted before my 9am tomorrow meeting.
+
+Please revert at the earliest.","Bonjour l’équipe,
+
+Zoom se fige puis se ferme sans message d’erreur. J’ai redémarré mon portable deux fois. Ça a commencé après la mise à jour déployée par l’équipe informatique hier soir.
+
+Le message d’erreur indique « The application was unable to start correctly (0xc000007b) ». J’ai essayé de me déconnecter puis de me reconnecter. Je ne peux plus du tout travailler. Il faut régler ça avant ma réunion de demain à 9 h.
+
+Merci de me répondre au plus vite.",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-03007,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/0/2,Software/0,Software,Medium,Logiciels et applications,Moyenne,"Hi
+
+Whenever I open AutoCAD it says Not responding and I have to force quit it. Ive restarted my laptop twice. I tried repairing Office from the Control Panel.
+
+It started after the latst patch. Ticket number from last time was INC06482. Sometime this week would be great. Its only affecting me as far as I know.
+
+Sent from Outlook for Android","Bonjour,
+
+Dès que j’ouvre AutoCAD, il affiche « Not responding » et je dois forcer sa fermeture. J’ai redémarré mon portable deux fois. J’ai essayé de réparer Office depuis le Panneau de configuration.
+
+Ça a commencé après le dernier correctif. Le numéro du ticket précédent était INC06482. Ce serait bien de régler ça cette semaine. À ma connaissance, ça ne touche que moi.
+
+Envoyé d’Outlook pour Android",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-03850,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/0/0,Software/0,Software,Low,Logiciels et applications,Basse,powerpoint crashes every time i try to open a file. sometime this week would be great.,PowerPoint plante chaque fois que j’essaie d’ouvrir un fichier. Ce serait bien de régler ça cette semaine.,oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-02945,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/1/1,Software/1,Software,Medium,Logiciels et applications,Moyenne,"Hello IT team,
+
+I need Postman but the installer asks for an admin password. It's in the approved software list I think. Could someone look at it before Monday? It's making everything take twice as long.
+
+Thank you in advance.
+Hannah","Bonjour l’équipe informatique,
+
+J’ai besoin de Postman, mais le programme d’installation demande un mot de passe administrateur. Je crois qu’il figure dans la liste des logiciels approuvés. Quelqu’un pourrait-il regarder ça avant lundi ? Tout me prend deux fois plus de temps.
+
+Merci d’avance.
+Hannah",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-03197,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/1/2,Software/1,Software,Low,Logiciels et applications,Basse,"Requesting Zoom for my role, I don't have it in Software Center. Whenever is convenient.","Je demande Zoom pour mes fonctions, mais il n’apparaît pas dans Software Center. Quand vous aurez le temps.",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-03582,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/1/2,Software/1,Software,High,Logiciels et applications,Haute,"Good morning,
+
+Requesting Python for my role, I don't have it in Software Center. I'm completely stuck. Only me so far. Every minute counts here.
+
+Thank you in advance.
+Daniel","Bonjour,
+
+Je demande Python pour mes fonctions, mais il n’apparaît pas dans Software Center. Je suis complètement bloqué. Seulement moi pour l’instant. Chaque minute compte.
+
+Merci d’avance.
+Daniel",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-00393,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/10/2,Software/10,Software,High,Logiciels et applications,Haute,"Hi!
+
+Task Manager shows a process called 'Antimalware Service' using most of the memory. I've restarted it a few times. I only have Outlook and Excel open.
+
+This is my first week so sorry if it's a silly question. Nobody else has mentioned it. We can't work at all. Please could it be fixed today?","Salut !
+
+Le Gestionnaire des tâches affiche un processus nommé « Antimalware Service » qui utilise la majeure partie de la mémoire. Je l’ai redémarré plusieurs fois. Je n’ai qu’Outlook et Excel d’ouverts.
+
+C’est ma première semaine, désolé si la question est bête. Personne d’autre n’en a parlé. Nous ne pouvons plus du tout travailler. Pourriez-vous régler ça aujourd’hui ?",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-01853,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/10/2,Software/10,Software,Medium,Logiciels et applications,Moyenne,"Good morning,
+
+Task Manager shows a process called 'Antimalware Service' using most of the memory. In the next few days if possible.
+
+Thank you in advance.
+Elena","Bonjour,
+
+Le Gestionnaire des tâches affiche un processus nommé « Antimalware Service » qui utilise la majeure partie de la mémoire. Dans les prochains jours si possible.
+
+Merci d’avance.
+Elena",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-02275,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/10/0,Software/10,Software,Low,Logiciels et applications,Basse,"Dear Service Desk,
+
+My computer is very slow, it takes 10 minutes to start and every program lags. Not urgent.
+
+Kind regards,
+Rahul","Bonjour l’équipe du service d’assistance,
+
+Mon ordinateur est très lent. Il met 10 minutes à démarrer et tous les programmes rament. Ce n’est pas urgent.
+
+Cordialement,
+Rahul",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-00762,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/2/2,Software/2,Software,High,Logiciels et applications,Haute,"Respected IT team,
+
+Visual Studio Code shows 'Unlicensed Product' across the top. I signed out and back in. It worked fine last week.
+
+Ticket number from last time was INC08482. I'm losing time every day because of this. Only me so far. We have a deadline at 11:30 today.
+
+Thanks and regards,
+Olga","Bonjour l’équipe informatique,
+
+Visual Studio Code affiche « Unlicensed Product » en haut de la fenêtre. Je me suis déconnecté puis reconnecté. Ça fonctionnait bien la semaine dernière.
+
+Le numéro du ticket précédent était INC08482. Ça me fait perdre du temps tous les jours. Seulement moi pour l’instant. Nous avons une échéance aujourd’hui à 11 h 30.
+
+Merci et cordialement,
+Olga",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-02375,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/2/1,Software/2,Software,Low,Logiciels et applications,Basse,Power BI keeps asking me to sign in and then says I don't have a licence. It's making everythig take twce as long.,"Power BI me demande sans arrêt de me connecter, puis indique que je n’ai pas de licence. Tout me prend deux fois plus de temps.",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-03080,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/2/0,Software/2,Software,Medium,Logiciels et applications,Moyenne,QuickBooks says my licence has expired and it's now in read-only mode. Sometime this week would be great.,QuickBooks indique que ma licence a expiré. Le logiciel est maintenant en lecture seule. Ce serait bien de régler ça cette semaine.,oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-00629,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/3/2,Software/3,Software,Medium,Logiciels et applications,Moyenne,"Hiya,
+
+After the Windows update my laptop is really slow and apps take ages to open. It's only affecting me as far as I know.
+
+thanks!","Salut,
+
+Depuis la mise à jour de Windows, mon portable est très lent et les applications mettent un temps fou à s’ouvrir. À ma connaissance, ça ne touche que moi.
+
+Merci !",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-02591,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/3/1,Software/3,Software,Low,Logiciels et applications,Basse,"hey team
+
+The update IT pushed last night failed with error 0x800f0922 and keeps retrying. Not urgent.
+
+cheers, Grace","Salut l’équipe,
+
+La mise à jour déployée par l’équipe informatique hier soir a échoué avec l’erreur 0x800f0922 et se relance sans arrêt. Ce n’est pas urgent.
+
+Merci, Grace",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-02658,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/3/0,Software/3,Software,High,Logiciels et applications,Haute,"My laptop has been stuck on 'Working on updates 35%' for an hour. I left it overnight and it was still stuck. Please treat this as an emergency. We can't work at all.
+
+cheers, Carlos","Mon portable est bloqué sur « Working on updates 35% » depuis une heure. Je l’ai laissé toute la nuit et il était toujours bloqué. Merci de traiter ça comme une urgence. Nous ne pouvons plus du tout travailler.
+
+Merci, Carlos",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-01875,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/4/2,Software/4,Software,High,Logiciels et applications,Haute,"i get a blank white page when i open sap.
+
+thx","J’obtiens une page blanche quand j’ouvre SAP.
+
+Merci",oui,Traduction directe par Codex,5,À relire,Projection des étiquettes source à valider
+tkt-01929,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/4/3,Software/4,Software,Low,Logiciels et applications,Basse,"Hello IT team,
+
+Reports in the ERP are still showing last week's data. Screenshot attached. I cleared my browser cache.
+
+It does the same thing in a different browser. This is my first week so sorry if it's a silly question. It's happening to everyone in my team. It's more of a request than a problem.
+
+Thank you in advance.
+Yuki","Bonjour l’équipe informatique,
+
+Les rapports de l’ERP affichent toujours les données de la semaine dernière. Capture d’écran en pièce jointe. J’ai vidé le cache de mon navigateur.
+
+Même chose dans un autre navigateur. C’est ma première semaine, désolé si la question est bête. Ça arrive à tout le monde dans mon équipe. C’est plutôt une demande qu’un problème.
+
+Merci d’avance.
+Yuki",oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider
+tkt-03755,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/4/1,Software/4,Software,Medium,Logiciels et applications,Moyenne,"IT,
+
+The booking system is extremely slow today, pages take over a minute to load while other sites are fine. I've been waiting two days for a reply already. It's happening to everyone in my team.
+
+Hannah","Bonjour l’équipe informatique,
+
+Le système de réservation est extrêmement lent aujourd’hui. Les pages mettent plus d’une minute à se charger, alors que les autres sites fonctionnent bien. J’attends déjà une réponse depuis deux jours. Ça arrive à tout le monde dans mon équipe.
+
+Hannah",oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider
+tkt-01683,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/5/1,Software/5,Software,Low,Logiciels et applications,Basse,"Dear Sir/Madam,
+
+Edge says my profile could not be loaded. PS: I still can't see the HR SharePoint site, but that can wait.
+
+Thanks and regards,
+Rahul","Madame, Monsieur,
+
+Edge indique que mon profil n’a pas pu être chargé. P.-S. : je ne vois toujours pas le site SharePoint des RH, mais ça peut attendre.
+
+Merci et cordialement,
+Rahul",oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider
+tkt-02142,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/5/2,Software/5,Software,Medium,Logiciels et applications,Moyenne,Some buttons in Jira don't work in Firefox but do work in another browser. Sometime this week would be great.,"Certains boutons dans Jira ne fonctionnent pas dans Firefox, alors qu’ils fonctionnent dans un autre navigateur. Ce serait bien de régler ça cette semaine.",oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider
+tkt-00191,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/6/1,Software/6,Software,High,Logiciels et applications,Haute,"Dear Sir/Madam,
+
+Excel says the file is corrupt and can't be opened. It's an .xlsm file. The file is on the Marketing team files.
+
+This is my first week so sorry if it's a silly question. I cannot do any work at all. It's only affecting me as far as I know. Pyaroll has to be submitted by end of day.
+
+Thanks and regards,
+Carlos","Madame, Monsieur,
+
+Excel indique que le fichier est corrompu et ne peut pas être ouvert. C’est un fichier .xlsm. Il se trouve dans le dossier partagé de l’équipe Marketing.
+
+C’est ma première semaine, désolé si la question est bête. Je ne peux plus du tout travailler. À ma connaissance, ça ne touche que moi. La paie doit être soumise d’ici la fin de la journée.
+
+Merci et cordialement,
+Carlos",oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider
+tkt-00911,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/6/1,Software/6,Software,Medium,Logiciels et applications,Moyenne,"IT,
+
+Excel says the file is corrupt and can't be opened. Please actually fix it this time. Other files open fine. This is my first week so sorry if it's a silly question. It's making everything take twice as long. It's noly affecting me as far as I know. In the next few days if possible.
+
+Thanks.","Bonjour l’équipe informatique,
+
+Excel indique que le fichier est corrompu et ne peut pas être ouvert. Merci de vraiment régler ça cette fois. Les autres fichiers s’ouvrent sans problème. C’est ma première semaine, désolé si la question est bête. Tout me prend deux fois plus de temps. À ma connaissance, ça ne touche que moi. Dans les prochains jours si possible.
+
+Merci.",oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider
+tkt-03690,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/6/2,Software/6,Software,Low,Logiciels et applications,Basse,Excel formulas show #REF! after I copied the sheet to a new workbook. Could someone look at it before Monday?,Les formules Excel affichent #REF! depuis que j’ai copié la feuille dans un nouveau classeur. Quelqu’un pourrait-il regarder ça avant lundi ?,oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider
+tkt-01096,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/7/0,Software/7,Software,Low,Logiciels et applications,Basse,word keeps cchanging my document formatting every time i save. not urgent.,Word modifie la mise en forme de mon document chaque fois que j’enregistre. Ce n’est pas urgent.,oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider
+tkt-01506,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/7/0,Software/7,Software,High,Logiciels et applications,Haute,"Hi,
+
+Word keeps changing my document formatting every time I save. Honestly this keeps happening. I can still work but it's frustrating. We have a deadline at 2pm today.
+
+Rahul","Bonjour,
+
+Word modifie la mise en forme de mon document chaque fois que j’enregistre. Franchement, ça n’arrête pas de se produire. Je peux encore travailler, mais c’est frustrant. Nous avons une échéance aujourd’hui à 14 h.
+
+Rahul",oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider
+tkt-02923,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/7/0,Software/7,Software,Medium,Logiciels et applications,Moyenne,"Dear Sir/Madam,
+
+Word keeps changing my document formatting every time I save. It only happens with this one document. Ticket number from last time was INC04482. Whenever you get a chance. I can't do my job until this is fixed.
+
+Thanks and regards,
+Aisha","Madame, Monsieur,
+
+Word modifie la mise en forme de mon document chaque fois que j’enregistre. Ça n’arrive qu’avec ce document. Le numéro du ticket précédent était INC04482. Quand vous aurez le temps. Je ne peux pas faire mon travail tant que ce n’est pas réglé.
+
+Merci et cordialement,
+Aisha",oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider
+tkt-01932,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/8/1,Software/8,Software,High,Logiciels et applications,Haute,"Dear Service Desk,
+
+Teams keeps signing me out and telling me to update, but the update fails. I tried logging out and back in. Whenever you get a chance. Only me so far. I'm totally blocked.
+
+Many thanks,
+Ben","Bonjour l’équipe du service d’assistance,
+
+Teams me déconnecte sans arrêt et me demande de le mettre à jour, mais la mise à jour échoue. J’ai essayé de me déconnecter puis de me reconnecter. Quand vous aurez le temps. Seulement moi pour l’instant. Je suis complètement bloqué.
+
+Merci beaucoup,
+Ben",oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider
+tkt-02130,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/8/0,Software/8,Software,Medium,Logiciels et applications,Moyenne,"Morning all,
+
+Teams is stuck on the loading screen with the logo spinning. I'm working from home today. Nobody else has mentioned it. It's making everything take twice as long.
+
+Thanks a lot","Bonjour à tous,
+
+Teams reste bloqué sur l’écran de chargement, avec le logo qui tourne. Je travaille de chez moi aujourd’hui. Personne d’autre n’en a parlé. Tout me prend deux fois plus de temps.
+
+Merci beaucoup",oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider
+tkt-03607,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/8/1,Software/8,Software,Low,Logiciels et applications,Basse,"Teams keeps signing me out and telling me to update, but the update fails. I cleared the Teams cache like the intranet article says. Would be good to get this sorted ths week. Nobody else has mentioned it. It's slowing me down quite a bit.
+
+Sent from Outlook for Android","Teams me déconnecte sans arrêt et me demande de le mettre à jour, mais la mise à jour échoue. J’ai vidé le cache de Teams comme l’indique l’article de l’intranet. Ce serait bien de régler ça cette semaine. Personne d’autre n’en a parlé. Ça me ralentit pas mal.
+
+Envoyé d’Outlook pour Android",oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider
+tkt-00129,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/9/1,Software/9,Software,High,Logiciels et applications,Haute,"people cant hear me in zoom, but the mic test in windows works. i cant do any work at all.","Personne ne m’entend dans Zoom, mais le test du micro dans Windows fonctionne. Je ne peux plus du tout travailler.",oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider
+tkt-02378,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/9/1,Software/9,Software,Medium,Logiciels et applications,Moyenne,"Hello IT team,
+
+People can't hear me in Zoom, but the mic test in Windows works. It keeps interrupting my work.
+
+Many thanks,
+Lucas","Bonjour l’équipe informatique,
+
+Personne ne m’entend dans Zoom, mais le test du micro dans Windows fonctionne. Ça interrompt sans arrêt mon travail.
+
+Merci beaucoup,
+Lucas",oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider
+tkt-02846,it_ticket_triage,train,fbf50955e7b6a8a8ee71fb236a87892cadd5af00,Software/9/1,Software/9,Software,Low,Logiciels et applications,Basse,"Dear Service Desk,
+
+People cannot hear me in Zoom, but the mic test in Windows works. I picked the right device in Zoom settings. I'm working from home today.
+
+Not urgent. It's not a big deal. It's only affecting me as far as I know.
+
+Kind regards,
+Kwame","Bonjour l’équipe du service d’assistance,
+
+Personne ne m’entend dans Zoom, mais le test du micro dans Windows fonctionne. J’ai choisi le bon périphérique dans les paramètres de Zoom. Je travaille de chez moi aujourd’hui.
+
+Ce n’est pas urgent. Ce n’est pas bien grave. À ma connaissance, ça ne touche que moi.
+
+Cordialement,
+Kwame",oui,Traduction directe par Codex,6,À relire,Projection des étiquettes source à valider

@@ -1,0 +1,337 @@
+{
+  "version_corpus": "SmartIT V2.0 – candidats à la validation humaine",
+  "texte_entree_modele": "texte (égal au corps français texte_fr)",
+  "execution": {
+    "python": "3.12.7",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.9.1",
+    "graine": 42
+  },
+  "sources": {
+    "smartit_original": {
+      "entree": "data/tickets_entrainement.csv",
+      "sha256_csv": "2f5f537d844f58d63a37c7564fdb8e8d5b694e2301a3e9759f421efdc9566f06",
+      "sha256_notebook_generateur": "74c34281e7e8973ea679ef1d18c37063a55b954ffc79916ac6b6b1a346bf6126",
+      "provenance": "Scénarios synthétiques conçus au sein de SmartIT. Reconstruction auditée dans le notebook 3.",
+      "licence": "Corpus interne du projet, aucune licence publique attribuée dans cet audit",
+      "version": "CSV original et notebook générateur identifiés par SHA-256",
+      "lignes_brutes": 240,
+      "lignes_retenues": 229,
+      "scenarios": 60
+    },
+    "it_ticket_triage": {
+      "depot": "shreyabatra6/it-ticket-triage",
+      "revision": "fbf50955e7b6a8a8ee71fb236a87892cadd5af00",
+      "licence": "Apache-2.0",
+      "url": "https://huggingface.co/datasets/shreyabatra6/it-ticket-triage/tree/fbf50955e7b6a8a8ee71fb236a87892cadd5af00",
+      "partition": "train",
+      "parquet": "data/train-00000-of-00001.parquet",
+      "sha256_parquet": "b298c34c5bc8af396d6970f92486ded6fe548e7ad314303b732b1cbd3fd72837",
+      "lignes_train": 3218,
+      "admissibles": 2408,
+      "lignes_retenues": 146,
+      "templates": 115,
+      "familles": 55,
+      "sha256_ids_ordonnes": "786dd4eb9395504829b66d1866dc6d2ab5487298044d290a91a9de8ee9962b8a"
+    }
+  },
+  "preparation": {
+    "local": "Reconstitution exacte et déduplication du texte brut, première ligne conservée.",
+    "triage": "Révision figée, train seul, exclusion Security/Other/Critical et des corps à annotations conflictuelles. Déduplication normalisée puis au plus une ligne par famille et priorité.",
+    "normalisation_audit": "NFKC, casse et espaces. Elle ne remplace pas le texte du modèle.",
+    "categories_triage": {
+      "Hardware": "Matériel",
+      "Network": "Réseau et VPN",
+      "Access/Accounts": "Accès et mots de passe",
+      "Software": "Logiciels et applications",
+      "Email": "Messagerie",
+      "Printer": "Impression"
+    },
+    "priorites_triage": {
+      "Low": "Basse",
+      "Medium": "Moyenne",
+      "High": "Haute"
+    },
+    "groupes": {
+      "methode": "Scénario local ou famille Triage, liens sémantiques proposés et égalités normalisées.",
+      "groupes_source": 115,
+      "groupes_harmonises": 75,
+      "groupes_inter_sources": 32,
+      "liens_proposes": [
+        {
+          "groupe_gauche": "it_ticket_triage/Hardware/0",
+          "groupe_droit": "smartit_original/S01-01",
+          "motif": "Un ordinateur ne s’allume plus."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Hardware/1",
+          "groupe_droit": "smartit_original/S01-09",
+          "motif": "Écran qui clignote."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Hardware/4",
+          "groupe_droit": "smartit_original/S01-03",
+          "motif": "Défaut de batterie ou de charge du portable."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Hardware/5",
+          "groupe_droit": "smartit_original/S01-08",
+          "motif": "Surchauffe du portable et bruit de ventilateur."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Hardware/8",
+          "groupe_droit": "smartit_original/S01-06",
+          "motif": "Affichage ou vidéoprojecteur d’une salle de réunion."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Hardware/10",
+          "groupe_droit": "smartit_original/S01-04",
+          "motif": "Touches du clavier inutilisables."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Network/0",
+          "groupe_droit": "smartit_original/S02-03",
+          "motif": "Connexion Wi-Fi instable ou impossible."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Network/1",
+          "groupe_droit": "smartit_original/S02-01",
+          "motif": "Connexion VPN impossible, y compris erreur 809 dans les deux sources."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Network/1",
+          "groupe_droit": "smartit_original/S02-07",
+          "motif": "Client VPN qui n’établit pas la connexion."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Network/2",
+          "groupe_droit": "smartit_original/S02-02",
+          "motif": "Perte d’accès réseau dans une zone de bureaux."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Network/2",
+          "groupe_droit": "smartit_original/S02-09",
+          "motif": "Perte totale de connectivité filaire."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Network/3",
+          "groupe_droit": "smartit_original/S02-05",
+          "motif": "Débit réseau très lent et pages difficiles à charger."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Network/4",
+          "groupe_droit": "smartit_original/S02-06",
+          "motif": "Défaut de connexion Ethernet au poste."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Network/6",
+          "groupe_droit": "smartit_original/S02-08",
+          "motif": "Accès au Wi-Fi invité ou à ses ressources."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Access/Accounts/0",
+          "groupe_droit": "smartit_original/S03-01",
+          "motif": "Mot de passe rejeté ou oublié, connexion impossible."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Access/Accounts/0",
+          "groupe_droit": "smartit_original/S03-05",
+          "motif": "Mot de passe expiré et connexion impossible."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Access/Accounts/1",
+          "groupe_droit": "smartit_original/S03-02",
+          "motif": "Compte verrouillé après des tentatives."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Access/Accounts/2",
+          "groupe_droit": "smartit_original/S03-04",
+          "motif": "Blocage lié au second facteur d’authentification."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Access/Accounts/3",
+          "groupe_droit": "smartit_original/S03-03",
+          "motif": "Accès refusé à un dossier partagé."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Access/Accounts/3",
+          "groupe_droit": "smartit_original/S03-07",
+          "motif": "Droits insuffisants sur un espace partagé."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Access/Accounts/5",
+          "groupe_droit": "smartit_original/S03-06",
+          "motif": "Demande de création d’un accès pour une nouvelle personne."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Software/0",
+          "groupe_droit": "smartit_original/S04-01",
+          "motif": "Application qui plante ou se ferme lors de son utilisation."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Software/1",
+          "groupe_droit": "smartit_original/S04-03",
+          "motif": "Installation bloquée par la demande de droits administrateur."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Software/1",
+          "groupe_droit": "smartit_original/S04-07",
+          "motif": "Demande d’installation d’un logiciel, dont Python."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Software/2",
+          "groupe_droit": "smartit_original/S04-04",
+          "motif": "Licence ou activation restreignant l’usage du logiciel."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Software/8",
+          "groupe_droit": "smartit_original/S04-09",
+          "motif": "Incident empêchant l’usage de Teams, avec blocage à l’affichage."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Email/0",
+          "groupe_droit": "smartit_original/S05-01",
+          "motif": "Les nouveaux courriels ne sont plus reçus."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Email/1",
+          "groupe_droit": "smartit_original/S05-02",
+          "motif": "Courriels coincés dans la boîte d’envoi."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Email/1",
+          "groupe_droit": "smartit_original/S05-08",
+          "motif": "Échec d’envoi vers les destinataires externes."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Email/2",
+          "groupe_droit": "smartit_original/S05-09",
+          "motif": "Échec de la recherche de courriels dans Outlook."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Email/4",
+          "groupe_droit": "smartit_original/S05-07",
+          "motif": "Incident touchant le calendrier d’un utilisateur."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Email/5",
+          "groupe_droit": "smartit_original/S05-10",
+          "motif": "Boîte ou archive pleine, avec effet sur l’usage du courrier."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Email/7",
+          "groupe_droit": "smartit_original/S05-05",
+          "motif": "Boîte partagée ne recevant plus de courriels."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Printer/0",
+          "groupe_droit": "smartit_original/S06-01",
+          "motif": "L’imprimante affiche un bourrage, parfois sans papier coincé."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Printer/1",
+          "groupe_droit": "smartit_original/S06-02",
+          "motif": "Travaux bloqués dans la file d’impression."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Printer/2",
+          "groupe_droit": "smartit_original/S06-06",
+          "motif": "Imprimante réseau absente de la liste."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Printer/3",
+          "groupe_droit": "smartit_original/S06-05",
+          "motif": "Traces ou défaut visible sur la page imprimée."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Printer/4",
+          "groupe_droit": "smartit_original/S06-07",
+          "motif": "Numérisation suivie d’un courriel qui n’arrive pas."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Printer/5",
+          "groupe_droit": "smartit_original/S06-10",
+          "motif": "Toner épuisé ou à remplacer."
+        },
+        {
+          "groupe_gauche": "it_ticket_triage/Email/1",
+          "groupe_droit": "it_ticket_triage/Email/5",
+          "motif": "Les deux familles contiennent un problème de capacité de boîte ; regrouper par prudence."
+        }
+      ]
+    },
+    "quasi_doublons": {
+      "methode": "Cosinus des n-grammes binaires de 3 à 5 caractères, hors égalités normalisées.",
+      "seuil_exploratoire": 0.8,
+      "seuil_strict": 0.9,
+      "paires_exploratoires": 127,
+      "paires_hors_groupe": 0
+    }
+  },
+  "traduction": {
+    "methode": "Traduction directe par Codex, IA générative, hors API externe",
+    "lots": 6,
+    "texte_utilise": "body seul",
+    "langue_source": "en",
+    "langue_cible": "fr",
+    "validation_humaine": false,
+    "cache": "tickets_triage_traduits.csv",
+    "sha256_cache": "d09e3d6be1ce0fa2d89ffe54368b9fcf9c11b9bc9d65806399366ca99ada69fc",
+    "ecarts_techniques_signales": 0
+  },
+  "evaluation": {
+    "validation": "StratifiedGroupKFold sur catégorie × priorité, group_id indivisible",
+    "plis": [
+      {
+        "pli": 1,
+        "tickets train": 250,
+        "tickets validation": 125,
+        "groupes train": 51,
+        "groupes validation": 24,
+        "groupes communs": 0,
+        "strates présentes en validation": 18,
+        "quasi-doublons à relire entre côtés": 0
+      },
+      {
+        "pli": 2,
+        "tickets train": 254,
+        "tickets validation": 121,
+        "groupes train": 51,
+        "groupes validation": 24,
+        "groupes communs": 0,
+        "strates présentes en validation": 18,
+        "quasi-doublons à relire entre côtés": 0
+      },
+      {
+        "pli": 3,
+        "tickets train": 246,
+        "tickets validation": 129,
+        "groupes train": 48,
+        "groupes validation": 27,
+        "groupes communs": 0,
+        "strates présentes en validation": 18,
+        "quasi-doublons à relire entre côtés": 0
+      }
+    ],
+    "test_final": "À constituer indépendamment en français, puis isoler avant le choix des modèles.",
+    "test_historique": "60 tickets conservés hors développement, référence secondaire.",
+    "zenodo": "Hors du corpus V2.0, utilisé dans une expérience distincte."
+  },
+  "bilan": {
+    "tickets_candidats": 375,
+    "tickets_a_relire": 367,
+    "priorites_a_verifier": 359,
+    "validation_humaine_du_corpus": false
+  },
+  "limites": [
+    "Les deux sources sont synthétiques. La diversité en production reste à mesurer.",
+    "Les traductions peuvent partager un style et modifier une nuance malgré les contrôles lexicaux.",
+    "La fiche Triage signale une perturbation de 3 % des priorités source.",
+    "Les correspondances de catégories, de priorités et de groupes restent à valider.",
+    "L’absence de chevauchement mesuré ne garantit pas l’indépendance de toutes les familles sémantiques."
+  ],
+  "sha256_exports_generes": {
+    "tickets_originaux_nettoyes.csv": "1cff327e100feaa090e4b7ab8f2bd7a4e11aa06b8a56166fcb31e6219c0ad100",
+    "tickets_entrainement_v2_candidats.csv": "e6f0f46993e98b8aca0e63cd23aafbd21014572ccba26b49090e08189c0b555b"
+  }
+}
