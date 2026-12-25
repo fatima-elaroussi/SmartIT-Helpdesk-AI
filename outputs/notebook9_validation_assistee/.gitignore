@@ -1,0 +1,8 @@
+# Préparations et campagnes réelles : conservation locale, publication à valider.
+*_preparer/
+*_reel/
+
+# Cache de reprise et données intermédiaires générées.
+cache.sqlite3*
+donnees_excel.json
+*.inspect.ndjson
