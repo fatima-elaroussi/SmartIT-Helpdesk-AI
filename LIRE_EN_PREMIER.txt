@@ -1,0 +1,22 @@
+SMARTIT HELPDESK AI V2.0 | SECOURS SOUTENANCE
+
+1. Extraire le ZIP dans un dossier accessible en ecriture.
+   Sur le poste de travail, utiliser directement le projet avec .venv312.
+2. Double-cliquer sur VERIFIER_SMARTIT.bat.
+3. Double-cliquer sur LANCER_SMARTIT.bat.
+   Garder la console ouverte. Adresse locale http://127.0.0.1:8501
+
+Port occupe ? Dans PowerShell, lancer .\LANCER_SMARTIT.bat --port 8502
+Arret du serveur : Ctrl+C dans sa console.
+
+Le premier lancement cree tickets_demo.db. Utiliser des incidents fictifs.
+Les quatre services externes doivent etre marques "desactive".
+Aucune cle API ni connexion Internet requise pour la demonstration locale.
+
+A lire dans docs :
+  DEMONSTRATION_SOUTENANCE.md  - parcours de 3 a 5 minutes
+  BILAN_FINAL_SMARTIT.md      - chiffres, preuves et limites
+  QUESTIONS_JURY_SMARTIT.md   - 20 questions et reponses
+
+Si le serveur est indisponible, utiliser les captures dans soutenance.
+Le ZIP ne contient pas Python. Voir README.md pour preparer un autre poste.
