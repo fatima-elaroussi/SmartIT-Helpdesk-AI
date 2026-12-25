@@ -51,3 +51,12 @@ venv/
 /data/validation_humaine/liens_groupement_A.xlsx
 /data/validation_humaine/liens_groupement_B.xlsx
 /data/validation_humaine/relecture_membre_1.xlsx
+
+# Résultats locaux, corpus synthétique et sauvegardes de soutenance
+/data/evaluation/test_synthetique_fr/
+/outputs/notebook10_evaluation_exploratoire/
+/outputs/notebook9_validation_assistee/disponibilite_catalogues.json
+/outputs/notebook9_validation_assistee/pilote_simule/
+/SmartIT_Secours_Final/
+/SmartIT_Secours_Final.zip
+/SmartIT_Secours_Final.zip.sha256
