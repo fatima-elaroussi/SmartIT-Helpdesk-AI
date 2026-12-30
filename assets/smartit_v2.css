@@ -255,3 +255,10 @@ ol.smartit-parcours {
   .smartit-file td { border: 0; padding: .18rem .25rem; }
   .smartit-file td::before { content: attr(data-label); font-weight: 650; margin-right: .5rem; }
 }
+
+.st-key-carte_dossier { background: #eff6ff; }
+.st-key-graphiques_principaux [data-testid="stVerticalBlockBorderWrapper"] { background: white; }
+@media (max-width: 1220px) {
+  .st-key-graphiques_principaux [data-testid="stHorizontalBlock"] { flex-wrap: wrap; }
+  .st-key-graphiques_principaux [data-testid="stColumn"] { flex: 1 0 100%; min-width: 0; }
+}

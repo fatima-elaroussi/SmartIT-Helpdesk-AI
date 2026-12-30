@@ -3,6 +3,9 @@
 from datetime import date
 from math import ceil
 
+from collections import Counter
+
+import plotly.graph_objects as go
 import altair as alt
 import pandas as pd
 import streamlit as st
@@ -138,24 +141,67 @@ def _modalites(par_modalite):
             st.table(donnees.set_index("Modalité"))
 
 
+def _totaux(lignes):
+    resultat = Counter()
+    for valeur, _, nombre in lignes:
+        resultat[valeur or "À vérifier"] += nombre
+    return resultat
+
+
+def _graphiques(s):
+    categories = _totaux(s["repartition_categorie_dossier"])
+    priorites = _totaux(s["repartition_priorite_dossier"])
+    statuts = {k or "Inconnu": v for k, v in s["par_statut"].items()}
+    palette = ("#205EBE", "#008C95", "#7959C4", "#4096DC", "#CA6687", "#2B9473", "#8392A5")
+    couleurs = {"Nouveau": "#205EBE", "En cours": "#EB851C", "Résolu": "#13865E",
+                "Haute": "#D7474C", "Moyenne": "#EB851C", "Basse": "#13865E"}
+
+    def barres(donnees, teintes):
+        fig = go.Figure(go.Bar(x=list(donnees), y=list(donnees.values()), marker_color=teintes,
+                               text=list(donnees.values()), textposition="outside", cliponaxis=False,
+                               hovertemplate="%{x} · %{y}<extra></extra>"))
+        sommet = max(donnees.values(), default=1)
+        fig.update_yaxes(range=[0, sommet * 1.22], dtick=max(1, ceil(sommet / 5)), tickformat="d",
+                         gridcolor="#E2EAF4", zeroline=False)
+        fig.update_xaxes(automargin=True, tickangle=-32 if len(donnees) > 3 else 0)
+        return fig
+
+    pie = go.Figure(go.Pie(labels=list(priorites), values=list(priorites.values()), sort=False,
+                           marker_colors=[couleurs.get(k, "#788699") for k in priorites],
+                           textinfo="percent", textposition="inside", textfont_color="white"))
+    pie.update_layout(legend=dict(orientation="h", x=.5, xanchor="center", y=-.04))
+    return (barres(categories, list(palette)), pie,
+            barres(statuts, [couleurs.get(k, "#788699") for k in statuts]))
+
+
 def afficher_dashboard(base):
     s = base.indicateurs()
     total = s["total"]
-    st.subheader("Indicateurs opérationnels", anchor=False)
     with st.container(key="kpi_operations"):
-        total_col, nouveaux, en_cours, resolus, ratio = st.columns(5)
-        total_col.metric("Total", total, border=True)
-        nouveaux.metric("Nouveaux", s["nouveaux"], border=True)
-        en_cours.metric("En cours", s["par_statut"].get("En cours", 0), border=True)
-        with resolus, st.container(key="kpi_resolus"):
-            st.metric("Résolus", s["resolus"], border=True)
-        ratio.metric("Taux de résolution", _ratio(s["resolus"], total), border=True)
-    st.caption(f"{s['resolus']}/{total} tickets résolus · {s['historiques']} dossier(s) issu(s) de la V1.")
+        a, b, c, d = st.columns(4)
+        a.metric("Total", total, border=True)
+        b.metric("À traiter (Nouveau)", s["nouveaux"], border=True)
+        c.metric("Résolus", s["resolus"], border=True)
+        d.metric("Confiance ML moyenne", _pourcentage(s["confiance_ml_moyenne"]), border=True)
     if not total:
         st.info("Aucun incident enregistré dans cette base.")
         return
+    titres = ("Tickets par catégorie", "Répartition par priorité", "Tickets par statut")
+    with st.container(key="graphiques_principaux"):
+        for col, titre, fig in zip(st.columns(3), titres, _graphiques(s)):
+            with col, st.container(border=True):
+                st.markdown(f"**{titre}**")
+                fig.update_layout(height=340, margin=dict(l=12, r=12, t=16, b=15),
+                                  font=dict(color="#17365B", size=12), bargap=.35)
+                st.plotly_chart(fig, width="stretch", theme=None, config={"displayModeBar": False})
+    with st.expander("Statistiques avancées et supervision de l'IA"):
+        st.metric("Taux de résolution", _ratio(s["resolus"], total))
+        st.caption(f"{s['historiques']} dossier(s) issu(s) de la V1.")
+        _avancees(s)
 
-    st.subheader("Statistiques des incidents", anchor=False)
+
+def _avancees(s):
+    total = s["total"]
     _repartitions(s)
     with st.container(key="tendance_modalite"):
         tendance, modalites = st.columns((2, 1))

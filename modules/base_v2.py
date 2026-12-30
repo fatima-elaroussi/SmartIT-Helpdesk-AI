@@ -7,6 +7,9 @@ from contextlib import closing, contextmanager, nullcontext
 from pathlib import Path
 import re
 import sqlite3
+import json
+
+from .compte_rendu import preparer
 from typing import TYPE_CHECKING
 
 from .configuration import CATEGORIES
@@ -197,6 +200,8 @@ class BaseTicketsV2:
                 return precedent["id"]
             ticket_id = self._inserer_ticket(c, texte, modalite, statut_extraction, cle_creation)
             self._inserer_analyse(c, ticket_id, analyse, reponses_gemini)
+            c.execute("UPDATE tickets SET assistance_json = ? WHERE id = ?",
+                      (json.dumps(preparer(texte, analyse), ensure_ascii=False), ticket_id))
             return ticket_id
 
     def consulter_ticket(self, ticket_id: int) -> dict | None:

@@ -14,6 +14,7 @@ import streamlit as st
 
 from modules.application_v2 import analyser_declaration, cle_gemini_disponible
 from modules.audio import AVIS_TRANSMISSION_AUDIO, TAILLE_MAX_AUDIO_OCTETS, StatutAudio, transcrire_audio
+from modules.compte_rendu import preparer, relire, brouillon
 from modules.base_v2 import BaseTicketsV2, STATUTS
 from modules.classification import description_suffisante
 from modules.configuration import CATEGORIES, RACINE_PROJET, VERSION_EXPERIMENTALE, ConfigurationAudio, ConfigurationGemini
@@ -55,7 +56,7 @@ _STATUTS_TECHNIQUES = {
 
 
 def _pourcentage(valeur):
-    return f"{valeur:.1%}" if valeur is not None else "—"
+    return f"{valeur:.1%}" if isinstance(valeur, (int, float)) and 0 <= valeur <= 1 else "—"
 
 
 def _libelle(valeur):
@@ -278,96 +279,78 @@ def _image(prefixe, config, disponible):
     return resultat
 
 
-def _afficher_assistance_gemini(resultat):
-    aide = resultat.analyse.assistance_proposee
-    with st.container(border=True, key="carte_assistance_gemini"):
-        st.subheader("Assistance Gemini avec RAG", anchor=False)
-        proposee = aide.statut == StatutGemini.PROPOSITION
-        motif = getattr(resultat, "motif_blocage_assistance", None)
-        etat = _statut_technique(aide.statut.value)
-        code_http = getattr(aide, "code_http", None)
-        if code_http is not None:
-            etat = f"{etat} · HTTP {code_http}"
-        st.badge(etat, color="green" if proposee else "orange")
-        if proposee:
-            st.markdown("**Diagnostic probable**")
-            st.text(aide.diagnostic_probable or "Gemini n’a pas formulé d’hypothèse de diagnostic.")
-            if aide.solutions_proposees:
-                st.markdown("**Solutions documentées retenues**")
-                for solution in aide.solutions_proposees:
-                    st.text(f"{solution.kb_id} — {solution.solution}")
-        else:
-            st.info(motif or aide.message or etat)
-        if aide.informations_manquantes and aide.statut not in {StatutGemini.DESACTIVE, StatutGemini.NON_CONFIGURE}:
-            st.markdown("**Informations manquantes**")
-            st.text("\n".join(f"• {question}" for question in aide.informations_manquantes))
-        if aide.precautions:
-            st.markdown("**Précautions**")
-            for precaution in aide.precautions:
-                st.text(f"{precaution.kb_id} — {precaution.texte}")
-        st.markdown("**Références utilisées par Gemini**")
-        if not aide.sources_utilisees:
-            st.caption("Aucune référence utilisée par Gemini.")
-        for source in aide.sources_utilisees:
-            st.link_button(f"{source.kb_id} · {source.source_organisation}", source.source_url)
-        if proposee and aide.validation_humaine_requise:
-            st.caption(f"Validation humaine requise. {aide.message}")
+def _conseils(aide):
+    if aide["resume"]:
+        st.markdown("**Résumé**")
+        st.text(aide["resume"])
+    if aide["diagnostic"]:
+        st.markdown("**Cause probable**")
+        diagnostic = aide["diagnostic"].removeprefix("Hypothèse à confirmer. ")
+        st.text("Hypothèse à confirmer. " + diagnostic)
+    if aide["etapes"]:
+        st.markdown("**Vérifications proposées**")
+        for i, texte in enumerate(aide["etapes"], 1):
+            st.text(f"{i}. {texte}")
+    if aide["precautions"]:
+        st.markdown("**Précautions**")
+        for texte in aide["precautions"]:
+            st.text(texte)
+    if aide["questions"]:
+        st.markdown("**Informations complémentaires**")
+        for question in aide["questions"]:
+            st.text(f"• {question}")
+    if not aide["etapes"]:
+        st.info("Contactez un technicien pour examiner cet incident.")
+    else:
+        st.caption("Validation humaine requise. Si le problème persiste, contactez le support.")
+
+
+def _fiches(aide):
+    if not aide["fiches"]:
+        st.info("Aucune fiche suffisamment proche de cette description.")
+    for f in aide["fiches"]:
+        with st.expander(f"{f['titre']} · {f['id']} · similarité {f['score']:.1%}", icon=":material/menu_book:"):
+            if f.get("retenue"):
+                st.caption("Fiche retenue pour le diagnostic")
+            st.text(f["solution"])
+            if f["precautions"]:
+                st.markdown("**Précautions**")
+                st.text(f["precautions"])
+            if f["url"]:
+                st.link_button(f"{f['id']} · {f['organisation']}", f["url"])
 
 
 def _resultat_analyse(resultat):
     analyse = resultat.analyse
     c = analyse.classification
-    st.subheader("Résultat de l’analyse", anchor=False)
+    aide = preparer(resultat.texte_confirme, analyse)
     with st.container(key="resultats_analyse"):
-        g1, g2, g3 = st.columns((1.6, 1.15, 1))
-        g1.metric("Catégorie ML", c.categorie_ml or "Indisponible", border=True)
-        with g2, st.container(border=True, key="carte_confiance"):
-            st.metric("Confiance ML", _pourcentage(c.confiance_ml))
-            if c.confiance_ml is not None:
-                score, seuil = c.confiance_ml * 100, c.seuil_utilise * 100
-                st.html(f'<div class="smartit-confiance"><div class="smartit-confiance-piste" '
-                        f'role="meter" aria-label="Confiance de la classification" aria-valuemin="0" '
-                        f'aria-valuemax="100" aria-valuenow="{score:.2f}">'
-                        f'<span style="width:{score:.2f}%"></span><i style="left:{seuil:.2f}%"></i></div>'
-                        f'<small>Repère du seuil · {_pourcentage(c.seuil_utilise)}</small></div>')
-        priorite = {"Haute": "haute", "Moyenne": "moyenne", "Basse": "basse"}.get(c.priorite_metier, "a_verifier")
-        with g3, st.container(key=f"priorite_{priorite}"):
-            st.metric("Priorité métier", c.priorite_metier, border=True)
-    modele = f"Modèle chargé {c.version_modele}" if c.version_modele else "Modèle non chargé"
-    st.caption(f"{modele} · Seuil {_pourcentage(c.seuil_utilise)} · Routage : {c.decision_routage.value}")
+        a, b, d = st.columns((1.55, 1, 1))
+        a.metric("Catégorie retenue", c.categorie_proposee or c.categorie_ml or "Indisponible", border=True)
+        b.metric("Priorité retenue", c.priorite_metier, border=True)
+        d.metric("Confiance ML", _pourcentage(c.confiance_ml), border=True)
     if c.categorie_ml is None:
         st.error(f"Classification locale indisponible. {c.motif_routage}")
-        st.caption("Vérifiez les fichiers du modèle et l’environnement .venv312. La priorité métier et le RAG restent disponibles.")
+        st.caption("Modèle non chargé")
     elif c.confiance_ml is not None and c.confiance_ml < c.seuil_utilise:
-        st.info("La confiance ML est sous le seuil. La catégorie suggérée demande une relecture.")
-    if c.priorite_metier == "À vérifier":
-        st.caption("La priorité dépend de l’impact et de l’urgence. Vérifiez les axes inconnus.")
-    st.badge(c.statut_validation.value, color="orange")
-    if analyse.proposition_gemini is not None:
-        avis = analyse.proposition_gemini
-        with st.container(border=True, key="carte_gemini"):
-            st.markdown("**Proposition Gemini**")
-            st.text(f"{_libelle(avis.categorie)} · {_statut_technique(avis.statut.value)}")
-            st.caption(avis.justification)
+        st.caption("La catégorie proposée nécessite une relecture par le support.")
+    avis = analyse.proposition_gemini
+    if avis and avis.categorie:
+        st.text(f"Second avis Gemini · {avis.categorie}")
     if resultat.motif_blocage_externe:
         st.info(resultat.motif_blocage_externe)
-    _afficher_assistance_gemini(resultat)
-    st.subheader("Fiches retrouvées localement", anchor=False)
-    if not analyse.recherche_rag.fiches:
-        st.info("Aucune fiche pertinente n’a été retrouvée. Précisez le symptôme ou le code d’erreur si vous les connaissez.")
-    for rang, retrouvee in enumerate(analyse.recherche_rag.fiches):
-        fiche = retrouvee.fiche
-        with st.expander(f"{fiche.titre} · {fiche.kb_id} · similarité {retrouvee.score:.3f}", expanded=rang == 0,
-                         icon=":material/menu_book:"):
-            if retrouvee.score_sur_passage_erreur:
-                st.caption("Similarité calculée sur le passage contenant le code d’erreur commun.")
-            st.markdown("**Solution documentée**")
-            st.text(fiche.solution)
-            if fiche.precautions:
-                st.markdown("**Précautions**")
-                st.warning(fiche.precautions)
-            if fiche.source_url.startswith("https://"):
-                st.link_button(f"Documentation · {fiche.source_organisation}", fiche.source_url)
+    gauche, droite = st.columns((1.1, 1), gap="large")
+    with gauche:
+        st.subheader("Assistance intelligente", anchor=False)
+        ia = analyse.assistance_proposee
+        if resultat.motif_blocage_assistance:
+            st.info(resultat.motif_blocage_assistance)
+        elif ia.statut not in (StatutGemini.PROPOSITION, StatutGemini.DESACTIVE, StatutGemini.NON_CONFIGURE):
+            st.info(ia.message or "Assistance indisponible.")
+        _conseils(aide)
+    with droite:
+        st.subheader("Solutions similaires", anchor=False)
+        _fiches(aide)
 
 
 def _declaration(base, audio, gemini, cle_gemini):
@@ -375,6 +358,7 @@ def _declaration(base, audio, gemini, cle_gemini):
     if st.session_state.get("ticket_cree") is not None:
         _etapes(parcours, 5)
         st.success(f"Ticket #{st.session_state['ticket_cree']} créé. Il est disponible dans l’espace technicien.")
+        _resultat_analyse(st.session_state["analyse_active"][1])
         st.button("Déclarer un autre incident", on_click=_nouveau_brouillon, type="primary", icon=":material/add:")
         return
     numero = st.session_state.get("numero_brouillon", 0)
@@ -481,36 +465,9 @@ def _declaration(base, audio, gemini, cle_gemini):
                     reponses_gemini=resultat.reponses_gemini,
                 )
                 st.session_state["ticket_cree"] = identifiant
-                st.session_state.pop("analyse_active", None)
                 st.rerun()
             except ValueError as exc:
                 st.error(str(exc))
-
-
-def _afficher_analyse_historique(a, sources):
-    st.caption(_date_affichee(a["horodatage"]))
-    modele, metier = st.columns(2)
-    with modele:
-        st.markdown("**Prédiction ML enregistrée**")
-        st.text(f"{_libelle(a['categorie_ml'])} · confiance {_pourcentage(a['confiance_ml'])}")
-        st.text(f"Modèle {_libelle(a['version_modele_ml'])} · seuil {_pourcentage(a['seuil_ml'])}")
-        st.text(f"Routage initial : {a['routage_initial']}\nDécision de routage : {a['decision_routage']}")
-        st.text(f"Avis Gemini : {_libelle(a['categorie_gemini'])} · "
-                f"{_statut_technique(a['statut_gemini']) if a['statut_gemini'] else 'Non sollicité'}")
-        st.text(f"Assistance Gemini : {_statut_technique(a['statut_assistance'])}")
-    with metier:
-        st.markdown("**Règles métier**")
-        st.text(f"Impact : {_libelle(a['impact'])}\nUrgence : {_libelle(a['urgence'])}")
-        st.badge(a["priorite_metier"], color=_priorite_couleur(a["priorite_metier"]))
-    if sources:
-        st.markdown("**Sources documentaires enregistrées**")
-        st.dataframe(pd.DataFrame([{
-            "Rang": r["rang"], "Fiche": r["kb_id"], "Version": r["version"], "Similarité": r["score"],
-            "Citée par l’assistance": "Oui" if r["utilisee"] else "Non",
-        } for r in sources]), hide_index=True,
-                     column_config={"Similarité": st.column_config.NumberColumn(format="%.3f")})
-    else:
-        st.caption("Aucune source documentaire enregistrée pour cette analyse.")
 
 
 def _valeur_dossier(ticket, champ):
@@ -622,28 +579,43 @@ def _technicien(base):
         ticket_id = st.selectbox("Ouvrir le dossier", list(choix), format_func=lambda n: f"Ticket #{n}", key="ticket_selectionne")
     ticket = choix[ticket_id]
     historique = base.historique_ticket(ticket_id)
-    st.subheader(f"Dossier #{ticket_id}", anchor=False)
+    dernier = historique["analyses"][-1] if historique["analyses"] else {}
+    aide = relire(ticket["assistance_json"])
+    confiance = dernier.get("confiance_ml") if dernier else ticket["confiance"]
+    st.subheader(f"Ticket #{ticket_id}", anchor=False)
     with st.container(border=True, key="carte_dossier"):
-        st.badge(_libelle(ticket["statut"]), color=_statut_couleur(ticket["statut"]))
-        st.caption(f"{_MODALITES.get(ticket['modalite'], 'Inconnue')} · {_date_affichee(ticket['date'])}")
-        if ticket["description_confirmee"] is None:
-            st.caption("Description historique dont la confirmation n’est pas tracée.")
+        with st.container(horizontal=True, vertical_alignment="center"):
+            st.badge(_libelle(ticket["statut"]), color=_statut_couleur(ticket["statut"]))
+            st.caption(f"{_date_affichee(ticket['date'])}   ·   Confiance ML {_pourcentage(confiance)}")
+        st.markdown("**Description du ticket**")
         st.text(ticket["description_confirmee"] or ticket["texte"] or "Description indisponible.")
     onglet_analyse, onglet_historique, onglet_action = st.tabs(("Analyses et sources", "Historique", "Décision"))
     with onglet_analyse:
-        if not historique["analyses"]:
-            st.info("Aucune prédiction originale ne peut être attribuée à ce ticket historique.")
-        for index, analyse in enumerate(historique["analyses"]):
-            titre = f"Analyse #{analyse['id']}" + (" · initiale" if index == 0 else "")
-            with st.expander(titre, expanded=index in (0, len(historique["analyses"]) - 1)):
-                _afficher_analyse_historique(analyse, [s for s in historique["sources_rag"] if s["analyse_id"] == analyse["id"]])
+        valeurs = (
+            ("Catégorie proposée", dernier.get("categorie_proposee") or dernier.get("categorie_ml") or ticket["categorie_historique"]),
+            ("Priorité proposée", dernier.get("priorite_metier") or ticket["priorite_historique"]),
+            ("Impact", dernier.get("impact")), ("Urgence", dernier.get("urgence")),
+        )
+        for col, (titre, valeur) in zip(st.columns((1.6, 1.2, 1, 1)), valeurs):
+            col.caption(titre)
+            col.text(valeur or "Non renseigné")
+        if aide:
+            with st.expander("Voir le diagnostic IA et les solutions proposées"):
+                if len(historique["analyses"]) > 1:
+                    st.caption("Assistance présentée lors de la création du ticket.")
+                _conseils(aide)
+            if aide["fiches"]:
+                with st.expander("Consulter les fiches de résolution"):
+                    _fiches(aide)
+        else:
+            st.info("Aucun compte rendu détaillé n’a été conservé pour ce ticket.")
     with onglet_historique:
         _chronologie(historique)
     with onglet_action:
-        _decision(base, ticket)
+        _decision(base, ticket, aide)
 
 
-def _decision(base, ticket):
+def _decision(base, ticket, aide):
     identifiant = ticket["id"]
     st.markdown("**Décision humaine au dossier**")
     st.text(f"Catégorie validée V2 : {_libelle(ticket['categorie_validee'])}\n"
@@ -651,6 +623,14 @@ def _decision(base, ticket):
     if ticket["categorie_historique"] or ticket["priorite_historique"]:
         st.caption(f"Valeurs héritées de V1 · {_libelle(ticket['categorie_historique'])} / "
                    f"{_libelle(ticket['priorite_historique'])}")
+    # Hors du formulaire pour synchroniser les retouches dès la perte de focus.
+    cle = f"reponse_{identifiant}"
+    reserve = f"brouillon_{identifiant}"
+    initiale = ticket["reponse_finale"] or (aide["brouillon"] if aide else brouillon({}))
+    if cle not in st.session_state:
+        st.session_state[cle] = st.session_state.get(reserve, initiale)
+    reponse = st.text_area("Réponse finale (facultative)", key=cle, max_chars=4000, height=240)
+    st.session_state[reserve] = reponse
     with st.form(f"decision_{identifiant}"):
         tech = st.text_input("Alias du technicien", key=f"alias_{identifiant}")
         c1, c2 = st.columns(2)
@@ -659,7 +639,6 @@ def _decision(base, ticket):
         priorite = c2.selectbox("Priorité validée", (None, *PRIORITES), format_func=lambda v: v or "Sans modification",
                                 key=f"priorite_{identifiant}")
         justification = st.text_area("Justification (obligatoire)", key=f"justification_{identifiant}", max_chars=1500)
-        reponse = st.text_area("Réponse finale (facultative)", key=f"reponse_{identifiant}", max_chars=4000)
         resoudre = st.checkbox("Marquer comme résolu", key=f"resoudre_{identifiant}")
         valider = st.form_submit_button("Enregistrer la décision", type="primary", icon=":material/fact_check:")
     if valider:
@@ -667,6 +646,7 @@ def _decision(base, ticket):
             base.enregistrer_validation(identifiant, technicien=tech.strip(), justification=justification,
                                         categorie=categorie, priorite=priorite, reponse_finale=reponse.strip() or None,
                                         analyse_id=ticket["derniere_analyse_id"], resoudre=resoudre)
+            st.session_state.pop(reserve, None)
             st.session_state["message_technicien"] = f"Décision enregistrée pour le ticket #{identifiant}."
             st.rerun()
         except (ValueError, LookupError) as exc:
@@ -736,6 +716,8 @@ def main():
         return
     base = BaseTicketsV2(chemin)
     try:
+        if espace != _ESPACES[0] and st.session_state.get("ticket_cree") is not None:
+            _nouveau_brouillon()
         if espace == _ESPACES[0]:
             _declaration(base, audio, gemini, cle_gemini)
         elif espace == _ESPACES[1]:

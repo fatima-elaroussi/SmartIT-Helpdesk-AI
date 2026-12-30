@@ -195,19 +195,72 @@ class TestApplicationV2(unittest.TestCase):
         self.assertEqual(resultat.reponses_gemini, 1)
         self.assertEqual(resultat.analyse.classification.categorie_ml, "Réseau et VPN")
         self.assertEqual([s.kb_id for s in aide.sources_utilisees], ["NET-01"])
-        self.assertIn("Assistance Gemini avec RAG", [s.value for s in self.app.subheader])
-        self.assertIn("Fiches retrouvées localement", [s.value for s in self.app.subheader])
+        self.assertIn("Assistance intelligente", [s.value for s in self.app.subheader])
+        self.assertIn("Solutions similaires", [s.value for s in self.app.subheader])
         textes = [t.value for t in self.app.text]
         self.assertIn(f"Hypothèse à confirmer. {diagnostic}", textes)
         self.assertIn(f"• {question}", textes)
-        self.assertIn(f"NET-01 — {aide.solutions_proposees[0].solution}", textes)
-        self.assertIn(f"NET-01 — {aide.precautions[0].texte}", textes)
+        self.assertIn(aide.solutions_proposees[0].solution, textes)
+        self.assertIn(aide.precautions[0].texte, textes)
         self.assertTrue(any("Validation humaine requise" in c.value for c in self.app.caption))
         references = [b.proto for b in self.app.get("link_button") if b.proto.label.startswith("NET-")]
-        self.assertEqual([(b.label.split(" · ")[0], b.url) for b in references], [
+        self.assertIn(
             ("NET-01", aide.sources_utilisees[0].source_url),
-        ])
+            [(b.label.split(" · ")[0], b.url) for b in references])
         self.assertTrue(any("NET-05" in p.label for p in self.app.get("expander")))
+
+        self.enterContext(patch.dict(environ, {"SMARTIT_GEMINI_ASSISTANCE_ACTIVE": "1"}))
+        appels = self.transport.call_count
+        self.app.button(key="creer_ticket").click()
+        self._run()
+        self._run()
+        self.assertTrue(any(diagnostic in t.value for t in self.app.text))
+        self.assertFalse(any(b.label == "Créer le ticket" for b in self.app.button))
+        ticket, = self.repo.lister_tickets()
+        compte = json.loads(ticket["assistance_json"])
+        self.assertIn(question, compte["questions"])
+        self.assertTrue(compte["fiches"][0]["retenue"])
+        self.assertNotIn("code_http", compte)
+        self._page("Espace technicien")
+        self.assertTrue(any(diagnostic in t.value for t in self.app.text))
+        cle = f"reponse_{ticket['id']}"
+        self.assertEqual(self.app.text_area(key=cle).value, compte["brouillon"])
+        self.app.text_area(key=cle).set_value("Modification locale")
+        self._run()
+        self._page("Tableau de bord")
+        self._page("Espace technicien")
+        self.assertEqual(self.app.text_area(key=cle).value, "Modification locale")
+        self.assertEqual(self.transport.call_count, appels)
+
+    def test_assistance_historique_filtrage_et_ancien_format(self):
+        from modules.compte_rendu import relire
+        ancien = relire(json.dumps({"resume": "VPN bloqué pour a@example.org", "etapes": ["Vérifier le réseau."],
+                                    "prompt": "non conservé", "cause_probable": "Connexion instable"}))
+        self.assertNotIn("a@example.org", str(ancien))
+        self.assertNotIn("non conservé", str(ancien))
+        self.assertIn("Vérifier le réseau.", ancien["brouillon"])
+        self.assertIsNone(relire("{}"))
+
+    def test_graphiques_avec_valeurs_manquantes(self):
+        from modules.tableau_de_bord_v2 import _graphiques
+        cat, pie, statut = _graphiques(dict(
+            repartition_categorie_dossier=[("Matériel", "historique", 2), ("Matériel", "validee", 1)],
+            repartition_priorite_dossier=[(None, "manquante", 3)], par_statut={"Nouveau": 3}))
+        self.assertEqual(list(cat.data[0].y), [3])
+        self.assertEqual(list(pie.data[0].labels), ["À vérifier"])
+        self.assertEqual(list(pie.data[0].values), [3])
+        self.assertEqual(statut.layout.yaxis.dtick, 1)
+
+    def test_ancien_dossier_reponse_conservee(self):
+        with closing(ouvrir_sqlite(self.destination)) as db:
+            db.execute("INSERT INTO tickets (texte, reponse_finale, assistance_json) VALUES (?, ?, ?)",
+                       ("Ticket historique", "Réponse enregistrée", "ancien format"))
+            db.commit()
+        self._run()
+        self._page("Espace technicien")
+        self.assertTrue(any("Aucun compte rendu" in t.value for t in self.app.info))
+        self.assertTrue(any(t.value == "Réponse enregistrée" for t in self.app.text_area))
+        self.transport.assert_not_called()
 
     def test_assistance_indisponible_affiche_motif_sans_perdre_le_rag(self):
         self.transport.side_effect = [
@@ -232,10 +285,10 @@ class TestApplicationV2(unittest.TestCase):
         self.assertEqual(r.analyse.assistance_proposee.code_http, 503)
         self.assertFalse(r.analyse.assistance_proposee.sources_utilisees)
         self.assertEqual(json.loads(self.transport.call_args.args[2])["fiches"][0]["kb_id"], "NET-01")
-        self.assertTrue(any("NET-01" in p.label and "0.500" in p.label for p in self.app.get("expander")))
+        self.assertTrue(any("NET-01" in p.label and "50.0%" in p.label for p in self.app.get("expander")))
         self.assertTrue(any("Service Gemini temporairement indisponible" in info.value for info in self.app.info))
-        self.assertTrue(any("Aucune référence utilisée par Gemini" in c.value for c in self.app.caption))
-        self.assertTrue(any("HTTP 503" in m.value for m in self.app.markdown))
+        self.assertFalse(any("Fiche retenue pour le diagnostic" in c.value for c in self.app.caption))
+        self.assertEqual(r.analyse.assistance_proposee.code_http, 503)
         self.assertNotIn("Texte fournisseur privé simulé", repr(self.app))
 
     def test_audio_avec_consentement_et_edition(self):
@@ -498,7 +551,7 @@ class TestApplicationV2(unittest.TestCase):
         self.assertGreater(direct.confiance, 0.60)
         self.assertAlmostEqual(resultat.analyse.classification.confiance_ml, direct.confiance)
         self.assertEqual({m.label: m.value for m in self.app.metric}, {
-            "Catégorie ML": "Réseau et VPN", "Confiance ML": f"{direct.confiance:.1%}", "Priorité métier": "Haute",
+            "Catégorie retenue": "Réseau et VPN", "Confiance ML": f"{direct.confiance:.1%}", "Priorité retenue": "Haute",
         })
         rag = resultat.analyse.recherche_rag
         self.assertEqual(rag.filtre_categorie, "Réseau et VPN")
@@ -507,7 +560,7 @@ class TestApplicationV2(unittest.TestCase):
         self.assertGreaterEqual(rag.fiches[0].score, 0.30)
         fiches_affichees = [p.label for p in self.app.get("expander") if " · similarité " in p.label]
         self.assertEqual([p.split(" · ")[-2] for p in fiches_affichees], ["NET-01", "NET-05"])
-        self.assertTrue(any("Modèle chargé v2-exp-001" in c.value for c in self.app.caption))
+        self.assertEqual(resultat.analyse.classification.version_modele, "v2-exp-001")
         self.assertEqual(resultat.reponses_gemini, 0)
         self.assertEqual(self.repo.indicateurs()["total"], 0)
         self.transport.assert_not_called()
@@ -520,9 +573,9 @@ class TestApplicationV2(unittest.TestCase):
             self._run()
         self.assertTrue(any("Fichier du modèle introuvable" in e.value for e in self.app.error))
         self.assertTrue(any("Modèle non chargé" in c.value for c in self.app.caption))
-        self.assertEqual({m.label: m.value for m in self.app.metric}["Catégorie ML"], "Indisponible")
+        self.assertEqual({m.label: m.value for m in self.app.metric}["Catégorie retenue"], "Indisponible")
         self.assertEqual(self.app.button(key="lancer_analyse").label, "Relancer l’analyse locale")
         self.app.button(key="lancer_analyse").click()
         self._run()
-        self.assertEqual({m.label: m.value for m in self.app.metric}["Catégorie ML"], "Réseau et VPN")
+        self.assertEqual({m.label: m.value for m in self.app.metric}["Catégorie retenue"], "Réseau et VPN")
         self.transport.assert_not_called()
