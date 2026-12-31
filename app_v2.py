@@ -1,4 +1,4 @@
-"""Interface Streamlit SmartIT V2, distincte du prototype V1."""
+"""Interface Streamlit SmartIT Helpdesk AI."""
 
 from datetime import datetime
 from hashlib import sha256
@@ -37,7 +37,7 @@ _DESCRIPTION_ESPACE = dict(zip(_ESPACES, (
 )))
 _FUSEAU = ZoneInfo("Africa/Casablanca")
 _EVENEMENTS = {
-    "importe_v1": "Dossier historique importé",
+    "importe_v1": "Dossier importé",
     "cree": "Ticket créé",
     "analyse_enregistree": "Analyse enregistrée",
     "sources_enregistrees": "Sources documentaires enregistrées",
@@ -472,7 +472,7 @@ def _declaration(base, audio, gemini, cle_gemini):
 
 def _valeur_dossier(ticket, champ):
     proposition = "categorie_ml" if champ == "categorie" else "priorite_metier"
-    for cle, origine in ((f"{champ}_validee", "Validée V2"), (f"{champ}_historique", "Historique V1"),
+    for cle, origine in ((f"{champ}_validee", "Validée"), (f"{champ}_historique", "Valeur importée"),
                          (proposition, "Prédite · à valider" if champ == "categorie" else "Métier · à valider")):
         if ticket[cle] is not None:
             return ticket[cle], origine
@@ -570,7 +570,7 @@ def _technicien(base):
     if not tickets:
         st.info("Aucun ticket ne correspond aux filtres.")
         return
-    st.caption(f"{len(tickets)} ticket(s) · Dates V2 affichées en heure de Casablanca (Africa/Casablanca).")
+    st.caption(f"{len(tickets)} ticket(s) · Dates avec fuseau affichées en heure de Casablanca (Africa/Casablanca).")
     page = st.pagination((len(tickets) + 9) // 10, key="page_file") if len(tickets) > 10 else 1
     visibles = tickets[(page - 1) * 10:page * 10]
     with st.container(border=True, key="carte_file"):
@@ -675,7 +675,7 @@ def _decision(base, ticket, aide, proposition, priorite_proposee):
 
 
 def main():
-    st.set_page_config(page_title="SmartIT Helpdesk AI V2", page_icon=":material/support_agent:", layout="wide",
+    st.set_page_config(page_title="SmartIT Helpdesk AI", page_icon=":material/support_agent:", layout="wide",
                        initial_sidebar_state="auto")
     st.html(RACINE_PROJET / "assets" / "smartit_v2.css")
     avertissements = []
@@ -698,7 +698,7 @@ def main():
                           format_func=lambda v: f":material/{_ICONE_ESPACE[v]}: {v}")
         st.divider()
         st.markdown("**Services d’analyse**")
-        st.caption(f"Modèle ML expérimental configuré · ")
+        st.caption("Modèle ML configuré · SVM calibré")
         gemini_configure = cle_gemini and bool(gemini.modele)
         for nom, actif, configure in (
             ("Gemini classification", gemini.classification_active, gemini_configure),
@@ -715,11 +715,11 @@ def main():
         st.warning(message)
     chemin = Path(getenv("SMARTIT_V2_DB_PATH", str(RACINE_PROJET / "tickets_v2.db"))).resolve()
     if not chemin.is_file():
-        st.error("Base tickets_v2.db indisponible. Préparez une copie V2 avec le script de migration.")
+        st.error("Base de tickets indisponible. Vérifiez le chemin configuré ou utilisez le lanceur du projet.")
         return
     originale = RACINE_PROJET / "tickets.db"
     if originale.is_file() and chemin.samefile(originale):
-        st.error("Utilisez une copie SQLite V2 distincte de tickets.db.")
+        st.error("Utilisez une copie SQLite distincte de tickets.db.")
         return
     base = BaseTicketsV2(chemin)
     try:
@@ -735,7 +735,7 @@ def main():
         else:
             afficher_dashboard(base)
     except (sqlite3.Error, OSError, ValueError):
-        st.error("Impossible d’accéder à la base V2 ou au résultat local. Vérifiez la configuration et réessayez.")
+        st.error("Impossible d’accéder à la base ou au résultat local. Vérifiez la configuration et réessayez.")
 
 
 if __name__ == "__main__":

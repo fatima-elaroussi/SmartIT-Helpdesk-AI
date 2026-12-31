@@ -1,4 +1,4 @@
-"""Tableau de bord Streamlit à partir des agrégats SQLite V2."""
+"""Tableau de bord Streamlit à partir des agrégats SQLite."""
 
 from datetime import date
 from math import ceil
@@ -12,8 +12,8 @@ import streamlit as st
 
 
 _ORIGINES = {
-    "validee": "Décision humaine V2",
-    "historique": "Valeur héritée de V1",
+    "validee": "Décision humaine",
+    "historique": "Valeur importée",
     "proposee": "Proposition à valider",
     "manquante": "Valeur manquante",
 }
@@ -67,8 +67,8 @@ def _repartitions(s):
                   "La priorité métier apparaît lorsque le dossier n’a aucune priorité finale ou héritée.")
         st.html("""
             <p class="smartit-legende">
-            <span class="smartit-puce smartit-puce-vert">Décision humaine V2</span>
-            <span class="smartit-puce">Valeur héritée de V1</span>
+            <span class="smartit-puce smartit-puce-vert">Décision humaine</span>
+            <span class="smartit-puce">Valeur importée</span>
             <span class="smartit-puce smartit-puce-bleu">Proposition à valider</span>
             <span class="smartit-puce smartit-puce-orange">Valeur manquante</span>
             </p>
@@ -88,7 +88,7 @@ def _repartitions(s):
             [(valeur, _ORIGINES["validee"], n) for valeur, n in s[cle].items()]
             for cle in ("par_categorie_validee_v2", "par_priorite_validee_v2")
         ]
-        textes = tuple(f"{sum(n for _, _, n in lignes)} ticket(s) sur {s['total']} ont une décision humaine V2 renseignée."
+        textes = tuple(f"{sum(n for _, _, n in lignes)} ticket(s) sur {s['total']} ont une décision humaine renseignée."
                        for lignes in repartitions)
     with st.container(key="graphiques_dossier"):
         for colonne, titre, lignes, etiquette, texte in zip(st.columns(2), titres, repartitions,
@@ -100,7 +100,7 @@ def _repartitions(s):
 def _evolution(par_jour):
     with st.container(border=True, key="carte_evolution"):
         st.subheader("Évolution des incidents", anchor=False)
-        st.caption("Jours avec création · dates UTC pour la V2, dates conservées pour la V1.")
+        st.caption("Les créations sont regroupées par jour UTC. Les dossiers importés conservent leur date enregistrée.")
         jours = pd.DataFrame([{"Date": k, "Tickets": v} for k, v in par_jour.items() if k is not None])
         if jours.empty:
             st.info("Aucune date exploitable pour le graphique.")
@@ -196,7 +196,7 @@ def afficher_dashboard(base):
                 st.plotly_chart(fig, width="stretch", theme=None, config={"displayModeBar": False})
     with st.expander("Statistiques avancées et supervision de l'IA"):
         st.metric("Taux de résolution", _ratio(s["resolus"], total))
-        st.caption(f"{s['historiques']} dossier(s) issu(s) de la V1.")
+        st.caption(f"{s['historiques']} dossier(s) importé(s).")
         _avancees(s)
 
 

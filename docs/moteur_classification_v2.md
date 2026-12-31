@@ -1,4 +1,4 @@
-# Moteur de classification SmartIT V2.0
+# Moteur de classification SmartIT Helpdesk AI
 
 Le moteur V2 s’utilise depuis Python. L’application Streamlit continue d’appeler la fonction historique `classer_ticket(texte)` et de lire les cinq champs existants. Les cheminements V2 et les décisions du technicien sont disponibles pour une intégration ultérieure.
 

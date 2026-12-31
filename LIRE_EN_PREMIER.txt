@@ -1,22 +1,18 @@
-SMARTIT HELPDESK AI V2.0 | SECOURS SOUTENANCE
+SMARTIT HELPDESK AI | DEMARRAGE SOUS WINDOWS
 
-1. Extraire le ZIP dans un dossier accessible en ecriture.
-   Sur le poste de travail, utiliser directement le projet avec .venv312.
-2. Double-cliquer sur VERIFIER_SMARTIT.bat.
-3. Double-cliquer sur LANCER_SMARTIT.bat.
-   Garder la console ouverte. Adresse locale http://127.0.0.1:8501
+Depuis la racine du projet dans PowerShell, choisir un mode.
 
-Port occupe ? Dans PowerShell, lancer .\LANCER_SMARTIT.bat --port 8502
-Arret du serveur : Ctrl+C dans sa console.
+Hors ligne avec .venv (port 8501)
+.\.venv\Scripts\python.exe -B -X utf8 -m scripts.secours_smartit verifier
+.\.venv\Scripts\python.exe -B -X utf8 -m scripts.secours_smartit lancer
 
-Le premier lancement cree tickets_demo.db. Utiliser des incidents fictifs.
-Les quatre services externes doivent etre marques "desactive".
-Aucune cle API ni connexion Internet requise pour la demonstration locale.
+Avec .venv312, utiliser VERIFIER_SMARTIT.bat puis LANCER_SMARTIT.bat.
+Les quatre services externes restent desactives en mode secours.
 
-A lire dans docs :
-  DEMONSTRATION_SOUTENANCE.md  - parcours de 3 a 5 minutes
-  BILAN_FINAL_SMARTIT.md      - chiffres, preuves et limites
-  QUESTIONS_JURY_SMARTIT.md   - 20 questions et reponses
+Avec Internet et les cles du fichier .env (port 8502)
+.\LANCER_CONNECTE.bat
 
-Si le serveur est indisponible, utiliser les captures dans soutenance.
-Le ZIP ne contient pas Python. Voir README.md pour preparer un autre poste.
+Utiliser des incidents fictifs. Les deux modes partagent tickets_demo.db.
+Garder la console ouverte. Pour arreter le serveur, utiliser Ctrl+C.
+Installation et configuration dans README.md.
+Scenario dans docs/DEMONSTRATION_SOUTENANCE.md.

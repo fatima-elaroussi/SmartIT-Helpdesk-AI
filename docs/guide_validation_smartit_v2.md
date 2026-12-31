@@ -1,4 +1,4 @@
-# Guide de validation SmartIT V2.0
+# Guide de validation SmartIT Helpdesk AI
 
 ## Relire le corpus candidat
 

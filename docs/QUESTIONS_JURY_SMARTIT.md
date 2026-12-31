@@ -1,4 +1,4 @@
-# SmartIT V2 · Questions du jury
+# SmartIT Helpdesk AI · Questions du jury
 
 ### 1. Quel problème résout SmartIT ?
 
@@ -6,7 +6,7 @@ Le support reçoit des descriptions hétérogènes. SmartIT aide à orienter le 
 
 ### 2. Pourquoi TF-IDF ?
 
-La méthode pondère les termes fréquents dans un document selon leur rareté dans le corpus. V1 utilise des mots et des bigrammes. V2 emploie des fragments de 3 à 5 caractères à l’intérieur des mots, utiles face aux variations orthographiques.
+TF-IDF donne plus de poids aux termes qui distinguent les tickets. La régression logistique utilise des mots et des bigrammes. Le SVM exploite des fragments de 3 à 5 caractères, utiles face aux variations orthographiques.
 
 ### 3. Pourquoi un SVM plutôt qu’une régression logistique ?
 
@@ -72,9 +72,9 @@ Il rapporte l’accord observé à celui attendu par hasard selon les distributi
 
 Les hypothèses IA décrivent les scénarios générés. Le protocole humain prévoit des incidents nouveaux, deux lectures indépendantes et un arbitrage. Les 93 cas du notebook 10 sont synthétiques. Le jeu humain de 108 cas reste à constituer.
 
-### 19. Pourquoi les résultats V2 restent-ils exploratoires ?
+### 19. Que peut-on conclure de la comparaison sur les tickets humains ?
 
-Les étiquettes d’apprentissage sont candidates. Le notebook 10 mesure la concordance avec l’IA après 15 exclusions, sur un lot artificiellement équilibré au départ. Les effets de la rédaction, du corpus et du modèle se combinent.
+Sur 58 tickets communs, Gemini classe correctement 57 catégories, le routage hybride simulé 55 et le SVM 51. Pour la catégorie seule, le renfort aurait demandé 17 appels au lieu de 58. Pour les deux cibles, il en aurait demandé 53. Ce lot déjà consulté pendant le développement ne permet pas de conclure sur tous les futurs incidents.
 
 ### 20. Quelles limites et perspectives ?
 

@@ -1,4 +1,4 @@
-"""Contrôle et lancement local du démonstrateur SmartIT V2 sous Windows."""
+"""Contrôle et lancement local du démonstrateur SmartIT Helpdesk AI sous Windows."""
 import argparse
 from contextlib import closing
 import os
@@ -142,7 +142,7 @@ def main():
     if args.action == "verifier":
         return 0
     initialiser_base()
-    print(f"SmartIT V2 | http://{HOTE}:{args.port}/ | Ctrl+C pour arreter.", flush=True)
+    print(f"SmartIT Helpdesk AI | http://{HOTE}:{args.port}/ | Ctrl+C pour arreter.", flush=True)
     if os.getenv("SMARTIT_SANS_NAVIGATEUR") != "1":
         threading.Thread(target=ouvrir_navigateur, args=(args.port,), daemon=True).start()
     return subprocess.call([sys.executable, "-B", "-m", "streamlit", "run", str(ROOT / "app_v2.py"),
