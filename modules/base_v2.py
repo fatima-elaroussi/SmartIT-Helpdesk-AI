@@ -6,6 +6,7 @@ from collections.abc import Iterable, Iterator
 from contextlib import closing, contextmanager, nullcontext
 from pathlib import Path
 import re
+import unicodedata
 import sqlite3
 import json
 
@@ -59,6 +60,20 @@ def _identifiant(valeur: str, libelle: str) -> str:
     if proteger_texte(f"Identifiant local.\n{valeur}").texte != f"Identifiant local.\n{valeur}":
         raise ValueError(f"Identifiant {libelle} incompatible avec la protection des données.")
     return valeur
+
+
+def _alias_technicien(valeur: str) -> str:
+    alias = unicodedata.normalize("NFKC", valeur.strip()) if isinstance(valeur, str) else ""
+    alias = re.sub(" +", " ", alias)
+    if not alias:
+        raise ValueError("Renseignez le nom du technicien dans ce formulaire.")
+    if not re.fullmatch(r"[^\W_][\w .’'-]{0,63}", alias):
+        raise ValueError("Nom du technicien invalide. Commencez par une lettre ou un chiffre et utilisez au maximum "
+                         "64 caractères (lettres, chiffres, espaces, points, apostrophes, tirets ou _).")
+    texte = f"Identifiant local.\n{alias}"
+    if proteger_texte(texte).texte != texte:
+        raise ValueError("Utilisez un nom de technicien sans donnée sensible.")
+    return alias
 
 
 def _texte_minimise(texte: str, limite: int, libelle: str) -> str:
@@ -292,7 +307,7 @@ class BaseTicketsV2:
             raise ValueError("Renseigner au moins une décision.")
         if resoudre and (categorie is None or priorite is None):
             raise ValueError("Confirmer la catégorie et la priorité avant de résoudre le ticket.")
-        acteur = _identifiant(technicien, "de technicien")
+        acteur = _alias_technicien(technicien)
         motif = _texte_minimise(justification, 1500, "La justification")
         if reponse_finale is not None:
             reponse_finale = _texte_minimise(reponse_finale, 4000, "La réponse finale")
@@ -311,11 +326,11 @@ class BaseTicketsV2:
                            statut_apres="Résolu", motif=motif, validation_id=decision_id)
             return decision_id
 
-    def changer_statut(self, ticket_id: int, statut: str, *, technicien: str, motif: str) -> bool:
+    def changer_statut(self, ticket_id: int, statut: str, *, technicien: str, motif: str | None = None) -> bool:
         if statut not in STATUTS:
             raise ValueError("Statut de ticket inconnu.")
-        acteur = _identifiant(technicien, "de technicien")
-        motif = _texte_minimise(motif, 1500, "Le motif")
+        acteur = _alias_technicien(technicien)
+        motif = _texte_minimise(motif, 1500, "Le motif") if motif and motif.strip() else None
         with self._connexion(ecriture=True) as c:
             precedent = _ticket(c, ticket_id)["statut"]
             if precedent == statut:

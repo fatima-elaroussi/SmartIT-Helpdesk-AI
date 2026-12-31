@@ -85,6 +85,29 @@ class TestApplicationV2(unittest.TestCase):
         self._run()
         return self.repo.lister_tickets()[0]["id"]
 
+    def test_changer_statut_alias_compose(self):
+        self._run()
+        ticket = self._creer_texte()
+        self._page("Espace technicien")
+        propositions = {m.label: m.value for m in self.app.metric}
+        analyse = self.repo.historique_ticket(ticket)["analyses"][-1]
+        self.assertEqual(propositions["Catégorie proposée"], analyse["categorie_proposee"])
+        self.assertEqual(propositions["Priorité proposée"], analyse["priorite_metier"])
+        next(c for c in self.app.selectbox if c.label == "Nouveau statut").set_value("En cours")
+        self.app.text_input(key=f"acteur_statut_{ticket}").set_value("  Équipe  d’appui-2 ")
+        next(b for b in self.app.button if b.label == "Appliquer le statut").click()
+        self._run()
+        self.assertFalse(self.app.error)
+        self.assertEqual(self.repo.consulter_ticket(ticket)["statut"], "En cours")
+        evenements = self.repo.historique_ticket(ticket)["evenements"]
+        self.assertEqual(evenements[-1]["acteur"], "Équipe d’appui-2")
+        self.assertIsNone(evenements[-1]["motif"])
+        for alias in ("   ", "a@example.org", "a" * 65, "gsk_" + "x" * 40):
+            with self.assertRaises(ValueError):
+                self.repo.changer_statut(ticket, "Nouveau", technicien=alias, motif="Test de refus")
+        self.assertEqual(self.repo.consulter_ticket(ticket)["statut"], "En cours")
+        self.transport.assert_not_called()
+
     def test_trois_espaces_et_dashboard_vide(self):
         self._run()
         self.assertIn("Déclaration d’incident", [h.value for h in self.app.header])

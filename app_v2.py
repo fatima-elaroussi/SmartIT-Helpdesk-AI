@@ -553,7 +553,7 @@ def _detail_decision(decision):
 
 
 def _technicien(base):
-    st.warning("Espace démonstratif. L’alias identifie une décision saisie et ne constitue pas une authentification.")
+    st.warning("Espace démonstratif. Le nom du technicien figure dans l’historique. Son identité n’est pas vérifiée.")
     tickets = base.lister_tickets()
     if not tickets:
         st.info("La file ne contient aucun ticket.")
@@ -590,10 +590,12 @@ def _technicien(base):
         st.markdown("**Description du ticket**")
         st.text(ticket["description_confirmee"] or ticket["texte"] or "Description indisponible.")
     onglet_analyse, onglet_historique, onglet_action = st.tabs(("Analyses et sources", "Historique", "Décision"))
+    proposition = dernier.get("categorie_proposee") or dernier.get("categorie_ml") or ticket["categorie_historique"]
+    priorite_proposee = dernier.get("priorite_metier") or ticket["priorite_historique"]
     with onglet_analyse:
         valeurs = (
-            ("Catégorie proposée", dernier.get("categorie_proposee") or dernier.get("categorie_ml") or ticket["categorie_historique"]),
-            ("Priorité proposée", dernier.get("priorite_metier") or ticket["priorite_historique"]),
+            ("Catégorie proposée", proposition),
+            ("Priorité proposée", priorite_proposee),
             ("Impact", dernier.get("impact")), ("Urgence", dernier.get("urgence")),
         )
         for col, (titre, valeur) in zip(st.columns((1.6, 1.2, 1, 1)), valeurs):
@@ -612,17 +614,17 @@ def _technicien(base):
     with onglet_historique:
         _chronologie(historique)
     with onglet_action:
-        _decision(base, ticket, aide)
+        _decision(base, ticket, aide, proposition, priorite_proposee)
 
 
-def _decision(base, ticket, aide):
+def _decision(base, ticket, aide, proposition, priorite_proposee):
     identifiant = ticket["id"]
-    st.markdown("**Décision humaine au dossier**")
-    st.text(f"Catégorie validée V2 : {_libelle(ticket['categorie_validee'])}\n"
-            f"Priorité finale V2 : {_libelle(ticket['priorite_validee'])}")
-    if ticket["categorie_historique"] or ticket["priorite_historique"]:
-        st.caption(f"Valeurs héritées de V1 · {_libelle(ticket['categorie_historique'])} / "
-                   f"{_libelle(ticket['priorite_historique'])}")
+    gauche, droite = st.columns(2)
+    gauche.metric("Catégorie proposée", _libelle(proposition), border=True)
+    droite.metric("Priorité proposée", _libelle(priorite_proposee), border=True)
+    if ticket["categorie_validee"] or ticket["priorite_validee"]:
+        st.text(f"Déjà validé par le support · Catégorie : {_libelle(ticket['categorie_validee'])}"
+                f" · Priorité : {_libelle(ticket['priorite_validee'])}")
     # Hors du formulaire pour synchroniser les retouches dès la perte de focus.
     cle = f"reponse_{identifiant}"
     reserve = f"brouillon_{identifiant}"
@@ -632,13 +634,13 @@ def _decision(base, ticket, aide):
     reponse = st.text_area("Réponse finale (facultative)", key=cle, max_chars=4000, height=240)
     st.session_state[reserve] = reponse
     with st.form(f"decision_{identifiant}"):
-        tech = st.text_input("Alias du technicien", key=f"alias_{identifiant}")
+        tech = st.text_input("Nom du technicien (obligatoire)", key=f"alias_{identifiant}", placeholder="Ex. Equipe Support")
         c1, c2 = st.columns(2)
-        categorie = c1.selectbox("Catégorie validée", (None, *CATEGORIES), format_func=lambda v: v or "Sans modification",
+        categorie = c1.selectbox("Catégorie à confirmer ou à corriger", (None, *CATEGORIES), format_func=lambda v: v or "Sans modification",
                                  key=f"categorie_{identifiant}")
-        priorite = c2.selectbox("Priorité validée", (None, *PRIORITES), format_func=lambda v: v or "Sans modification",
+        priorite = c2.selectbox("Priorité à confirmer ou à corriger", (None, *PRIORITES), format_func=lambda v: v or "Sans modification",
                                 key=f"priorite_{identifiant}")
-        justification = st.text_area("Justification (obligatoire)", key=f"justification_{identifiant}", max_chars=1500)
+        justification = st.text_area("Justification de la décision (obligatoire)", key=f"justification_{identifiant}", max_chars=1500)
         resoudre = st.checkbox("Marquer comme résolu", key=f"resoudre_{identifiant}")
         valider = st.form_submit_button("Enregistrer la décision", type="primary", icon=":material/fact_check:")
     if valider:
@@ -651,14 +653,19 @@ def _decision(base, ticket, aide):
             st.rerun()
         except (ValueError, LookupError) as exc:
             st.error(str(exc))
+    st.markdown("**Changer le statut du ticket**")
+    st.caption("Pour résoudre le ticket, utilisez le formulaire de décision ci-dessus.")
     with st.form(f"statut_{identifiant}"):
         c1, c2 = st.columns(2)
-        statut = c1.selectbox("Changer le statut", STATUTS[:2], index=None, placeholder="Choisir un statut")
-        acteur = c2.text_input("Alias pour le changement de statut")
-        motif = st.text_input("Motif du changement")
+        statut = c1.selectbox("Nouveau statut", STATUTS[:2], index=None, placeholder="Choisir un statut")
+        acteur = c2.text_input("Nom du technicien (obligatoire)", placeholder="Ex. Equipe Support",
+                               key=f"acteur_statut_{identifiant}")
+        motif = st.text_input("Motif du changement (facultatif)", max_chars=1500, placeholder="Ex. Prise en charge du ticket")
         appliquer = st.form_submit_button("Appliquer le statut")
     if appliquer:
         try:
+            if statut is None:
+                raise ValueError("Choisissez le nouveau statut du ticket.")
             if base.changer_statut(identifiant, statut, technicien=acteur.strip(), motif=motif):
                 st.session_state["message_technicien"] = f"Statut du ticket #{identifiant} mis à jour."
                 st.rerun()
