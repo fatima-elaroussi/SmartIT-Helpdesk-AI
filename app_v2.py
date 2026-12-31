@@ -685,13 +685,13 @@ def main():
     cle_gemini = cle_gemini_disponible()
     with st.sidebar:
         st.html('<div class="smartit-marque"><span class="smartit-monogramme" aria-hidden="true">S</span>'
-                '<div><div class="smartit-nom">SmartIT Helpdesk AI</div>'
-                '<div class="smartit-edition">V2.0</div></div></div>')
+                '<div><div class="smartit-nom">SmartIT Helpdesk</div>'
+                '</div>')
         espace = st.radio("Navigation", _ESPACES, key="navigation", label_visibility="collapsed",
                           format_func=lambda v: f":material/{_ICONE_ESPACE[v]}: {v}")
         st.divider()
         st.markdown("**Services d’analyse**")
-        st.caption(f"Modèle ML expérimental configuré · {VERSION_EXPERIMENTALE}")
+        st.caption(f"Modèle ML expérimental configuré · ")
         gemini_configure = cle_gemini and bool(gemini.modele)
         for nom, actif, configure in (
             ("Gemini classification", gemini.classification_active, gemini_configure),

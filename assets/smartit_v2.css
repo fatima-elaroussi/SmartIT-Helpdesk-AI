@@ -1,15 +1,24 @@
 :root {
-  --smartit-nuit: #112b46;
-  --smartit-bleu: #205ebe;
-  --smartit-fond: #f1f5f9;
+  --smartit-fond: #f8fafc;
+  --smartit-doux: #f1f5f9;
   --smartit-carte: #fff;
-  --smartit-texte: #172d45;
-  --smartit-secondaire: #475e76;
-  --smartit-bordure: #d9e4ef;
+  --smartit-texte: #1e293b;
+  --smartit-secondaire: #52647b;
+  --smartit-bordure: #e2e8f0;
+  --smartit-champ: #cbd5e1;
+  --smartit-accent: #4f46e5;
+  --smartit-survol: #4338ca;
+  --smartit-selection: #eef2ff;
+  --smartit-contour: #a5b4fc;
+  --smartit-info: #194986;
+  --smartit-ciel: #e7f0ff;
   --smartit-vert: #17623c;
+  --smartit-succes: #e6f6ed;
   --smartit-orange: #925209;
-  --smartit-rouge: #aa2626;
-  --smartit-rayon: .85rem;
+  --smartit-attention: #fff2dc;
+  --smartit-rouge: #b42328;
+  --smartit-erreur: #feecec;
+  --smartit-rayon: .75rem;
 }
 [data-testid="stAppViewContainer"] {
   background: var(--smartit-fond);
@@ -20,10 +29,10 @@
 [data-testid="stMainBlockContainer"] {
   container: smartit-contenu / inline-size;
   max-width: 89rem;
-  padding: 3.15rem clamp(1rem, 3.2vw, 3.25rem) 2rem;
+  padding: 4rem clamp(1rem, 3.2vw, 3.25rem) 2rem;
 }
-[data-testid="stSidebar"], [data-testid="stSidebarContent"] { background: var(--smartit-nuit); }
-[data-testid="stSidebar"] :is(h1,h2,h3,p,label,small,span,button) { color: #eef5ff; }
+[data-testid="stSidebar"], [data-testid="stSidebarContent"] { background: var(--smartit-carte); }
+
 [data-testid="stSidebar"] [data-testid="stSidebarUserContent"] { padding: 1.55rem 1rem; }
 [data-testid="stSidebar"] [role="radiogroup"] { gap: .35rem; }
 [data-testid="stSidebar"] [role="radiogroup"] label {
@@ -32,9 +41,9 @@
   padding: .55rem .6rem;
   border-radius: .55rem;
 }
-[data-testid="stSidebar"] [role="radiogroup"] label:hover { background: #203e5e; }
-[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) { background: #28527e; }
-[data-testid="stSidebar"] [data-testid="stBadge"] { background: #254562; color: #f5f9ff; }
+[data-testid="stSidebar"] [role="radiogroup"] label:hover { background: var(--smartit-doux); }
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) { background: var(--smartit-selection); }
+[data-testid="stSidebar"] [data-testid="stBadge"] { white-space: normal; line-height: 1.5; font-size: .8rem; padding: .22rem .55rem; }
 .smartit-marque {
   display: flex;
   gap: .75rem;
@@ -46,30 +55,32 @@
   place-items: center;
   flex: 0 0 2.65rem;
   height: 2.65rem;
-  border: 1px solid #79aaff;
+  border: 1px solid transparent;
   border-radius: .72rem;
-  background: #205ebe;
-  color: white;
+  background: var(--smartit-accent);
+  color: var(--smartit-carte);
   font-size: 1.35rem;
   font-weight: 750;
 }
-.smartit-nom { color: #fff; font-size: 1.02rem; font-weight: 680; line-height: 1.3; }
-.smartit-edition { font-size: .84rem; color: #d2e3f8; }
+.smartit-nom { color: var(--smartit-texte); font-size: 1.02rem; font-weight: 680; line-height: 1.3; }
+.smartit-edition { font-size: .84rem; color: var(--smartit-secondaire); }
 
 .st-key-entete_page {
   padding: clamp(.9rem, 2vw, 1.75rem) clamp(1.05rem, 2.9vw, 2.25rem);
   border-radius: var(--smartit-rayon);
-  background: linear-gradient(108deg, #112b46 20%, #194171 81%, #205ebe);
+  background: var(--smartit-carte);
+  border: 1px solid var(--smartit-bordure);
 }
 .st-key-entete_page [data-testid="stVerticalBlock"] { gap: .25rem; }
 .st-key-entete_page :is(h1,h2) {
-  color: #fff;
+  color: var(--smartit-texte);
+  letter-spacing: -.035em;
   padding: 0;
-  font-size: clamp(1.55rem, 3vw, 2.35rem);
+  font-size: clamp(1.55rem, 3vw, 2rem);
   font-weight: 720;
   line-height: 1.15;
 }
-.st-key-entete_page p { color: #e0edfc; margin: 0; }
+.st-key-entete_page p { color: var(--smartit-secondaire); margin: 0; }
 [data-testid="stMainBlockContainer"] :is(h3,h4) { letter-spacing: -.02em; }
 [data-testid="stMainBlockContainer"] [data-testid="stCaptionContainer"] p { color: var(--smartit-secondaire); }
 [data-testid="stVerticalBlock"][class*="st-key-carte_"] {
@@ -78,10 +89,10 @@
   border-radius: var(--smartit-rayon);
 }
 :is([data-testid="stMainBlockContainer"], [data-testid="stSidebar"]) hr { margin: .45rem 0; }
-[data-testid="stMetric"] { background: #fff; border-color: var(--smartit-bordure); border-radius: .75rem; }
+[data-testid="stMetric"] { background: var(--smartit-carte); border-color: var(--smartit-bordure); border-radius: .75rem; }
 [data-testid="stMetricLabel"] p { color: var(--smartit-secondaire); font-size: .85rem; font-weight: 620; }
 [data-testid="stMetricValue"] div {
-  color: var(--smartit-nuit);
+  color: var(--smartit-texte);
   font-variant-numeric: tabular-nums;
   font-size: clamp(1.25rem, 2.4vw, 2rem);
   font-weight: 660;
@@ -93,27 +104,27 @@
 .st-key-priorite_haute [data-testid="stMetricValue"] div { color: var(--smartit-rouge); }
 .st-key-priorite_moyenne [data-testid="stMetricValue"] div,
 .st-key-priorite_a_verifier [data-testid="stMetricValue"] div { color: var(--smartit-orange); }
-.st-key-priorite_basse [data-testid="stMetricValue"] div { color: var(--smartit-bleu); }
+.st-key-priorite_basse [data-testid="stMetricValue"] div { color: var(--smartit-accent); }
 .st-key-kpi_resolus [data-testid="stMetricValue"] div { color: var(--smartit-vert); }
 [data-testid="stText"] { white-space: pre-wrap; overflow-wrap: anywhere; }
-[data-testid="stExpander"] details { border-color: var(--smartit-bordure); background: #fff; }
+[data-testid="stExpander"] details { border-color: var(--smartit-bordure); background: var(--smartit-carte); }
 [data-testid="stExpander"] summary { white-space: normal; overflow-wrap: anywhere; }
 [data-testid="stMain"] :is(button, a, label):focus-visible {
-  outline: 2px solid var(--smartit-bleu);
+  outline: 2px solid var(--smartit-accent);
   outline-offset: 2px;
 }
-[data-testid="stSidebar"] :is(button, a, label):focus-visible { outline: 2px solid #aaccff; outline-offset: 2px; }
+[data-testid="stSidebar"] :is(button, a, label):focus-visible { outline: 2px solid var(--smartit-contour); outline-offset: 2px; }
 [data-testid="stMain"] :is([data-testid="stBaseButton-primary"], [data-testid="stBaseButton-primaryFormSubmit"]):not(:disabled) {
-  background: var(--smartit-bleu);
-  border-color: var(--smartit-bleu);
-  color: #fff;
+  background: var(--smartit-accent);
+  border-color: var(--smartit-accent);
+  color: var(--smartit-carte);
 }
 [data-testid="stMain"] :is([data-testid="stBaseButton-primary"], [data-testid="stBaseButton-primaryFormSubmit"]):hover:not(:disabled) {
-  background: #194c9c;
-  border-color: #194c9c;
+  background: var(--smartit-survol);
+  border-color: var(--smartit-survol);
 }
 .st-key-choix_modalite [role="radiogroup"] label {
-  background: #fff;
+  background: var(--smartit-carte);
   border: 1px solid var(--smartit-bordure);
   border-radius: .55rem;
   margin: 0;
@@ -121,8 +132,8 @@
   padding: .48rem .7rem;
 }
 .st-key-choix_modalite [role="radiogroup"] label:has(input:checked) {
-  background: #eaf2fe;
-  border-color: #6a9be2;
+  background: var(--smartit-selection);
+  border-color: var(--smartit-contour);
 }
 ol.smartit-parcours {
   display: grid;
@@ -140,7 +151,7 @@ ol.smartit-parcours {
   padding: .4rem .58rem;
   border: 1px solid var(--smartit-bordure);
   border-radius: .6rem;
-  background: #fff;
+  background: var(--smartit-carte);
   color: var(--smartit-secondaire);
   line-height: 1.25;
   font-size: .88rem;
@@ -151,21 +162,21 @@ ol.smartit-parcours {
   place-items: center;
   height: 1.45rem;
   border-radius: 50%;
-  background: #e8eef5;
-  color: #37536f;
+  background: var(--smartit-doux);
+  color: var(--smartit-secondaire);
   font-size: .76rem;
   font-weight: 700;
 }
-.smartit-parcours [aria-current="step"] { background: #eaf2ff; border-color: #8ab2f0; color: #153f7b; font-weight: 650; }
-.smartit-parcours [aria-current="step"] .smartit-etape-numero { background: #205ebe; color: #fff; }
-.smartit-parcours .smartit-etape-ok .smartit-etape-numero { background: #dff3e8; color: #17623c; }
+.smartit-parcours [aria-current="step"] { background: var(--smartit-selection); border-color: var(--smartit-contour); color: var(--smartit-survol); font-weight: 650; }
+.smartit-parcours [aria-current="step"] .smartit-etape-numero { background: var(--smartit-accent); color: var(--smartit-carte); }
+.smartit-parcours .smartit-etape-ok .smartit-etape-numero { background: var(--smartit-succes); color: var(--smartit-vert); }
 .smartit-confiance { padding: .25rem .9rem .2rem; }
 .smartit-confiance-piste {
   position: relative;
   height: .48rem;
   margin: .1rem 0 .42rem;
   border-radius: 1rem;
-  background: #dbe7f4;
+  background: var(--smartit-bordure);
 }
 .smartit-confiance-piste > span {
   position: absolute;
@@ -173,18 +184,18 @@ ol.smartit-parcours {
   top: 0;
   height: 100%;
   border-radius: 1rem;
-  background: var(--smartit-bleu);
+  background: var(--smartit-accent);
 }
 .smartit-confiance-piste > i {
   position: absolute;
   width: 2px;
   top: -.18rem;
   bottom: -.18rem;
-  background: var(--smartit-nuit);
+  background: var(--smartit-texte);
 }
 .smartit-confiance small { color: var(--smartit-secondaire); }
 .st-key-chronologie {
-  border-inline-start: 3px solid #b6d0f4;
+  border-inline-start: 2px solid var(--smartit-contour);
   padding-inline-start: .9rem;
 }
 .st-key-chronologie [data-testid="stVerticalBlock"] { gap: .55rem; }
@@ -194,8 +205,8 @@ ol.smartit-parcours {
   font-size: .9rem;
 }
 .smartit-file th {
-  background: #eaf1f9;
-  color: #254562;
+  background: var(--smartit-doux);
+  color: var(--smartit-secondaire);
   text-align: left;
   padding: .6rem .72rem;
 }
@@ -207,19 +218,80 @@ ol.smartit-parcours {
 .smartit-file tbody tr:last-child td { border-bottom: 0; }
 .smartit-puce {
   display: inline-block;
-  background: #e7eef6;
-  color: #334d6a;
+  background: var(--smartit-doux);
+  color: var(--smartit-secondaire);
   border-radius: 1rem;
   padding: .17rem .52rem;
   font-size: .82rem;
   font-weight: 650;
 }
-.smartit-puce-bleu { background: #e7f0ff; color: #194986; }
-.smartit-puce-vert { background: #e2f4ea; color: var(--smartit-vert); }
-.smartit-puce-orange { background: #fff0d9; color: var(--smartit-orange); }
-.smartit-puce-rouge { background: #fde8e7; color: var(--smartit-rouge); }
-.smartit-legende { display: flex; flex-wrap: wrap; gap: .35rem; margin: 0; }
+.smartit-puce-bleu { background: var(--smartit-ciel); color: var(--smartit-info); }
+.smartit-puce-vert { background: var(--smartit-succes); color: var(--smartit-vert); }
+.smartit-puce-orange { background: var(--smartit-attention); color: var(--smartit-orange); }
+.smartit-puce-rouge { background: var(--smartit-erreur); color: var(--smartit-rouge); }
+.smartit-legende { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; }
 .smartit-origine { display: block; margin-top: .18rem; font-size: .77rem; color: var(--smartit-secondaire); }
+
+/* Navigation et choix du support */
+[data-testid="stSidebar"] { border-right: 1px solid var(--smartit-bordure); }
+[data-testid="stSidebar"] [role="radiogroup"] label { width: 100%; }
+:is([data-testid="stSidebar"], .st-key-choix_modalite) label:has(input:checked) p {
+  color: var(--smartit-survol);
+  font-weight: 600;
+}
+.st-key-choix_modalite [role="radiogroup"] { flex-wrap: wrap; gap: .5rem; }
+.st-key-choix_modalite label:hover { border-color: var(--smartit-contour); }
+.smartit-parcours .smartit-etape-ok { color: var(--smartit-vert); font-weight: 600; }
+
+/* Formulaires et actions */
+[data-testid="stMain"] :is([data-baseweb="input"], [data-baseweb="textarea"], [data-baseweb="select"] > div:first-child):not(:has(:disabled)) {
+  background-color: var(--smartit-carte);
+  border-color: var(--smartit-champ);
+}
+[data-testid="stMain"] :is([data-baseweb="input"], [data-baseweb="textarea"], [data-baseweb="select"]):focus-within,
+[data-testid="stAppViewContainer"] label:has(input:focus-visible) {
+  outline: 2px solid var(--smartit-accent);
+  outline-offset: 2px;
+  border-radius: .5rem;
+}
+[data-testid="stMain"] [data-testid="stWidgetLabel"] p { font-weight: 550; }
+[data-testid="stMain"] :is([data-testid="stButton"], [data-testid="stFormSubmitButton"]) button {
+  min-height: 2.6rem;
+  padding-inline: 1rem;
+}
+[data-testid="stMain"] :is([data-testid="stButton"], [data-testid="stFormSubmitButton"]) button:disabled {
+  background: var(--smartit-doux);
+  border-color: var(--smartit-bordure);
+  color: var(--smartit-secondaire);
+  opacity: 1;
+}
+[data-testid="stMain"] [data-testid^="stBaseButton-secondary"]:hover:enabled {
+  border-color: var(--smartit-contour);
+  background: var(--smartit-selection);
+  color: var(--smartit-survol);
+}
+[data-testid="stMain"] [role="tab"][aria-selected="true"] p {
+  color: var(--smartit-survol);
+  font-weight: 650;
+}
+
+/* Dossiers, supervision et tableaux */
+[data-testid="stMain"] :is([data-testid="stForm"],  .st-key-graphiques_principaux [data-testid="stVerticalBlockBorderWrapper"],
+  [data-testid="stVerticalBlock"][class*="st-key-carte_"], [data-testid="stMetric"]) {
+  background-color: var(--smartit-carte);
+  border-color: var(--smartit-bordure);
+  border-radius: var(--smartit-rayon);
+}
+[data-testid="stMain"] h3 { font-size: clamp(1.08rem, 2vw, 1.28rem); }
+[data-testid="stMain"] [data-testid="stMetricLabel"] p { white-space: normal; }
+[data-testid="stTable"] { overflow-x: auto; }
+[data-testid="stTable"] th { background: var(--smartit-doux); }
+.smartit-file th { font-size: .82rem; font-weight: 600; }
+.smartit-file td { padding-block: .85rem; }
+.smartit-file tbody tr:hover, [data-testid="stTable"] tbody tr:hover { background: var(--smartit-fond); }
+.smartit-puce { line-height: 1.45; }
+
+
 @container smartit-contenu (max-width: 780px) {
   ol.smartit-parcours { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   :is(.st-key-kpi_operations, .st-key-kpi_ia) [data-testid="stHorizontalBlock"] {
@@ -246,7 +318,7 @@ ol.smartit-parcours {
   .st-key-resultats_analyse [data-testid="stColumn"]:first-child { grid-column: 1 / -1; }
   .st-key-resultats_analyse [data-testid="stColumn"] { width: 100%; min-width: 0; max-width: none; }
 }
-@media (max-width: 640px) { [data-testid="stMainBlockContainer"] { padding: 3rem .85rem 1.2rem; } }
+@media (max-width: 640px) { [data-testid="stMainBlockContainer"] { padding: 3.75rem .85rem 1.2rem; } }
 .st-key-carte_file { container-type: inline-size; }
 @container (max-width: 620px) {
   .smartit-file :is(thead,tbody,tr,th,td) { display: block; }
@@ -256,8 +328,6 @@ ol.smartit-parcours {
   .smartit-file td::before { content: attr(data-label); font-weight: 650; margin-right: .5rem; }
 }
 
-.st-key-carte_dossier { background: #eff6ff; }
-.st-key-graphiques_principaux [data-testid="stVerticalBlockBorderWrapper"] { background: white; }
 @media (max-width: 1220px) {
   .st-key-graphiques_principaux [data-testid="stHorizontalBlock"] { flex-wrap: wrap; }
   .st-key-graphiques_principaux [data-testid="stColumn"] { flex: 1 0 100%; min-width: 0; }
